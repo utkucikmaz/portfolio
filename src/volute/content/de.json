@@ -1,0 +1,218 @@
+{
+  "lead": "Dein Tag, dein Jahr und dein ganzes Leben auf einer Spirale – in ihrer Mitte das Jetzt, darüber der echte Himmel.",
+  "intro": "Volute ist ein vollständiger Kalender, mit dem du die Zeit siehst, statt sie nur zu füllen. Ein Blick genügt: wie voll der Monat ist, wie weit die Reise wirklich noch weg ist, welcher Planet heute Nacht am Himmel steht. Alles ist dabei: kein Abo, keine Werbung, kein Konto.",
+  "see": [
+    [
+      "Eine Spirale, jeder Maßstab",
+      "Mit zwei Fingern von Tag zu Woche, Monat, Jahr und Leben. Deine Termine sind farbige Striche auf der Windung."
+    ],
+    [
+      "Relative Zeit",
+      "Die nächste Stunde fein gezeichnet, die kommenden Jahre in weiten Bögen. Volle Wochen erheben sich wie Hügel, ruhige Tage liegen wie Täler."
+    ],
+    [
+      "Dein Leben in 3D",
+      "Vom Tag deiner Geburt bis in die Zukunft, mit deinen Meilensteinen als Sternen."
+    ],
+    [
+      "Auch ganz klassisch",
+      "Tag, Woche, Monat, Jahr und Liste, wenn ein Kästchen genau das Richtige ist."
+    ]
+  ],
+  "plan": [
+    [
+      "Einfach tippen",
+      "„Freitag 20 Uhr Essen mit Deniz“ findet von selbst seinen Platz. Zum Ändern genügt „1 Tag verschieben“."
+    ],
+    [
+      "Alle deine Kalender",
+      "Abgleich in beide Richtungen mit dem Apple-Kalender, dazu Einladungen, Erinnerungen, Geburtstage und Feiertage. iCloud hält deine Geräte zusammen."
+    ],
+    [
+      "Erinnerungen, die ankommen",
+      "Lass Wichtiges wie einen echten Wecker klingeln, selbst im Stummmodus (ab iOS 26), und erfahre, wann es Zeit ist loszufahren."
+    ],
+    [
+      "Zeit füreinander",
+      "Teile deine freien Stunden in einer einzigen Nachricht."
+    ],
+    [
+      "Projekte",
+      "Teile ein großes Ziel in Zweige; ein kleiner Farn zeigt, welcher sich als Nächstes öffnen kann. Jeder Schritt findet seine Stunde in deinem Kalender."
+    ]
+  ],
+  "sky": [
+    [
+      "Beobachtungsplan",
+      "Für jede der nächsten sieben Nächte wägt Volute Wolken, Dunkelheit, Mondlicht und deinen eigenen Kalender ab und findet deine beste Zeit unter den Sternen. Ein Tippen, und sie steht im Kalender."
+    ],
+    [
+      "Der Himmel",
+      "Mondphasen, Finsternisse, Meteorströme, Kometen und welchen Planeten du wann siehst."
+    ],
+    [
+      "Sterne finden",
+      "Halte dein iPhone an den Himmel und sieh, welcher Stern welcher ist. Die Nachtsicht färbt die ganze App rot, damit deine Augen an die Dunkelheit gewöhnt bleiben."
+    ],
+    [
+      "Sonnensystem",
+      "Die echte Bahn der Erde wird dein Kalender, mit Planeten, Monden und Raumsonden genau dort, wo sie gerade sind."
+    ],
+    [
+      "Astrologie, wenn du magst",
+      "Geburtshoroskop, Transite und Wiederkehren. Gemessenes und Tradition stehen getrennt. Aus, bis du sie einschaltest."
+    ]
+  ],
+  "day": [
+    [
+      "Ganz im Moment",
+      "Ein ruhiger Timer für Fokus, Meditation und Gebet. Die Zeit, die du dir nimmst, bekommt ihren Platz auf der Spirale."
+    ],
+    [
+      "Auf einen Blick",
+      "Widgets für deinen Tag, die Mondphase und den Himmel dieser Nacht, Live-Aktivitäten, Siri, Kurzbefehle und Spotlight. Für iPhone und iPad gemacht."
+    ],
+    [
+      "Auf der Apple Watch",
+      "Die Spirale deines Tages, was als Nächstes kommt, der Himmel dieser Nacht und „Ganz im Moment“ am Handgelenk, dazu Komplikationen für dein Zifferblatt."
+    ],
+    [
+      "Der Rest deines Tages",
+      "Schlaf und Trainings aus Apple Health (nur lesend), Wetter und Fotoerinnerungen, wenn du möchtest."
+    ]
+  ],
+  "why": [
+    "WARUM EINE SPIRALE?",
+    "Ein Raster macht alle Tage gleich: dasselbe Kästchen, dieselbe Größe, aufgereiht und zurückgelassen. Doch die Morgen kehren wieder, die Jahreszeiten, die Geburtstage – nie an denselben Ort, immer eine Windung weiter. Ein Kreis würde nur wiederholen. Eine Linie würde nur fortgehen. Die Spirale kann beides: Sie kommt zurück, und sie geht weiter. Und in der Mitte, wo alle Windungen zusammentreffen, ist das Jetzt."
+  ],
+  "yours": "Kein Tracking und kein Server von uns, der deine Daten sammelt. Dein Kalender liegt auf deinen Geräten und, wenn du willst, in deiner eigenen iCloud.",
+  "ask": "Schon einmal gefragt, wo das Jahr geblieben ist? Es ist nirgendwohin gegangen. Es ist genau da, um dich gewunden. Öffne Volute und sieh selbst.",
+  "heads": [
+    [
+      "Zeit ist",
+      "keine Linie."
+    ],
+    [
+      "Dein Kalender",
+      "im Orbit."
+    ],
+    [
+      "Schau heute",
+      "Nacht hoch."
+    ],
+    [
+      "Dein Leben.",
+      "Eine Spirale."
+    ],
+    [
+      "Der Himmel",
+      "deiner Geburt."
+    ],
+    [
+      "Tipp es ein.",
+      "Schon sitzt es."
+    ],
+    [
+      "Deine Zeit",
+      "gehört dir."
+    ],
+    [
+      "Ein Traum wächst",
+      "Schritt für Schritt."
+    ]
+  ],
+  "subs": [
+    "Deine ganze Woche auf einer Spirale.",
+    "Deine Pläne auf der Bahn der Erde.",
+    "88 Sternbilder, über ihren eigenen Sternen.",
+    "Vom Tag deiner Geburt bis in die Zukunft.",
+    "Dein Geburtshoroskop und der Himmel heute.",
+    "Ein Satz genügt: Tag, Uhrzeit, Ort.",
+    "Kein Konto, keine Werbung, kein Tracking.",
+    "Teil ihn auf, jeder Schritt findet seinen Tag."
+  ],
+  "sentence": "Kaffee morgen 20:00 @Altona",
+  "soon": "Bald im App Store",
+  "get": "Im App Store laden",
+  "label": {
+    "day": "Tag",
+    "week": "Woche",
+    "month": "Monat",
+    "year": "Jahr",
+    "life": "Leben",
+    "now": "Jetzt",
+    "support": "Hilfe",
+    "privacy": "Datenschutzerklärung"
+  },
+  "skyBook": {
+    "id": "sky",
+    "title": "Himmel",
+    "summary": "Der erste Kalender stand über unseren Köpfen.",
+    "blocks": [
+      [
+        "q",
+        "Darum hält man die Zeit für die Bewegung der Himmelskugel: weil die anderen Bewegungen an ihr gemessen werden.",
+        "Aristoteles, Physik, IV, 14",
+        "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+        "t",
+        "Ein Tag ist eine Drehung der Erde. Ein Jahr ist eine Reise um die Sonne. Und der Monat hat sogar seinen Namen vom Mond. Der Kalender kam von dort herab und vergaß dann, woher er kam. Wir haben ihn an seinen Platz zurückgestellt."
+      ],
+      [
+        "t",
+        "Darum sind auf der Spirale die Nächte dunkel und die Tage hell: nach der Sonne des Ortes, an dem du bist."
+      ],
+      [
+        "h",
+        "Was wir entschieden haben"
+      ],
+      [
+        "p",
+        "Kein Schmuck, sondern Berechnung",
+        "Sonne, Mond und Planeten werden dort gezeichnet, wo sie in diesem Moment stehen. Im Sonnensystem ist dein Kalender die wirkliche Bahn der Erde."
+      ],
+      [
+        "p",
+        "Respekt vor den alten Karten",
+        "Die Sternbildfiguren wurden nach dem Atlas von Hevelius aus dem Jahr 1690 und anderen alten Karten neu gezeichnet und dann auf die wirklichen Sterne gesetzt."
+      ],
+      [
+        "p",
+        "Wir schützen die Dunkelheit",
+        "Die Nachtsicht färbt die ganze App rot, damit deine Augen beim Blick zu den Sternen an die Dunkelheit gewöhnt bleiben."
+      ]
+    ]
+  },
+  "astrologyBook": {
+    "id": "astrology",
+    "title": "Astrologie",
+    "summary": "Messung ist das eine, Überlieferung das andere.",
+    "blocks": [
+      [
+        "q",
+        "… das Kind nicht mit dem Bade ausschütten.",
+        "Kepler, Tertius Interveniens (1610), vom Titelblatt",
+        "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+        "t",
+        "Kepler schrieb das an jene, die den Sternaberglauben zu Recht verwarfen und dabei die Astrologie im Ganzen wegwarfen. Seit Jahrtausenden suchen Menschen sich selbst im Himmel. Wir schauen darauf nicht herab, verwechseln es aber auch nicht mit Messung."
+      ],
+      [
+        "h",
+        "Was wir entschieden haben"
+      ],
+      [
+        "p",
+        "Aus, bis du sie einschaltest",
+        "Eine Tür für alle, die neugierig sind; den anderen steht sie nicht im Weg."
+      ],
+      [
+        "p",
+        "Zwei getrennte Sprachen",
+        "Wo ein Planet steht, ist gemessen; was er bedeuten soll, ist Überlieferung. Wir schreiben beides immer getrennt."
+      ]
+    ]
+  }
+}

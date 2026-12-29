@@ -90,6 +90,12 @@ export default function LanguageSwitcher({
   const changeLanguage = async (code: string) => {
     try {
       await i18n.changeLanguage(code)
+      // An address with ?lang= would bring the old language back on reload
+      const url = new URL(window.location.href)
+      if (url.searchParams.has('lang')) {
+        url.searchParams.set('lang', code)
+        window.history.replaceState(null, '', url)
+      }
       toast.success(t('toast.language.success'))
       trackEvent('language_change', {
         section: 'language_switcher',

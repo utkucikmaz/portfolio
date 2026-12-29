@@ -29,14 +29,14 @@
       "title": "Sertifikalar",
       "ironhack": {
         "name": "Ironhack",
-        "logo": "/logo/ironhack.png",
+        "logo": "/logo/ironhack.webp",
         "title": "Full Stack Web Geliştirme Bootcamp",
         "duration": "400 Saat",
         "year": "2023"
       },
       "digihome": {
         "name": "Digihome Schooling",
-        "logo": "/logo/digihome.png",
+        "logo": "/logo/digihome.webp",
         "title": "Full Stack Web Geliştirme Bootcamp",
         "duration": "400 Saat",
         "year": "2022"
@@ -150,6 +150,9 @@
     "code": "Kod",
     "live": "Canlı",
     "privateRepo": "GitHub deposu gizlidir.",
+    "volute": {
+      "description": "Zamanı bir spiral olarak çizen iPhone takvimi: günün, yılın ve bütün ömrün, üzerinde gerçek gökyüzüyle."
+    },
     "plantiq": {
       "description": "AI destekli bitki tanımlama ve bakım platformu. Uzman bahçıvanlık tavsiyeleri için görüntü tanıma ve GPT entegrasyonu kullanır."
     },

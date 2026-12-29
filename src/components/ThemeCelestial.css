@@ -1,0 +1,102 @@
+/* Everything that moves here moves by opacity and transform alone, so the
+   browser draws each cloud and each layer of stars once and never again. */
+.sky {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 35vh;
+  z-index: -10;
+  overflow: hidden;
+  contain: strict;
+}
+
+.sky-ground,
+.sky-ground::after,
+.sky-stars {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.sky-ground {
+  background: linear-gradient(to bottom, #87ceeb, #bfe9ff, transparent);
+}
+
+.sky-ground::after {
+  content: '';
+  background: linear-gradient(to bottom, #020205, #0f1724, transparent);
+  transition: opacity 1.5s ease-in-out;
+}
+
+.sky-stars {
+  transition: opacity 1.5s ease-in-out;
+}
+
+.sky-day .sky-stars,
+.sky-day .sky-ground::after {
+  opacity: 0;
+}
+
+.sky-night .sky-ground {
+  background: none;
+}
+
+.sky-twinkle {
+  width: 100%;
+  height: 100%;
+  animation: sky-twinkle 8s ease-in-out infinite alternate;
+}
+
+.sky-cloud {
+  position: absolute;
+  left: 0;
+  margin: -75px 0 0 -300px;
+  animation:
+    sky-drift 60s linear infinite,
+    sky-wobble 12s ease-in-out infinite alternate;
+  will-change: translate, transform;
+}
+
+.sky-cloud svg {
+  overflow: visible;
+  filter: blur(6px);
+}
+
+.sky-night .sky-cloud svg {
+  filter: blur(18px);
+}
+
+.sky-resting * {
+  animation-play-state: paused !important;
+}
+
+@keyframes sky-twinkle {
+  from {
+    opacity: 0.6;
+  }
+}
+
+@keyframes sky-drift {
+  to {
+    translate: calc(100vw + 600px) 0;
+  }
+}
+
+@keyframes sky-wobble {
+  from {
+    transform: translateY(-6px);
+  }
+  to {
+    transform: translateY(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sky-twinkle {
+    animation: none;
+  }
+
+  .sky-cloud {
+    animation-play-state: paused;
+  }
+}

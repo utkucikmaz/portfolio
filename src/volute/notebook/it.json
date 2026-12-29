@@ -1,0 +1,638 @@
+{
+ "title": "Il quaderno di Volute",
+ "motto": "Adesso è il tempo che si ripiega su se stesso.",
+ "how": "Ogni tema è il pensiero dietro una decisione che abbiamo preso nell’app. Leggili in ordine o comincia da quello che ti incuriosisce.",
+ "parts": [
+  {
+   "title": "La forma del tempo",
+   "topics": [
+    {
+     "id": "spiral",
+     "title": "Perché una spirale?",
+     "summary": "Una linea che ritorna e che va avanti.",
+     "blocks": [
+      [
+       "q",
+       "Mutata eppure la stessa, risorgo.",
+       "Jakob Bernoulli, iscrizione della spirale sulla sua lapide",
+       "Eadem mutata resurgo."
+      ],
+      [
+       "t",
+       "Una griglia rende uguali tutti i giorni: stessa casella, stessa misura, messi in fila e lasciati indietro. Eppure i mattini ritornano, le stagioni ritornano, i compleanni ritornano; ma nessuno nello stesso punto, sempre un giro più in là."
+      ],
+      [
+       "t",
+       "Un cerchio si ripete soltanto. Una linea si allontana soltanto. La spirale fa le due cose insieme. Anche il nostro nome viene da lì: la voluta è il ricciolo del guscio della chiocciola e dei capitelli delle colonne antiche."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Una forma, ogni scala",
+       "Giorno, settimana, mese, anno e vita sono la stessa spirale. Avvicinandoti non passi a un’altra schermata: entri più a fondo nello stesso tempo."
+      ],
+      [
+       "p",
+       "La griglia l’abbiamo tenuta",
+       "Il calendario lineare è lì accanto. A volte serve proprio una casella."
+      ]
+     ]
+    },
+    {
+     "id": "now",
+     "title": "Ora",
+     "summary": "Dove tutti i giri si incontrano.",
+     "blocks": [
+      [
+       "q",
+       "Che cos’è dunque il tempo? Se nessuno me lo chiede, lo so; se voglio spiegarlo a chi me lo chiede, non lo so.",
+       "Agostino, Confessioni, XI",
+       "Quid est ergo tempus? Si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio."
+      ],
+      [
+       "t",
+       "Il tempo non passa come una linea; si avvolge verso l’interno. Ogni giro abbraccia quello prima e, proprio al centro, dove tutti i giri si raccolgono, appare un punto: adesso. Adesso non è solo un’altra posizione su una linea; è il luogo che il ripiegarsi stesso crea."
+      ],
+      [
+       "t",
+       "In quel punto ogni passato fissato e ogni futuro possibile e non ancora scelto riposano insieme. Li contiene tutti senza ridursi a nessuno di essi, per questo è troppo piccolo per essere misurato. Il passato si è avvolto verso l’interno e si è fissato; il futuro attende nei giri che ancora si aprono verso l’esterno."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Tornare ad adesso è sempre facile",
+       "Anche a cent’anni da qui, basta toccare due volte l’ora al centro. In un calendario ci si può perdere; non c’è bisogno di restarci."
+      ]
+     ]
+    },
+    {
+     "id": "relative",
+     "title": "Tempo relativo",
+     "summary": "Il vicino in ore, il lontano in anni.",
+     "blocks": [
+      [
+       "q",
+       "Ogni corpo di riferimento (sistema di coordinate) ha un tempo suo proprio…",
+       "Einstein, Sulla teoria della relatività speciale e generale, § 9",
+       "Jeder Bezugskörper (Koordinatensystem) hat seine besondere Zeit …"
+      ],
+      [
+       "t",
+       "Più una cosa è vicina ad adesso, più fine è la scala su cui si trova: oggi si legge in ore, il mese scorso in giorni, la tua infanzia in anni. La spirale quindi non è un solo righello: mostra il vicino a passi fini e il lontano a passi ampi."
+      ],
+      [
+       "t",
+       "La frase di Einstein riguarda la fisica, la nostra lo sguardo. In comune hanno questo: il tempo si legge da dove ci si trova."
+      ],
+      [
+       "t",
+       "Leggi la spirale come una mappa: i periodi intensi si alzano come colline, i giorni tranquilli si distendono come valli. Notte e giorno, stagioni, fasi lunari e il tuo sonno formano il terreno; i tuoi eventi attraversano questo paesaggio."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "La pienezza è un’altezza, non un numero",
+       "A un numero si rende conto, un paesaggio si guarda soltanto. Se i numeri ti incuriosiscono, li trovi in Sintesi."
+      ]
+     ]
+    },
+    {
+     "id": "life",
+     "title": "Tu e la tua vita",
+     "summary": "Contiamo i giorni che hai vissuto, non quelli che restano.",
+     "blocks": [
+      [
+       "q",
+       "Sappi dunque che la tua vera vita è il giorno in cui ti trovi.",
+       "Bediüzzaman Said Nursi, Le Parole, 21ª Parola",
+       "Öyle ise, hakîkî ömrünü bulunduğun gün bil."
+      ],
+      [
+       "t",
+       "Nemmeno tu sei un punto su una linea del tempo retta. Sei un centro formato dal tuo passato che si ripiega verso l’interno, aperto alle tue possibilità. La spirale disegna il tempo e chi lo vive con la stessa forma."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Nessun conto alla rovescia",
+       "Scriviamo a quale giorno della tua vita sei, non quanti ne restano. Nessuno lo sa, e noi non facciamo finta di saperlo. L’orizzonte futuro in 3D non è una previsione, solo quanto lontano stai guardando; lo cambi in Impostazioni."
+      ],
+      [
+       "p",
+       "Perché chiediamo la tua data di nascita",
+       "Perché la spirale abbia un inizio. Da lì si calcolano la tua età, la spirale della tua vita e, se vuoi, il tuo tema natale."
+      ]
+     ]
+    },
+    {
+     "id": "steps",
+     "title": "Perché una felce?",
+     "summary": "Una cosa grande comincia con un piccolo passo.",
+     "blocks": [
+      [
+       "q",
+       "Un albero che a stento si può abbracciare nasce da un germoglio sottile come un capello.",
+       "Laozi, Tao Te Ching, 64",
+       "合抱之木，生於毫末。"
+      ],
+      [
+       "t",
+       "Una foglia di felce nasce arrotolata: tutti i suoi rami sono già dentro prima che si apra. Anche un progetto è così. Non puoi vederlo tutto in un giorno, ma puoi vedere quale ramo è pronto ad aprirsi."
+      ],
+      [
+       "t",
+       "Un calendario scrive accanto alle ore quello che farai, ma non dice che cosa viene prima, né perché. I progetti servono a questo: la tua meta, i rami che ci portano e un passo che puoi fare questa settimana."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Un ramo, non una lavagna",
+       "Non sposti schede da una colonna all’altra. Quando una cosa è finita, quello che l’aspettava si apre da solo."
+      ],
+      [
+       "p",
+       "Puoi lasciarlo vuoto",
+       "Bastano un nome e una parte. Se non sai quanto ci vorrà, non insistiamo."
+      ],
+      [
+       "p",
+       "Che cosa ti fermerebbe?",
+       "La maggior parte delle cose non si ferma per pigrizia, ma perché manca qualcosa: una persona, un luogo, un permesso. Scrivilo e il primo passo diventa chiaro."
+      ],
+      [
+       "p",
+       "Nessun contatore dei ritardi",
+       "Se qualcosa che avevi previsto non è successo, scegli un’altra ora. Non vedrai punti, percentuali o avvisi rossi."
+      ],
+      [
+       "p",
+       "Un’ora viene da qualche parte",
+       "Quando dai un’ora in più a un progetto, ti chiediamo da dove la prendi. Un giorno ha ventiquattro ore; non lo nascondiamo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Il senso del tempo",
+   "topics": [
+    {
+     "id": "sky",
+     "title": "Cielo",
+     "summary": "Il primo calendario era sopra le nostre teste.",
+     "blocks": [
+      [
+       "q",
+       "Per questo si crede che il tempo sia il movimento della sfera: perché gli altri movimenti si misurano con esso.",
+       "Aristotele, Fisica, IV, 14",
+       "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+       "t",
+       "Un giorno è un giro della Terra su sé stessa. Un anno, un viaggio intorno al Sole. E il mese è nato dalla Luna. Il calendario è sceso da lassù e poi ha dimenticato da dove veniva. Noi l’abbiamo rimesso al suo posto."
+      ],
+      [
+       "t",
+       "Per questo sulla spirale le notti sono scure e i giorni chiari: secondo il Sole del luogo in cui ti trovi."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Non un ornamento, un calcolo",
+       "Il Sole, la Luna e i pianeti sono disegnati dove si trovano in quel momento. Nel Sistema solare, il tuo calendario è il percorso reale della Terra."
+      ],
+      [
+       "p",
+       "Rispetto per le carte antiche",
+       "Le figure delle costellazioni sono state ridisegnate a partire dall’atlante di Hevelius del 1690 e da altre carte antiche, poi posate sulle stelle reali."
+      ],
+      [
+       "p",
+       "Proteggiamo il buio",
+       "La visione notturna tinge di rosso tutta l’app: così, mentre guardi le stelle, i tuoi occhi restano abituati al buio."
+      ]
+     ]
+    },
+    {
+     "id": "astrology",
+     "title": "Astrologia",
+     "summary": "La misura è una cosa, la tradizione un’altra.",
+     "blocks": [
+      [
+       "q",
+       "…non buttate via il bambino con l’acqua del bagno.",
+       "Keplero, Tertius Interveniens (1610), dal frontespizio",
+       "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+       "t",
+       "Keplero lo scrisse a chi, rifiutando a ragione la superstizione delle stelle, gettava via l’astrologia tutta intera. Da millenni gli esseri umani cercano sé stessi nel cielo. Non lo disprezziamo, ma non lo confondiamo nemmeno con la misura."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Spenta finché non la accendi",
+       "Una porta per chi è curioso; agli altri non sbarra la strada."
+      ],
+      [
+       "p",
+       "Due lingue separate",
+       "La posizione di un pianeta è una misura, il significato che gli si dà è tradizione. Le scriviamo sempre separate."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "L’intervallo del tempo",
+   "topics": [
+    {
+     "id": "still",
+     "title": "La pagina ferma",
+     "summary": "L’unico luogo che non gira.",
+     "blocks": [
+      [
+       "t",
+       "Questo è un santuario per chi si ripara dalla velocità vertiginosa del tempo. In Volute tutto gira; e in mezzo a tutto ciò che gira c’è un luogo che non gira."
+      ],
+      [
+       "q",
+       "Trenta raggi convergono in un mozzo; è il vuoto che c’è dentro a rendere utile il carro.",
+       "Laozi, Tao Te Ching, 11",
+       "三十輻共一轂，當其無，有車之用。"
+      ],
+      [
+       "t",
+       "I calendari scambiano un’ora vuota per uno spazio da riempire. Ma il tempo vuoto non è tempo non vissuto. Questa pagina esiste per lodarlo."
+      ],
+      [
+       "h",
+       "Come si usa"
+      ],
+      [
+       "p",
+       "L’ingresso",
+       "Sulla spirale 2D, tocca le parole che dicono a quale giorno della tua vita sei. Tutto ciò che sta sulla spirale si alza dal suo posto e si ritira verso i bordi."
+      ],
+      [
+       "p",
+       "Le ombre sul bordo",
+       "I tuoi ultimi sette giorni: non un difetto, ma la traccia di ciò che hai vissuto. Ciò che hai in programma non lascia ombra, perché non è ancora accaduto."
+      ],
+      [
+       "p",
+       "Quello che sta dietro",
+       "Inclina il dispositivo o trascina il dito: appaiono settimane, stagioni, anni. Per quanto ti allunghi, si ritirano piano; il passato si guarda, ma non si trattiene."
+      ],
+      [
+       "p",
+       "Luce",
+       "Il colore del cielo a quest’ora, dove ti trovi."
+      ],
+      [
+       "p",
+       "Poi, niente",
+       "Se aspetti senza toccare, se ne vanno anche le ombre. Per uscire, tocca lo schermo."
+      ],
+      [
+       "h",
+       "Chi ha pensato il vuoto"
+      ],
+      [
+       "t",
+       "Questi pensieri non dicono tutti la stessa cosa, e sono più profondi di ciò che diciamo noi. Da loro abbiamo preso solo la direzione."
+      ],
+      [
+       "q",
+       "Tutti conoscono l’utilità dell’utile; nessuno conosce l’utilità dell’inutile.",
+       "Zhuangzi, 4",
+       "人皆知有用之用，而莫知無用之用也。"
+      ],
+      [
+       "q",
+       "Amo che la mia vita abbia un ampio margine.",
+       "Thoreau, Walden",
+       "I love a broad margin to my life."
+      ],
+      [
+       "q",
+       "Poiché l’officina dell’arte di Dio è il non essere…",
+       "Rumi, Masnavi, II",
+       "کارگاه صنع حق چون نیستیست"
+      ],
+      [
+       "p",
+       "Ma · 間",
+       "In giapponese, l’intervallo fra due cose: il silenzio fra i suoni, la distanza fra le pietre. Non lo spazio che avanza, ma quello che lega le due."
+      ],
+      [
+       "q",
+       "Un barzakh è ciò che separa due cose senza mai pendere verso una di esse, come la linea fra l’ombra e il sole.",
+       "Ibn Arabi, Le rivelazioni meccane, capitolo 63",
+       "البرزخ عبارة عن أمر فاصل بين أمرين لا يكون متطرفا أبدا كالخط الفاصل بين الظل والشمس"
+      ],
+      [
+       "p",
+       "Barzakh · برزخ",
+       "Lo spazio di mezzo che insieme separa due cose e le unisce. Così è anche il passaggio dal calendario a questa pagina."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Lì non si conta niente",
+       "Non misuriamo quanto tempo ci hai passato, non lo conserviamo, non ti consigliamo nulla. Perché anche il riposo non diventi un compito."
+      ]
+     ]
+    },
+    {
+     "id": "presence",
+     "title": "Nel presente",
+     "summary": "Non guardare il tempo, ma entrarci.",
+     "blocks": [
+      [
+       "q",
+       "Il tempo è il Come.",
+       "Heidegger, Il concetto di tempo (1924)",
+       "Die Zeit ist das Wie."
+      ],
+      [
+       "t",
+       "A volte il tempo non va guardato: bisogna entrarci. Per questo c’è un timer tranquillo per la concentrazione, la meditazione e la preghiera."
+      ],
+      [
+       "q",
+       "Il sufi è figlio dell’istante, amico mio; dire «domani» non è tra le condizioni della Via.",
+       "Rumi, Masnavi, I",
+       "صوفی ابن‌الوقت باشد ای رفیق\nنیست فردا گفتن از شرط طریق"
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Il tempo che passi trova il suo posto",
+       "Quando lo salvi si posa sulla spirale, perché il calendario mostri non solo i tuoi piani, ma anche ciò che hai vissuto davvero."
+      ],
+      [
+       "p",
+       "Non ti diciamo qual è la tua fede",
+       "La preghiera non è stata fatta per una sola tradizione. Scegli tu quale."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La nostra parola",
+   "topics": [
+    {
+     "id": "line",
+     "title": "La linea",
+     "summary": "Che cosa si disegna e che cosa no.",
+     "blocks": [
+      [
+       "q",
+       "L’arte non ripete il visibile, ma rende visibile.",
+       "Paul Klee, Confessione creatrice (1920)",
+       "Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar."
+      ],
+      [
+       "t",
+       "La linea della spirale è fatta per essere letta. Gli eventi del cielo e i giorni speciali non la interrompono; si posano fra gli anelli come piccoli segni."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Incisione, non neon",
+       "Linee sottili, oro, i colori della carta e della notte. Ciò che si guarda a lungo non ha bisogno di gridare."
+      ],
+      [
+       "p",
+       "Perché tutti possano leggerla",
+       "VoiceOver legge la spirale, il testo cresce con te e, se «Riduci movimento» è attivo, niente vola qua e là."
+      ]
+     ]
+    },
+    {
+     "id": "quiet",
+     "title": "Il silenzio",
+     "summary": "Un calendario che non ti richiama.",
+     "blocks": [
+      [
+       "q",
+       "Tutta l’infelicità degli uomini viene da una cosa sola: non saper restare in quiete in una stanza.",
+       "Pascal, Pensieri, 139",
+       "… tout le malheur des hommes vient d’une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre."
+      ],
+      [
+       "t",
+       "Il compito di un calendario non è tenerti davanti allo schermo, ma rimandarti alla vita."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Non ti diciamo che ci manchi",
+       "Le notifiche servono per i promemoria che imposti e per pochi avvisi che puoi vedere e disattivare in Impostazioni. Nessuna arriva per richiamarti nell’app."
+      ],
+      [
+       "p",
+       "Non teniamo serie",
+       "Non c’è un contatore delle settimane in cui non hai saltato nulla. Anche fermarsi una settimana fa parte della vita."
+      ],
+      [
+       "p",
+       "Niente pubblicità, niente abbonamento",
+       "Tutte le funzioni sono disponibili. Non vendiamo la tua attenzione, perché non è nostra."
+      ]
+     ]
+    },
+    {
+     "id": "honest",
+     "title": "L’onestà",
+     "summary": "Scriviamo anche ciò che non sappiamo.",
+     "blocks": [
+      [
+       "q",
+       "Dire «lo so» di ciò che si sa e «non lo so» di ciò che non si sa: questo è sapere.",
+       "Confucio, Dialoghi, 2.17",
+       "知之爲知之，不知爲不知，是知也。"
+      ],
+      [
+       "t",
+       "Un bell’errore è più pericoloso di una brutta verità. Volute cerca di essere bello, ma prima di tutto giusto."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Quando esageriamo, lo diciamo",
+       "Se in un modello qualcosa è ingrandito, è scritto accanto."
+      ],
+      [
+       "p",
+       "L’approssimato si chiama approssimato",
+       "Non travestiamo da certo un numero incerto. Le pagine del cielo dicono anche da dove vengono i dati."
+      ]
+     ]
+    },
+    {
+     "id": "yours",
+     "title": "La riservatezza",
+     "summary": "Il tuo tempo è tuo.",
+     "blocks": [
+      [
+       "q",
+       "Tutto è di altri, Lucilio; solo il tempo è nostro.",
+       "Seneca, Lettere a Lucilio, 1",
+       "Omnia, Lucili, aliena sunt, tempus tantum nostrum est."
+      ],
+      [
+       "t",
+       "Un calendario è uno dei quaderni più intimi di una persona: sa chi hai incontrato, che cosa aspetti, a volte quando hai dormito."
+      ],
+      [
+       "h",
+       "Che cosa abbiamo deciso"
+      ],
+      [
+       "p",
+       "Nessun account, nessun nostro server",
+       "Il tuo calendario resta sul tuo dispositivo; si sincronizza con il tuo iCloud se lo attivi, e con i tuoi calendari se li colleghi. Noi non possiamo vederlo."
+      ],
+      [
+       "p",
+       "Non leggiamo senza chiedere",
+       "Calendario, posizione, salute: per ognuno si chiede prima il permesso. I tuoi dati sulla salute vengono solo letti."
+      ],
+      [
+       "p",
+       "Che cosa esce dal dispositivo",
+       "Per il meteo, ad Apple va una posizione; quello che farai a quell’ora no."
+      ]
+     ]
+    },
+    {
+     "id": "does",
+     "title": "Cosa fa Volute",
+     "summary": "Tutto, una riga per cosa.",
+     "blocks": [
+      [
+       "q",
+       "Ogni cosa ha il suo momento, e ogni faccenda sotto il cielo il suo tempo.",
+       "Qoelet 3,1",
+       "לַכֹּל זְמָן וְעֵת לְכָל־חֵפֶץ תַּחַת הַשָּׁמָיִם"
+      ],
+      [
+       "p",
+       "Spirale 2D",
+       "Scale Giorno, Settimana, Mese, Anno e Vita; scorri, ingrandisci, blocca un intervallo."
+      ],
+      [
+       "p",
+       "Spirale della vita 3D",
+       "Un’unica spirale dalla tua nascita al futuro; un giro può durare pochi minuti o dieci anni."
+      ],
+      [
+       "p",
+       "Sistema solare",
+       "Il vero percorso della Terra diventa il tuo calendario; pianeti, lune, sonde e costellazioni sono dove si trovano adesso."
+      ],
+      [
+       "p",
+       "Calendario lineare",
+       "Le viste giorno, settimana, mese e anno che conosci, con elenco, ricerca e analisi."
+      ],
+      [
+       "p",
+       "Aggiungi scrivendo",
+       "Scrivi “cena con Deniz venerdì 20:00” e trova il suo posto; per cambiarlo basta “posticipa 1 giorno”."
+      ],
+      [
+       "p",
+       "Progetti",
+       "Scrivi un obiettivo e lascialo ramificare come una felce; ogni prossimo passo trova il suo momento sulla spirale."
+      ],
+      [
+       "p",
+       "Tempo relativo",
+       "Adesso al centro; una spirale che si allarga con la distanza, sopra una mappa in rilievo di quanto è pieno il tuo tempo."
+      ],
+      [
+       "p",
+       "Cielo",
+       "Notte e giorno, fasi lunari, eclissi, sciami di meteore; quale pianeta vedere stanotte e quando e, con la fotocamera, quale stella è quale."
+      ],
+      [
+       "p",
+       "Astrologia",
+       "Se vuoi: tema natale, transiti e ritorni; ciò che è misurato è separato dalla tradizione. Spento finché non lo attivi."
+      ],
+      [
+       "p",
+       "Nel presente",
+       "Un timer per concentrazione, meditazione e preghiera; il tempo che dedichi prende posto sulla spirale."
+      ],
+      [
+       "p",
+       "Pagina vuota",
+       "Il tuo calendario si ritira per un po’ e resta la luce del cielo. Non c’è niente da fare."
+      ],
+      [
+       "p",
+       "Apple Health",
+       "Se vuoi, sonno e allenamenti appaiono sulla spirale (sola lettura)."
+      ],
+      [
+       "p",
+       "I tuoi calendari",
+       "Sincronizzazione nei due sensi con Calendario Apple, inviti, promemoria; iCloud tra i tuoi dispositivi."
+      ],
+      [
+       "p",
+       "Ovunque",
+       "Apple Watch, widget, Attività in tempo reale, Siri e Comandi rapidi, Spotlight."
+      ],
+      [
+       "p",
+       "Privacy",
+       "I tuoi eventi restano sul tuo dispositivo; nessun account, nessuna pubblicità e nessun nostro server."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

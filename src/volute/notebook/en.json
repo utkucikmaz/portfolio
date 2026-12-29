@@ -1,0 +1,638 @@
+{
+ "title": "The Volute Notebook",
+ "motto": "Now is time folding in on itself.",
+ "how": "Each topic is the thinking behind a decision we made in the app. Read them in order, or start with whatever makes you curious.",
+ "parts": [
+  {
+   "title": "The shape of time",
+   "topics": [
+    {
+     "id": "spiral",
+     "title": "Why a spiral?",
+     "summary": "A line that comes back and moves on.",
+     "blocks": [
+      [
+       "q",
+       "Changed and yet the same, I rise again.",
+       "Jakob Bernoulli, inscribed with the spiral on his tombstone",
+       "Eadem mutata resurgo."
+      ],
+      [
+       "t",
+       "A grid makes every day look alike: the same box, the same size, set side by side and left behind. Yet mornings return, seasons return, birthdays return; and none of them to the same place, always one turn further."
+      ],
+      [
+       "t",
+       "A circle only repeats. A line only moves away. A spiral does both at once. Our name comes from there too: a volute is the scroll in a snail’s shell and on the capitals of old columns."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "One shape, every scale",
+       "Day, week, month, year and life are the same spiral. Zooming in doesn’t take you to another screen; you go deeper into the same time."
+      ],
+      [
+       "p",
+       "We kept the grid",
+       "The linear calendar stands right beside it. Sometimes a box is exactly what one needs."
+      ]
+     ]
+    },
+    {
+     "id": "now",
+     "title": "Now",
+     "summary": "Where all the turns meet.",
+     "blocks": [
+      [
+       "q",
+       "What, then, is time? If no one asks me, I know; if I want to explain it to someone who asks, I do not know.",
+       "Augustine, Confessions, XI",
+       "Quid est ergo tempus? Si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio."
+      ],
+      [
+       "t",
+       "Time doesn’t run past like a line; it curls inward. Each turn wraps around the one before, and at the very centre, where all the turns gather, a point appears: now. Now isn’t just another position on a line; it is the place the fold itself creates."
+      ],
+      [
+       "t",
+       "In that point every fixed past and every possible, not-yet-chosen future rest at once. It holds them all and is reduced to none of them, which is why it is too small to measure. The past has wound inward and settled; the future waits in the turns still opening outward."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "Coming back to now is always easy",
+       "Even a hundred years away, two taps on the clock in the middle are enough. You may lose yourself in a calendar; you shouldn’t have to stay lost."
+      ]
+     ]
+    },
+    {
+     "id": "relative",
+     "title": "Relative time",
+     "summary": "What is near in hours, what is far in years.",
+     "blocks": [
+      [
+       "q",
+       "Every body of reference (system of coordinates) has a time of its own…",
+       "Einstein, On the Special and the General Theory of Relativity, § 9",
+       "Jeder Bezugskörper (Koordinatensystem) hat seine besondere Zeit …"
+      ],
+      [
+       "t",
+       "The closer something is to now, the smaller the scale it lives on: today reads in hours, last month in days, your childhood in years. So the spiral isn't one ruler – it shows what is near in fine steps and what is far in wide ones."
+      ],
+      [
+       "t",
+       "Einstein’s sentence is about physics, ours about looking. What they share: time is read from where you stand."
+      ],
+      [
+       "t",
+       "Read the spiral like a map: busy stretches rise like hills, quiet days lie like valleys. Night and day, the seasons, the moon's phases and your sleep make the ground; your events travel across this landscape."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "Fullness is a height, not a number",
+       "A number asks for an account; a landscape only asks to be looked at. If you are curious about the numbers, they are in Summary."
+      ]
+     ]
+    },
+    {
+     "id": "life",
+     "title": "You and your life",
+     "summary": "We count the days you have lived, not the ones left.",
+     "blocks": [
+      [
+       "q",
+       "So then, know your true life to be the day you are in.",
+       "Bediüzzaman Said Nursi, The Words, 21st Word",
+       "Öyle ise, hakîkî ömrünü bulunduğun gün bil."
+      ],
+      [
+       "t",
+       "You aren’t a dot on a straight timeline either. You are a centre formed by your own past folding inward, open to your own possibilities. The spiral draws time and the one who lives it in the same shape."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "No countdown",
+       "We write which day of your life this is, not how many are left. Nobody knows that, and we don’t pretend to. The future horizon in 3D isn’t a forecast, only how far you are looking; you change it in Settings."
+      ],
+      [
+       "p",
+       "Why we ask for your date of birth",
+       "So that the spiral has a beginning. Your age, the spiral of your life and, if you like, your birth chart are worked out from it."
+      ]
+     ]
+    },
+    {
+     "id": "steps",
+     "title": "Why a fern?",
+     "summary": "Something big begins with a small step.",
+     "blocks": [
+      [
+       "q",
+       "A tree too wide to embrace grows from a sprout as fine as a hair.",
+       "Laozi, Tao Te Ching, 64",
+       "合抱之木，生於毫末。"
+      ],
+      [
+       "t",
+       "A fern leaf is born curled: all its branches are inside before it opens. A project is like that too. You can’t see all of it in a day, but you can see which branch is ready to open."
+      ],
+      [
+       "t",
+       "A calendar writes what you will do next to the hours, but it doesn’t say which comes first, or why. That is what projects are for: your goal, the branches that lead to it, and one step you can take this week."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "A branch, not a board",
+       "You don’t move cards from column to column. When one thing is done, what was waiting for it opens by itself."
+      ],
+      [
+       "p",
+       "You can leave it empty",
+       "A name and one part are enough. If you don’t know how long something takes, we don’t keep asking."
+      ],
+      [
+       "p",
+       "What would stop you?",
+       "Most things don’t stop out of laziness but because something is missing: a person, a place, a permit. Write it down and your first step becomes clear."
+      ],
+      [
+       "p",
+       "No counter for delays",
+       "If something you planned didn’t happen, you choose a new time. You won’t see points, percentages or a red warning."
+      ],
+      [
+       "p",
+       "An hour comes from somewhere",
+       "When you give a project another hour, we ask what you take it from. A day has twenty-four hours; we don’t hide that."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The meaning of time",
+   "topics": [
+    {
+     "id": "sky",
+     "title": "Sky",
+     "summary": "The first calendar was above our heads.",
+     "blocks": [
+      [
+       "q",
+       "That is why time is thought to be the movement of the sphere: because the other movements are measured by it.",
+       "Aristotle, Physics, IV, 14",
+       "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+       "t",
+       "A day is one turn of the Earth. A year is one journey around the Sun. The month even takes its name from the Moon. The calendar came down from there, then forgot where it came from. We put it back in its place."
+      ],
+      [
+       "t",
+       "That is why nights are dark and days are light on the spiral: by the Sun of the place where you are."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "Not decoration, but calculation",
+       "The Sun, the Moon and the planets are drawn where they are at that moment. In the Solar System, your calendar is the Earth’s real path."
+      ],
+      [
+       "p",
+       "Respect for the old charts",
+       "The constellation figures were redrawn after Hevelius’s atlas of 1690 and other old charts, then set upon the real stars."
+      ],
+      [
+       "p",
+       "We protect the dark",
+       "Night vision turns the whole app red, so your eyes stay used to the dark while you look at the stars."
+      ]
+     ]
+    },
+    {
+     "id": "astrology",
+     "title": "Astrology",
+     "summary": "What is measured is one thing, tradition another.",
+     "blocks": [
+      [
+       "q",
+       "…do not throw the child out with the bathwater.",
+       "Kepler, Tertius Interveniens (1610), from the title page",
+       "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+       "t",
+       "Kepler wrote this to those who, rightly rejecting the superstition of the stars, threw out astrology altogether. For thousands of years people have looked for themselves in the sky. We don’t look down on that, but we don’t confuse it with measurement either."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "Off until you switch it on",
+       "A door for the curious; it stands in no one else’s way."
+      ],
+      [
+       "p",
+       "Two separate languages",
+       "Where a planet stands is measured; what it is said to mean is tradition. We always write the two apart."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The space between",
+   "topics": [
+    {
+     "id": "still",
+     "title": "The still page",
+     "summary": "The only place that doesn’t turn.",
+     "blocks": [
+      [
+       "t",
+       "This is a sanctuary for whoever shelters from the dizzying speed of time. In Volute everything turns; and in the middle of all that turns there is a place that doesn’t."
+      ],
+      [
+       "q",
+       "Thirty spokes meet in one hub; it is the emptiness there that makes the cart useful.",
+       "Laozi, Tao Te Ching, 11",
+       "三十輻共一轂，當其無，有車之用。"
+      ],
+      [
+       "t",
+       "Calendars take an empty hour for something to be filled. But empty time is not time unlived. This page is here to praise it."
+      ],
+      [
+       "h",
+       "How to use it"
+      ],
+      [
+       "p",
+       "The way in",
+       "On the 2D spiral, tap the words that say which day of your life this is. Everything on the spiral rises from its place and withdraws to the edges."
+      ],
+      [
+       "p",
+       "The shadows at the edge",
+       "Your last seven days: not a flaw, but a trace of what you lived. What you have planned casts no shadow, because it hasn’t happened yet."
+      ],
+      [
+       "p",
+       "What lies behind",
+       "Tilt your device or drag your finger: weeks, seasons and years appear. However far you reach, they slowly withdraw; the past can be looked at, but not held."
+      ],
+      [
+       "p",
+       "Light",
+       "The colour of the sky at this hour, where you are."
+      ],
+      [
+       "p",
+       "Then nothing",
+       "If you wait without touching, the shadows leave too. To go out, tap the screen."
+      ],
+      [
+       "h",
+       "Those who thought about emptiness"
+      ],
+      [
+       "t",
+       "These thoughts don’t all say the same thing, and they run deeper than what we say. We only took our bearings from them."
+      ],
+      [
+       "q",
+       "Everyone knows the use of the useful; no one knows the use of the useless.",
+       "Zhuangzi, 4",
+       "人皆知有用之用，而莫知無用之用也。"
+      ],
+      [
+       "q",
+       "I love a broad margin to my life.",
+       "Thoreau, Walden",
+       "I love a broad margin to my life."
+      ],
+      [
+       "q",
+       "Since the workshop of God’s art is nonexistence…",
+       "Rumi, Masnavi, II",
+       "کارگاه صنع حق چون نیستیست"
+      ],
+      [
+       "p",
+       "Ma · 間",
+       "In Japanese, the interval between two things: the silence between sounds, the distance between stones. Not leftover space, but the space that ties the two together."
+      ],
+      [
+       "q",
+       "A barzakh is what separates two things and never leans towards either, like the line between shade and sun.",
+       "Ibn Arabi, The Meccan Openings, chapter 63",
+       "البرزخ عبارة عن أمر فاصل بين أمرين لا يكون متطرفا أبدا كالخط الفاصل بين الظل والشمس"
+      ],
+      [
+       "p",
+       "Barzakh · برزخ",
+       "The between that both separates two things and joins them. The passage from the calendar to this page is like that too."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "Nothing is counted there",
+       "We don’t measure how long you stayed, we don’t store it, we don’t recommend anything. So that rest doesn’t become a task as well."
+      ]
+     ]
+    },
+    {
+     "id": "presence",
+     "title": "Be Present",
+     "summary": "Not looking at time, but stepping into it.",
+     "blocks": [
+      [
+       "q",
+       "Time is the How.",
+       "Heidegger, The Concept of Time (1924)",
+       "Die Zeit ist das Wie."
+      ],
+      [
+       "t",
+       "Sometimes time isn’t to be looked at but stepped into. A quiet timer for focus, meditation and prayer is there for that."
+      ],
+      [
+       "q",
+       "The Sufi is a child of the moment, O friend; to say “tomorrow” is not among the terms of the Way.",
+       "Rumi, Masnavi, I",
+       "صوفی ابن‌الوقت باشد ای رفیق\nنیست فردا گفتن از شرط طریق"
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "The time you spend finds its place",
+       "When you save it, it settles on the spiral, so that the calendar shows not only your plans but also what you really lived."
+      ],
+      [
+       "p",
+       "We don’t tell you your faith",
+       "Prayer wasn’t made for a single tradition. You choose which one."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Our word",
+   "topics": [
+    {
+     "id": "line",
+     "title": "The line",
+     "summary": "What is drawn, and what isn’t.",
+     "blocks": [
+      [
+       "q",
+       "Art does not repeat what can be seen; it makes visible.",
+       "Paul Klee, Creative Confession (1920)",
+       "Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar."
+      ],
+      [
+       "t",
+       "The line of the spiral is there to be read. Events in the sky and special days don’t break it; they settle between the rings as small signs."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "Engraving, not neon",
+       "Fine lines, gold, the colours of paper and night. Something you look at for long has no need to shout."
+      ],
+      [
+       "p",
+       "So that everyone can read it",
+       "VoiceOver reads the spiral aloud, the text grows with you, and with Reduce Motion on nothing flies about."
+      ]
+     ]
+    },
+    {
+     "id": "quiet",
+     "title": "Silence",
+     "summary": "A calendar that doesn’t call you back.",
+     "blocks": [
+      [
+       "q",
+       "All the unhappiness of human beings comes from one single thing: not knowing how to stay at rest in a room.",
+       "Pascal, Pensées, 139",
+       "… tout le malheur des hommes vient d’une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre."
+      ],
+      [
+       "t",
+       "A calendar’s work is not to keep you at the screen but to send you back to life."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "We don’t say we miss you",
+       "Notifications are for the reminders you set and a few alerts you can see and switch off in Settings. None of them comes to call you back to the app."
+      ],
+      [
+       "p",
+       "We keep no streaks",
+       "There is no counter for how many weeks you haven’t missed. Pausing for a week is part of life too."
+      ],
+      [
+       "p",
+       "No ads, no subscription",
+       "Every feature is open. We don’t sell your attention, because it isn’t ours."
+      ]
+     ]
+    },
+    {
+     "id": "honest",
+     "title": "Honesty",
+     "summary": "We also write down what we don’t know.",
+     "blocks": [
+      [
+       "q",
+       "To say “I know” of what you know and “I don’t know” of what you don’t: that is knowing.",
+       "Confucius, Analects, 2.17",
+       "知之爲知之，不知爲不知，是知也。"
+      ],
+      [
+       "t",
+       "A beautiful error is more dangerous than an ugly truth. Volute tries to be beautiful, but first to be right."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "When we exaggerate, we say so",
+       "If something is enlarged in a model, it says so beside it."
+      ],
+      [
+       "p",
+       "Approximate is called approximate",
+       "We don’t dress up an uncertain number as a certain one. The pages of the sky also say where their data comes from."
+      ]
+     ]
+    },
+    {
+     "id": "yours",
+     "title": "Privacy",
+     "summary": "Your time belongs to you.",
+     "blocks": [
+      [
+       "q",
+       "Everything belongs to others, Lucilius; time alone is ours.",
+       "Seneca, Moral Letters, 1",
+       "Omnia, Lucili, aliena sunt, tempus tantum nostrum est."
+      ],
+      [
+       "t",
+       "A calendar is one of a person’s most private notebooks: it knows whom you met, what you are waiting for, sometimes when you slept."
+      ],
+      [
+       "h",
+       "What we decided"
+      ],
+      [
+       "p",
+       "No account, no server of ours",
+       "Your calendar stays on your device; it syncs with your own iCloud if you switch that on, and with your own calendars if you connect them. We can’t see it."
+      ],
+      [
+       "p",
+       "We don’t read without asking",
+       "Calendar, location, health: for each of them permission is asked first. Your health data is only read."
+      ],
+      [
+       "p",
+       "What leaves the device",
+       "For the weather, a location goes to Apple; what you will be doing at that hour does not."
+      ]
+     ]
+    },
+    {
+     "id": "does",
+     "title": "What Volute does",
+     "summary": "All of it, a line each.",
+     "blocks": [
+      [
+       "q",
+       "Everything has its season, and every matter under the sky its time.",
+       "Ecclesiastes 3:1",
+       "לַכֹּל זְמָן וְעֵת לְכָל־חֵפֶץ תַּחַת הַשָּׁמָיִם"
+      ],
+      [
+       "p",
+       "2D spiral",
+       "Day, Week, Month, Year and Life scales; swipe, zoom, lock a window."
+      ],
+      [
+       "p",
+       "3D life spiral",
+       "One spiral from your birth into the future; a turn can be a few minutes, or ten years."
+      ],
+      [
+       "p",
+       "Solar System",
+       "The Earth’s real path becomes your calendar, with planets, moons, spacecraft and constellations where they are right now."
+      ],
+      [
+       "p",
+       "Linear calendar",
+       "The day, week, month and year views you know, with a list, search and analysis beside them."
+      ],
+      [
+       "p",
+       "Type to add",
+       "Type “dinner with Deniz Friday 8pm” and it finds its place; to change it, “postpone 1 day” is enough."
+      ],
+      [
+       "p",
+       "Projects",
+       "Write down a goal and let it branch like a fern; each next step finds its time on the spiral."
+      ],
+      [
+       "p",
+       "Relative time",
+       "Now at the centre; a spiral that widens with distance, over a relief map of how full your time is."
+      ],
+      [
+       "p",
+       "Sky",
+       "Night and day, moon phases, eclipses, meteor showers; which planet to see tonight and when, and which star is which with your camera."
+      ],
+      [
+       "p",
+       "Astrology",
+       "If you like: your birth chart, transits and returns, with what is measured kept apart from tradition. Off until you turn it on."
+      ],
+      [
+       "p",
+       "Be Present",
+       "A timer for focus, meditation and prayer; the time you spend takes its place on the spiral."
+      ],
+      [
+       "p",
+       "Empty page",
+       "Your calendar withdraws for a while and the light of the sky remains. There is nothing to do."
+      ],
+      [
+       "p",
+       "Apple Health",
+       "If you like, your sleep and workouts appear on the spiral (read only)."
+      ],
+      [
+       "p",
+       "Your calendars",
+       "Two-way sync with Apple Calendar, invitations, reminders; iCloud between your devices."
+      ],
+      [
+       "p",
+       "Everywhere",
+       "Apple Watch, widgets, Live Activities, Siri and Shortcuts, Spotlight."
+      ],
+      [
+       "p",
+       "Privacy",
+       "Your events stay on your device; no account, no ads and no server of ours."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,638 @@
+{
+ "title": "El quadern de Volute",
+ "motto": "Ara és el temps que es plega sobre si mateix.",
+ "how": "Cada tema és el pensament que hi ha darrere d’una decisió que vam prendre a l’app. Llegeix-los per ordre o comença pel que et faci curiositat.",
+ "parts": [
+  {
+   "title": "La forma del temps",
+   "topics": [
+    {
+     "id": "spiral",
+     "title": "Per què una espiral?",
+     "summary": "Una línia que torna i que avança.",
+     "blocks": [
+      [
+       "q",
+       "Canviada i, tanmateix, la mateixa, ressorgeixo.",
+       "Jakob Bernoulli, inscripció de l’espiral a la seva làpida",
+       "Eadem mutata resurgo."
+      ],
+      [
+       "t",
+       "Una graella fa iguals tots els dies: la mateixa casella, la mateixa mida, posats l’un al costat de l’altre i deixats enrere. Però els matins tornen, les estacions tornen, els aniversaris tornen; i cap al mateix lloc, sempre una volta més enllà."
+      ],
+      [
+       "t",
+       "Un cercle només es repeteix. Una línia només s’allunya. L’espiral fa totes dues coses alhora. D’aquí ve també el nostre nom: la voluta és el cargol de la closca del caragol i dels capitells de les columnes antigues."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "Una forma, totes les escales",
+       "Dia, setmana, mes, any i vida són la mateixa espiral. Quan t’hi acostes no passes a una altra pantalla: entres més endins en el mateix temps."
+      ],
+      [
+       "p",
+       "No vam llençar la graella",
+       "El calendari lineal és just al costat. De vegades el que cal és precisament una casella."
+      ]
+     ]
+    },
+    {
+     "id": "now",
+     "title": "Ara",
+     "summary": "On es troben totes les voltes.",
+     "blocks": [
+      [
+       "q",
+       "Què és, doncs, el temps? Si ningú no m’ho pregunta, ho sé; si vull explicar-ho a qui m’ho pregunta, no ho sé.",
+       "Agustí, Confessions, XI",
+       "Quid est ergo tempus? Si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio."
+      ],
+      [
+       "t",
+       "El temps no passa com una línia; s’enrotlla cap endins. Cada volta envolta l’anterior i, al bell mig, on es reuneixen totes les voltes, apareix un punt: ara. Ara no és només una posició més en una línia; és el lloc que crea el plec mateix."
+      ],
+      [
+       "t",
+       "En aquest punt reposen alhora tot passat fixat i tot futur possible, encara no triat. Els conté tots sense reduir-se a cap; per això és massa petit per mesurar-lo. El passat s’ha enrotllat cap endins i s’ha assentat; el futur espera en les voltes que encara s’obren cap enfora."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "Tornar a l’ara sempre és fàcil",
+       "Encara que siguis a cent anys d’aquí, n’hi ha prou amb tocar dues vegades el rellotge del centre. En un calendari un es pot perdre; no s’hi hauria de quedar perdut."
+      ]
+     ]
+    },
+    {
+     "id": "relative",
+     "title": "Temps relatiu",
+     "summary": "El que és a prop en hores, el que és lluny en anys.",
+     "blocks": [
+      [
+       "q",
+       "Cada cos de referència (sistema de coordenades) té el seu propi temps…",
+       "Einstein, Sobre la teoria de la relativitat especial i general, § 9",
+       "Jeder Bezugskörper (Koordinatensystem) hat seine besondere Zeit …"
+      ],
+      [
+       "t",
+       "Com més a prop d’ara és una cosa, més petita és l’escala en què viu: avui es llegeix en hores, el mes passat en dies, la infantesa en anys. Per això l’espiral no és una sola regla: mostra el que és a prop a passos fins i el que és lluny a passos amples."
+      ],
+      [
+       "t",
+       "La frase d’Einstein parla de física; la nostra, de mirar. El que comparteixen: el temps es llegeix des d’on un és."
+      ],
+      [
+       "t",
+       "Llegeix l’espiral com un mapa: els períodes ocupats s’alcen com turons, els dies tranquils s’estenen com valls. La nit i el dia, les estacions, les fases de la lluna i el teu son formen el terra; els teus esdeveniments viatgen per aquest paisatge."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "La plenitud és una alçada, no un número",
+       "A un número se li reten comptes; un paisatge només es mira. Si et fan curiositat els números, són a Resum."
+      ]
+     ]
+    },
+    {
+     "id": "life",
+     "title": "Tu i la teva vida",
+     "summary": "Comptem els dies que has viscut, no els que queden.",
+     "blocks": [
+      [
+       "q",
+       "Sàpigues, doncs, que la teva vida veritable és el dia en què ets.",
+       "Bediüzzaman Said Nursi, Les Paraules, 21a Paraula",
+       "Öyle ise, hakîkî ömrünü bulunduğun gün bil."
+      ],
+      [
+       "t",
+       "Tampoc tu no ets un punt en una línia de temps recta. Ets un centre format pel teu propi passat, que es plega cap endins, obert a les teves possibilitats. L’espiral dibuixa el temps i qui el viu amb la mateixa forma."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "Sense compte enrere",
+       "Escrivim quin dia de la teva vida és, no quants en queden. Això no ho sap ningú, i no fem veure que ho sabem. L’horitzó de futur en 3D no és cap predicció, només fins on mires; el canvies a Configuració."
+      ],
+      [
+       "p",
+       "Per què et demanem la data de naixement",
+       "Perquè l’espiral tingui un començament. La teva edat, l’espiral de la teva vida i, si vols, la teva carta natal es calculen a partir d’aquí."
+      ]
+     ]
+    },
+    {
+     "id": "steps",
+     "title": "Per què una falguera?",
+     "summary": "Una cosa gran comença amb un pas petit.",
+     "blocks": [
+      [
+       "q",
+       "Un arbre que amb prou feines es pot abraçar neix d’un brot fi com un cabell.",
+       "Laozi, Tao Te King, 64",
+       "合抱之木，生於毫末。"
+      ],
+      [
+       "t",
+       "La fulla de la falguera neix enrotllada: totes les seves branques ja són a dins abans d’obrir-se. Un projecte també és així. No el pots veure sencer en un dia, però pots veure quina branca està a punt d’obrir-se."
+      ],
+      [
+       "t",
+       "Un calendari escriu el que faràs al costat de les hores, però no diu què va primer ni per què. Per això hi ha els projectes: la teva fita, les branques que hi porten i un pas que pots fer aquesta setmana."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "Una branca, no un tauler",
+       "No mous targetes de columna en columna. Quan una cosa s’acaba, el que l’esperava s’obre sol."
+      ],
+      [
+       "p",
+       "Ho pots deixar buit",
+       "N’hi ha prou amb un nom i una part. Si no saps quant trigarà, no insistim."
+      ],
+      [
+       "p",
+       "Què t’aturaria?",
+       "La majoria de coses no s’aturen per mandra, sinó perquè falta alguna cosa: una persona, un lloc, un permís. Escriu-ho i el teu primer pas quedarà clar."
+      ],
+      [
+       "p",
+       "Sense comptador de retards",
+       "Si una cosa que havies planejat no ha passat, tries una altra hora. No veuràs punts, percentatges ni avisos vermells."
+      ],
+      [
+       "p",
+       "Una hora surt d’algun lloc",
+       "Quan dones una hora més a un projecte, et preguntem d’on la treus. El dia té vint-i-quatre hores; no ho amaguem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "El sentit del temps",
+   "topics": [
+    {
+     "id": "sky",
+     "title": "Cel",
+     "summary": "El primer calendari era damunt dels nostres caps.",
+     "blocks": [
+      [
+       "q",
+       "Per això es creu que el temps és el moviment de l’esfera: perquè els altres moviments es mesuren amb ell.",
+       "Aristòtil, Física, IV, 14",
+       "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+       "t",
+       "Un dia és una volta de la Terra. Un any, un viatge al voltant del Sol. I el mes va néixer de la Lluna. El calendari va baixar d’allà i després va oblidar d’on venia. Nosaltres l’hem tornat al seu lloc."
+      ],
+      [
+       "t",
+       "Per això a l’espiral les nits són fosques i els dies, clars: segons el Sol del lloc on ets."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "No és ornament, és càlcul",
+       "El Sol, la Lluna i els planetes es dibuixen allà on són en aquell moment. Al Sistema solar, el teu calendari és el camí real de la Terra."
+      ],
+      [
+       "p",
+       "Respecte pels mapes antics",
+       "Les figures de les constel·lacions es van tornar a dibuixar a partir de l’atles d’Hevelius de 1690 i d’altres mapes antics, i després es van posar sobre les estrelles reals."
+      ],
+      [
+       "p",
+       "Protegim la foscor",
+       "La visió nocturna tenyeix de vermell tota l’app, perquè els teus ulls continuïn avesats a la foscor mentre mires les estrelles."
+      ]
+     ]
+    },
+    {
+     "id": "astrology",
+     "title": "Astrologia",
+     "summary": "El que es mesura és una cosa; la tradició, una altra.",
+     "blocks": [
+      [
+       "q",
+       "…no llenceu la criatura amb l’aigua del bany.",
+       "Kepler, Tertius Interveniens (1610), de la portada",
+       "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+       "t",
+       "Kepler ho va escriure a qui, rebutjant amb raó la superstició de les estrelles, llençava l’astrologia sencera. Fa milers d’anys que les persones es busquen a si mateixes al cel. No ho menyspreem, però tampoc no ho confonem amb la mesura."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "Apagada fins que l’encenguis",
+       "Una porta per a qui tingui curiositat; als altres no els fa nosa."
+      ],
+      [
+       "p",
+       "Dos llenguatges separats",
+       "La posició d’un planeta és mesura; el significat que se li dona, tradició. Sempre escrivim totes dues coses per separat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "L’interval del temps",
+   "topics": [
+    {
+     "id": "still",
+     "title": "La pàgina quieta",
+     "summary": "L’únic lloc que no gira.",
+     "blocks": [
+      [
+       "t",
+       "Aquest és un santuari per a qui s’arrecera de la velocitat vertiginosa del temps. A Volute tot gira; i al mig de tot el que gira hi ha un lloc que no gira."
+      ],
+      [
+       "q",
+       "Trenta raigs s’uneixen en un botó; és el buit que hi ha a dins el que fa útil el carro.",
+       "Laozi, Tao Te King, 11",
+       "三十輻共一轂，當其無，有車之用。"
+      ],
+      [
+       "t",
+       "Els calendaris prenen una hora buida per un espai que cal omplir. Però el temps buit no és temps no viscut. Aquesta pàgina hi és per lloar-lo."
+      ],
+      [
+       "h",
+       "Com es fa servir"
+      ],
+      [
+       "p",
+       "L’entrada",
+       "A l’espiral 2D, toca les paraules que diuen quin dia de la teva vida és. Tot el que hi ha a l’espiral s’aixeca del seu lloc i es retira cap a les vores."
+      ],
+      [
+       "p",
+       "Les ombres de la vora",
+       "Els teus últims set dies: no pas un defecte, sinó el rastre del que has viscut. El que tens planejat no deixa ombra, perquè encara no ha passat."
+      ],
+      [
+       "p",
+       "El que hi ha al darrere",
+       "Inclina el dispositiu o arrossega el dit: apareixen setmanes, estacions, anys. Per més lluny que arribis, es retiren a poc a poc; el passat es pot mirar, però no retenir."
+      ],
+      [
+       "p",
+       "Llum",
+       "El color del cel a aquesta hora, on ets."
+      ],
+      [
+       "p",
+       "Després, res",
+       "Si esperes sense tocar, les ombres també se’n van. Per sortir, toca la pantalla."
+      ],
+      [
+       "h",
+       "Els qui van pensar el buit"
+      ],
+      [
+       "t",
+       "Aquests pensaments no diuen tots el mateix, i són més profunds que el que diem nosaltres. Només n’hem pres la direcció."
+      ],
+      [
+       "q",
+       "Tothom coneix la utilitat d’allò útil; ningú no coneix la utilitat d’allò inútil.",
+       "Zhuangzi, 4",
+       "人皆知有用之用，而莫知無用之用也。"
+      ],
+      [
+       "q",
+       "M’agrada que la meva vida tingui un marge ample.",
+       "Thoreau, Walden",
+       "I love a broad margin to my life."
+      ],
+      [
+       "q",
+       "Ja que el taller de l’art de Déu és la inexistència…",
+       "Rumi, Masnavi, II",
+       "کارگاه صنع حق چون نیستیست"
+      ],
+      [
+       "p",
+       "Ma · 間",
+       "En japonès, l’interval entre dues coses: el silenci entre els sons, la distància entre les pedres. No pas l’espai que sobra, sinó el que lliga totes dues."
+      ],
+      [
+       "q",
+       "Un barzakh és allò que separa dues coses sense decantar-se mai cap a cap, com la línia entre l’ombra i el sol.",
+       "Ibn Arabi, Les il·luminacions de la Meca, capítol 63",
+       "البرزخ عبارة عن أمر فاصل بين أمرين لا يكون متطرفا أبدا كالخط الفاصل بين الظل والشمس"
+      ],
+      [
+       "p",
+       "Barzakh · برزخ",
+       "L’entremig que alhora separa dues coses i les uneix. Així és també el pas del calendari a aquesta pàgina."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "Allà no es compta res",
+       "No mesurem quanta estona t’hi has quedat, no ho desem, no et recomanem res. Perquè el descans no es converteixi també en una tasca."
+      ]
+     ]
+    },
+    {
+     "id": "presence",
+     "title": "Moment present",
+     "summary": "No mirar el temps, sinó entrar-hi.",
+     "blocks": [
+      [
+       "q",
+       "El temps és el Com.",
+       "Heidegger, El concepte de temps (1924)",
+       "Die Zeit ist das Wie."
+      ],
+      [
+       "t",
+       "De vegades no cal mirar el temps, sinó entrar-hi. Per a això hi ha un temporitzador tranquil per a la concentració, la meditació i la pregària."
+      ],
+      [
+       "q",
+       "El sufí és fill de l’instant, company; dir «demà» no és entre les condicions del Camí.",
+       "Rumi, Masnavi, I",
+       "صوفی ابن‌الوقت باشد ای رفیق\nنیست فردا گفتن از شرط طریق"
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "El temps que passes troba el seu lloc",
+       "Quan el deses, es posa a l’espiral, perquè el calendari mostri no només els teus plans, sinó també el que has viscut de debò."
+      ],
+      [
+       "p",
+       "No et diem quina és la teva fe",
+       "La pregària no es va fer per a una sola tradició. Tu tries quina."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La nostra paraula",
+   "topics": [
+    {
+     "id": "line",
+     "title": "La línia",
+     "summary": "Què es dibuixa i què no.",
+     "blocks": [
+      [
+       "q",
+       "L’art no repeteix allò visible, sinó que fa visible.",
+       "Paul Klee, Confessió creadora (1920)",
+       "Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar."
+      ],
+      [
+       "t",
+       "La línia de l’espiral és per llegir-la. Els esdeveniments del cel i els dies especials no la tallen; s’acomoden entre els anells com a petits senyals."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "Gravat, no neó",
+       "Línies fines, or, els colors del paper i de la nit. El que es mira molta estona no necessita cridar."
+      ],
+      [
+       "p",
+       "Perquè tothom la pugui llegir",
+       "VoiceOver llegeix l’espiral, el text creix amb tu i, amb «Reduir el moviment» activat, res no surt volant."
+      ]
+     ]
+    },
+    {
+     "id": "quiet",
+     "title": "El silenci",
+     "summary": "Un calendari que no et crida perquè tornis.",
+     "blocks": [
+      [
+       "q",
+       "Tota la dissort dels éssers humans ve d’una sola cosa: no saber estar-se en repòs en una habitació.",
+       "Pascal, Pensaments, 139",
+       "… tout le malheur des hommes vient d’une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre."
+      ],
+      [
+       "t",
+       "La feina d’un calendari no és retenir-te a la pantalla, sinó tornar-te a la vida."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "No diem que et trobem a faltar",
+       "Les notificacions són per als recordatoris que poses i per a uns quants avisos que pots veure i desactivar a Configuració. Cap no arriba per cridar-te de nou a l’app."
+      ],
+      [
+       "p",
+       "No comptem ratxes",
+       "No hi ha cap comptador de quantes setmanes fa que no falles. Aturar-se una setmana també forma part de la vida."
+      ],
+      [
+       "p",
+       "Sense anuncis, sense subscripció",
+       "Totes les funcions són obertes. No venem la teva atenció, perquè no és nostra."
+      ]
+     ]
+    },
+    {
+     "id": "honest",
+     "title": "L’honestedat",
+     "summary": "També escrivim el que no sabem.",
+     "blocks": [
+      [
+       "q",
+       "Dir «ho sé» d’allò que se sap i «no ho sé» d’allò que no se sap: això és saber.",
+       "Confuci, Analectes, 2.17",
+       "知之爲知之，不知爲不知，是知也。"
+      ],
+      [
+       "t",
+       "Un error bonic és més perillós que una veritat lletja. Volute mira de ser bonic, però abans de tot, exacte."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "Quan exagerem, ho diem",
+       "Si en un model hi ha res ampliat, s’indica al costat."
+      ],
+      [
+       "p",
+       "L’aproximat es diu aproximat",
+       "No disfressem de cert un número incert. Les pàgines del cel també diuen d’on venen les dades."
+      ]
+     ]
+    },
+    {
+     "id": "yours",
+     "title": "La intimitat",
+     "summary": "El teu temps és teu.",
+     "blocks": [
+      [
+       "q",
+       "Tot és dels altres, Lucili; només el temps és nostre.",
+       "Sèneca, Lletres a Lucili, 1",
+       "Omnia, Lucili, aliena sunt, tempus tantum nostrum est."
+      ],
+      [
+       "t",
+       "Un calendari és un dels quaderns més íntims d’una persona: sap amb qui t’has vist, què esperes i, de vegades, quan has dormit."
+      ],
+      [
+       "h",
+       "Què vam decidir"
+      ],
+      [
+       "p",
+       "Sense compte, sense servidor nostre",
+       "El teu calendari es queda al teu dispositiu; se sincronitza amb el teu propi iCloud si ho actives, i amb els teus propis calendaris si els connectes. Nosaltres no el podem veure."
+      ],
+      [
+       "p",
+       "No llegim sense preguntar",
+       "Calendari, ubicació, salut: per a cada un es demana permís abans. Les teves dades de salut només es llegeixen."
+      ],
+      [
+       "p",
+       "Què surt del dispositiu",
+       "Per a la previsió del temps, s’envia una ubicació a Apple; el que faràs a aquella hora, no."
+      ]
+     ]
+    },
+    {
+     "id": "does",
+     "title": "Què fa Volute",
+     "summary": "Tot, una línia per a cada cosa.",
+     "blocks": [
+      [
+       "q",
+       "Tot té el seu moment, i cada cosa sota el cel té el seu temps.",
+       "Cohèlet 3,1",
+       "לַכֹּל זְמָן וְעֵת לְכָל־חֵפֶץ תַּחַת הַשָּׁמָיִם"
+      ],
+      [
+       "p",
+       "Espiral 2D",
+       "Escales de Dia, Setmana, Mes, Any i Vida; llisca, fes zoom, bloqueja una finestra."
+      ],
+      [
+       "p",
+       "Espiral de vida 3D",
+       "Una sola espiral des del teu naixement cap al futur; una volta pot ser d’uns minuts o de deu anys."
+      ],
+      [
+       "p",
+       "Sistema solar",
+       "El camí real de la Terra es converteix en el teu calendari; planetes, llunes, naus i constel·lacions són on són ara mateix."
+      ],
+      [
+       "p",
+       "Calendari lineal",
+       "Les vistes de dia, setmana, mes i any que ja coneixes, amb llista, cerca i anàlisi."
+      ],
+      [
+       "p",
+       "Afegeix escrivint",
+       "Escriu «divendres 20:00 sopar amb la Deniz» i troba el seu lloc; per canviar-ho n’hi ha prou amb «ajorna 1 dia»."
+      ],
+      [
+       "p",
+       "Projectes",
+       "Escriu un objectiu i deixa que es ramifiqui com una falguera; cada pas següent troba el seu moment a l’espiral."
+      ],
+      [
+       "p",
+       "Temps relatiu",
+       "Ara al centre; una espiral que s'eixampla amb la distància, sobre un mapa en relleu de com de ple està el teu temps."
+      ],
+      [
+       "p",
+       "Cel",
+       "Nit i dia, fases de la Lluna, eclipsis, pluges de meteors; quin planeta es veu aquesta nit i quan, i amb la càmera, quina estrella és quina."
+      ],
+      [
+       "p",
+       "Astrologia",
+       "Si vols: carta natal, trànsits i retorns; el que és mesurat va separat de la tradició. Desactivat fins que l’activis."
+      ],
+      [
+       "p",
+       "Moment present",
+       "Un temporitzador per a concentració, meditació i pregària; el temps que hi dediques ocupa el seu lloc a l’espiral."
+      ],
+      [
+       "p",
+       "Pàgina buida",
+       "El teu calendari es retira una estona i queda la llum del cel. No hi ha res a fer."
+      ],
+      [
+       "p",
+       "Salut d'Apple",
+       "Si vols, el teu son i els teus entrenaments apareixen a l’espiral (només de lectura)."
+      ],
+      [
+       "p",
+       "Els teus calendaris",
+       "Sincronització en els dos sentits amb el Calendari d’Apple, invitacions, recordatoris; iCloud entre els teus dispositius."
+      ],
+      [
+       "p",
+       "A tot arreu",
+       "Apple Watch, ginys, activitats en directe, Siri i dreceres, Spotlight."
+      ],
+      [
+       "p",
+       "Privadesa",
+       "Els teus esdeveniments es queden al teu dispositiu; sense compte, sense anuncis i sense cap servidor nostre."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

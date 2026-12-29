@@ -29,14 +29,14 @@
       "title": "Certificações",
       "ironhack": {
         "name": "Ironhack",
-        "logo": "/logo/ironhack.png",
+        "logo": "/logo/ironhack.webp",
         "title": "Bootcamp de Desenvolvimento Web Full Stack",
         "duration": "400 Horas",
         "year": "2023"
       },
       "digihome": {
         "name": "Digihome Schooling",
-        "logo": "/logo/digihome.png",
+        "logo": "/logo/digihome.webp",
         "title": "Bootcamp de Desenvolvimento Web Full Stack",
         "duration": "400 Horas",
         "year": "2022"
@@ -150,6 +150,9 @@
     "code": "Código",
     "live": "Ao vivo",
     "privateRepo": "O repositório do GitHub é privado.",
+    "volute": {
+      "description": "Um calendário para iPhone que desenha o tempo em espiral: o dia, o ano e a vida inteira, com o céu real por cima."
+    },
     "plantiq": {
       "description": "Plataforma de identificação e cuidado de plantas alimentada por IA. Usa reconhecimento de imagem e integração GPT para conselhos especializados em jardinagem."
     },

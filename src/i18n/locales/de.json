@@ -29,14 +29,14 @@
       "title": "Zertifizierungen",
       "ironhack": {
         "name": "Ironhack",
-        "logo": "/logo/ironhack.png",
+        "logo": "/logo/ironhack.webp",
         "title": "Full Stack Web Development Bootcamp",
         "duration": "400 Stunden",
         "year": "2023"
       },
       "digihome": {
         "name": "Digihome Schooling",
-        "logo": "/logo/digihome.png",
+        "logo": "/logo/digihome.webp",
         "title": "Full Stack Web Development Bootcamp",
         "duration": "400 Stunden",
         "year": "2022"
@@ -150,6 +150,9 @@
     "code": "Code",
     "live": "Live",
     "privateRepo": "GitHub-Repository ist privat.",
+    "volute": {
+      "description": "Ein iPhone-Kalender, der Zeit als Spirale zeichnet: deinen Tag, dein Jahr und dein ganzes Leben, darüber der echte Himmel."
+    },
     "plantiq": {
       "description": "KI-gestützte Plattform zur Pflanzenerkennung und -pflege. Verwendet Bilderkennung und GPT-Integration für fachkundige Gartenberatung."
     },
@@ -187,7 +190,7 @@
       "rateLimit": "Zu viele Anfragen. Bitte warte einen Moment und versuche es erneut.",
       "invalidData": "Ungültige Formulardaten. Bitte überprüfe deine Eingaben und versuche es erneut.",
       "nameRequired": "Name ist erforderlich.",
-      "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "emailInvalid": "Bitte gib eine gültige E-Mail-Adresse ein.",
       "subjectRequired": "Betreff ist erforderlich.",
       "messageRequired": "Nachricht ist erforderlich.",
       "auth": "Authentifizierung fehlgeschlagen. Bitte kontaktiere den Administrator.",

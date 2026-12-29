@@ -29,14 +29,14 @@
       "title": "인증",
       "ironhack": {
         "name": "Ironhack",
-        "logo": "/logo/ironhack.png",
+        "logo": "/logo/ironhack.webp",
         "title": "풀스택 웹 개발 부트캠프",
         "duration": "400시간",
         "year": "2023"
       },
       "digihome": {
         "name": "Digihome Schooling",
-        "logo": "/logo/digihome.png",
+        "logo": "/logo/digihome.webp",
         "title": "풀스택 웹 개발 부트캠프",
         "duration": "400시간",
         "year": "2022"
@@ -150,6 +150,9 @@
     "code": "코드",
     "live": "라이브",
     "privateRepo": "GitHub 저장소는 비공개입니다.",
+    "volute": {
+      "description": "시간을 나선으로 그리는 iPhone 캘린더. 하루와 한 해, 그리고 평생이 진짜 하늘 아래 펼쳐집니다."
+    },
     "plantiq": {
       "description": "AI 기반 식물 식별 및 관리 플랫폼. 이미지 인식 및 GPT 통합을 사용하여 전문적인 원예 조언을 제공합니다."
     },
@@ -198,7 +201,9 @@
     "privacyNotice": "이 사이트는 개인정보 보호에 친화적인 분석을 사용합니다. 쿠키가 없고 개인 데이터도 수집되지 않습니다.",
     "copyright": "모든 권리 보유.",
     "github": "GitHub",
-    "linkedin": "LinkedIn"
+    "linkedin": "LinkedIn",
+    "privacyLine1": "이 사이트는 개인정보 보호에 친화적인 분석을 사용합니다.",
+    "privacyLine2": "쿠키가 없고 개인 데이터도 수집되지 않습니다."
   },
   "theme": {
     "toggleLight": "라이트 모드로 전환",

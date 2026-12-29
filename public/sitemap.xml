@@ -5,7 +5,7 @@
   <!-- Main page with all language alternatives -->
   <url>
     <loc>https://utkucikmaz.com/</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://utkucikmaz.com/?lang=en"/>
@@ -26,7 +26,7 @@
   <!-- English version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=en</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://utkucikmaz.com/?lang=en"/>
@@ -36,7 +36,7 @@
   <!-- German version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=de</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://utkucikmaz.com/?lang=de"/>
@@ -46,7 +46,7 @@
   <!-- Turkish version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=tr</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://utkucikmaz.com/?lang=tr"/>
@@ -56,7 +56,7 @@
   <!-- Chinese version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=zh</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://utkucikmaz.com/?lang=zh"/>
@@ -66,7 +66,7 @@
   <!-- Japanese version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=ja</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://utkucikmaz.com/?lang=ja"/>
@@ -76,7 +76,7 @@
   <!-- Arabic version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=ar</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://utkucikmaz.com/?lang=ar"/>
@@ -86,7 +86,7 @@
   <!-- Russian version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=ru</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://utkucikmaz.com/?lang=ru"/>
@@ -96,7 +96,7 @@
   <!-- Spanish version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=es</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://utkucikmaz.com/?lang=es"/>
@@ -106,7 +106,7 @@
   <!-- Portuguese version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=pt</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="pt" href="https://utkucikmaz.com/?lang=pt"/>
@@ -116,7 +116,7 @@
   <!-- French version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=fr</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://utkucikmaz.com/?lang=fr"/>
@@ -126,7 +126,7 @@
   <!-- Korean version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=ko</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://utkucikmaz.com/?lang=ko"/>
@@ -136,11 +136,18 @@
   <!-- Dutch version -->
   <url>
     <loc>https://utkucikmaz.com/?lang=nl</loc>
-    <lastmod>2024-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://utkucikmaz.com/?lang=nl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://utkucikmaz.com/?lang=en"/>
   </url>
   
+  <!-- Volute -->
+  <url>
+    <loc>https://utkucikmaz.com/volute</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>

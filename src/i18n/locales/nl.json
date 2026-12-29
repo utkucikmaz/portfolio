@@ -29,14 +29,14 @@
       "title": "Certificeringen",
       "ironhack": {
         "name": "Ironhack",
-        "logo": "/logo/ironhack.png",
+        "logo": "/logo/ironhack.webp",
         "title": "Full Stack Web Development Bootcamp",
         "duration": "400 Uren",
         "year": "2023"
       },
       "digihome": {
         "name": "Digihome Schooling",
-        "logo": "/logo/digihome.png",
+        "logo": "/logo/digihome.webp",
         "title": "Full Stack Web Development Bootcamp",
         "duration": "400 Uren",
         "year": "2022"
@@ -150,6 +150,9 @@
     "code": "Code",
     "live": "Live",
     "privateRepo": "De GitHub-repository is privé.",
+    "volute": {
+      "description": "Een iPhone-agenda die tijd als een spiraal tekent: je dag, je jaar en je hele leven, met de echte hemel erboven."
+    },
     "plantiq": {
       "description": "AI-aangedreven plantidentificatie- en verzorgingsplatform. Gebruikt beeldherkenning en GPT-integratie voor deskundig tuinadvies."
     },

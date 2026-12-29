@@ -301,7 +301,7 @@ const Experience = (): JSX.Element => {
       {
         title: t('journey.educations.ironhack.title'),
         institution: t('journey.educations.ironhack.institution'),
-        logo: '/logo/ironhack.png',
+        logo: '/logo/ironhack.webp',
         location: t('journey.educations.ironhack.location'),
         period: t('journey.educations.ironhack.period'),
         type: 'education',
@@ -309,7 +309,7 @@ const Experience = (): JSX.Element => {
       {
         title: t('journey.educations.digihomeschooling.title'),
         institution: t('journey.educations.digihomeschooling.institution'),
-        logo: '/logo/digihome.png',
+        logo: '/logo/digihome.webp',
         location: t('journey.educations.digihomeschooling.location'),
         period: t('journey.educations.digihomeschooling.period'),
         type: 'education',
@@ -317,7 +317,7 @@ const Experience = (): JSX.Element => {
       {
         title: t('journey.educations.istanbuluni.title'),
         institution: t('journey.educations.istanbuluni.institution'),
-        logo: '/logo/Istanbul.png',
+        logo: '/logo/Istanbul.webp',
         location: t('journey.educations.istanbuluni.location'),
         period: t('journey.educations.istanbuluni.period'),
         type: 'education',
@@ -325,7 +325,7 @@ const Experience = (): JSX.Element => {
       {
         title: t('journey.educations.turkishmilitary.title'),
         institution: t('journey.educations.turkishmilitary.institution'),
-        logo: '/logo/msu.png',
+        logo: '/logo/msu.webp',
         location: t('journey.educations.turkishmilitary.location'),
         period: t('journey.educations.turkishmilitary.period'),
         type: 'education',

@@ -15,7 +15,7 @@ export default function SplashScreen({
     <motion.div
       initial={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      transition={{ duration: 0.5 }}
+      transition={{ duration: 0.35 }}
       className='fixed inset-0 z-[9999] flex items-center justify-center'
       style={{
         backgroundColor: isDarkMode
@@ -26,7 +26,7 @@ export default function SplashScreen({
       <div className='relative w-full h-full flex flex-col items-center justify-center'>
         {/* logo Image */}
         <motion.img
-          src='/images/logo.png'
+          src='/images/logo.webp'
           alt='logo'
           className='w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 z-10'
           initial={{ scale: 0.8, opacity: 0 }}
@@ -43,8 +43,8 @@ export default function SplashScreen({
           initial={{ y: 20, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{
-            duration: 0.8,
-            delay: 0.3,
+            duration: 0.5,
+            delay: 0.15,
             ease: 'easeOut',
           }}
         >
@@ -63,8 +63,8 @@ export default function SplashScreen({
             variants={{
               visible: {
                 transition: {
-                  staggerChildren: 0.125,
-                  delayChildren: 0.125,
+                  staggerChildren: 0.05,
+                  delayChildren: 0.05,
                 },
               },
             }}

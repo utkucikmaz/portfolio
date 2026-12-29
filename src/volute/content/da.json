@@ -1,0 +1,218 @@
+{
+  "lead": "Din dag, dit år og hele dit liv på én spiral – med nuet i midten og den virkelige himmel ovenover.",
+  "intro": "Volute er en komplet kalender, der lader dig se tiden i stedet for bare at fylde den. Ét blik fortæller, hvor fuld måneden er, hvor langt væk rejsen egentlig er, og hvilken planet der er oppe i nat. Alt er med: intet abonnement, ingen reklamer, ingen konto.",
+  "see": [
+    [
+      "Én spiral, alle skalaer",
+      "Knib for at gå fra dag til uge, måned, år og liv. Dine begivenheder er farvede streger på spiralen."
+    ],
+    [
+      "Relativ tid",
+      "Den næste time i detaljer, årene fremover i store træk. Travle uger rejser sig som bakker, stille dage ligger som dale."
+    ],
+    [
+      "Dit liv i 3D",
+      "Fra den dag, du blev født, og ind i fremtiden, med dine milepæle lysende som stjerner."
+    ],
+    [
+      "Også de klassiske visninger",
+      "Dag, uge, måned, år og liste, til når et felt er lige, hvad du har brug for."
+    ]
+  ],
+  "plan": [
+    [
+      "Bare skriv",
+      "“fredag 20.00 middag med Deniz” finder selv sin plads. For at ændre er “udskyd 1 dag” nok."
+    ],
+    [
+      "Alle dine kalendere",
+      "Synkronisering begge veje med Apple Kalender, invitationer, påmindelser, fødselsdage og helligdage. iCloud holder dine enheder samlet."
+    ],
+    [
+      "Påmindelser, du ikke overser",
+      "Lad de vigtige ringe som en rigtig alarm, selv i lydløs tilstand (iOS 26 eller nyere), og få besked, når det er tid til at tage af sted."
+    ],
+    [
+      "Tid til hinanden",
+      "Del dine ledige timer i én besked."
+    ],
+    [
+      "Projekter",
+      "Del et stort mål op i grene; en lille bregne viser, hvilken der er klar til at folde sig ud. Hvert skridt finder sin time i din kalender."
+    ]
+  ],
+  "sky": [
+    [
+      "Observationsplan",
+      "For hver af de næste syv nætter afvejer Volute skyer, mørke, måneskin og din egen kalender og finder dit bedste tidspunkt under stjernerne. Ét tryk, og det står i kalenderen."
+    ],
+    [
+      "Himlen",
+      "Månefaser, formørkelser, meteorsværme, kometer, og hvilken planet du kan se hvornår."
+    ],
+    [
+      "Find stjerner",
+      "Hold din iPhone op mod himlen, og se, hvilken stjerne der er hvilken. Nattesyn gør hele appen rød, så dine øjne forbliver vant til mørket."
+    ],
+    [
+      "Solsystemet",
+      "Jordens virkelige bane bliver din kalender, med planeter, måner og rumsonder, hvor de er lige nu."
+    ],
+    [
+      "Astrologi, hvis du vil",
+      "Fødselshoroskop, transitter og tilbagekomster, med det målte holdt adskilt fra traditionen. Slået fra, til du slår det til."
+    ]
+  ],
+  "day": [
+    [
+      "Her og nu",
+      "En rolig timer til fokus, meditation og bøn. Den tid, du bruger, får sin plads på spiralen."
+    ],
+    [
+      "Med ét blik",
+      "Widgets til din dag, månefasen og nattens himmel, Liveaktiviteter, Siri, Genveje og Spotlight. Lavet til iPhone og iPad."
+    ],
+    [
+      "På Apple Watch",
+      "Dagens spiral, det næste i kalenderen, nattens himmel og Her og nu på håndleddet, med komplikationer til din urskive."
+    ],
+    [
+      "Resten af din dag",
+      "Søvn og træning fra Apple Sundhed (kun læsning), vejr og fotominder, hvis du vil have dem."
+    ]
+  ],
+  "why": [
+    "HVORFOR EN SPIRAL?",
+    "Et gitter gør alle dage ens: samme felt, samme størrelse, stillet op på række og efterladt. Men morgenerne vender tilbage, årstiderne vender tilbage, fødselsdagene vender tilbage – aldrig til samme sted, altid en omgang længere fremme. En cirkel ville kun gentage. En linje ville kun tage af sted. Spiralen gør begge dele: den vender tilbage, og den går videre. Og i midten, hvor alle omgangene mødes, er nu."
+  ],
+  "yours": "Ingen sporing, og ingen server hos os, der indsamler dine data. Din kalender ligger på dine enheder og, hvis du vil, i din egen iCloud.",
+  "ask": "Har du spurgt dig selv, hvor året blev af? Det blev ikke af nogen steder. Det er der, viklet omkring dig. Åbn Volute, og se selv.",
+  "heads": [
+    [
+      "Tiden er ikke",
+      "en linje."
+    ],
+    [
+      "Din kalender",
+      "i kredsløb."
+    ],
+    [
+      "Se op",
+      "i nat."
+    ],
+    [
+      "Hele dit liv.",
+      "Én spiral."
+    ],
+    [
+      "Himlen da",
+      "du blev født."
+    ],
+    [
+      "Skriv det.",
+      "Det finder plads."
+    ],
+    [
+      "Din tid",
+      "er din."
+    ],
+    [
+      "En drøm vokser",
+      "skridt for skridt."
+    ]
+  ],
+  "subs": [
+    "Hele ugen på én spiral.",
+    "Dine planer, langs Jordens egen bane.",
+    "88 stjernebilleder, over deres egne stjerner.",
+    "Fra den dag du blev født og frem.",
+    "Dit fødselshoroskop og himlen i dag.",
+    "Én sætning er nok: dag, tid, sted.",
+    "Ingen konto, ingen reklamer, ingen sporing.",
+    "Del den op: hvert skridt finder sin dag."
+  ],
+  "sentence": "kaffe i morgen 20:00 @Altona",
+  "soon": "Snart i App Store",
+  "get": "Hent i App Store",
+  "label": {
+    "day": "Dag",
+    "week": "Uge",
+    "month": "Måned",
+    "year": "År",
+    "life": "Liv",
+    "now": "Nu",
+    "support": "Support",
+    "privacy": "Privatlivspolitik"
+  },
+  "skyBook": {
+    "id": "sky",
+    "title": "Himmel",
+    "summary": "Den første kalender var over vores hoveder.",
+    "blocks": [
+      [
+        "q",
+        "Derfor mener man, at tiden er himmelkuglens bevægelse: fordi de andre bevægelser måles med den.",
+        "Aristoteles, Fysikken, IV, 14",
+        "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+        "t",
+        "En dag er én omdrejning af Jorden. Et år er én rejse om Solen. Måneden har endda sit navn fra Månen. Kalenderen kom ned derfra og glemte så, hvor den kom fra. Vi satte den tilbage på sin plads."
+      ],
+      [
+        "t",
+        "Derfor er nætterne mørke og dagene lyse på spiralen: efter Solen dér, hvor du er."
+      ],
+      [
+        "h",
+        "Hvad vi besluttede"
+      ],
+      [
+        "p",
+        "Ikke pynt, men beregning",
+        "Solen, Månen og planeterne tegnes dér, hvor de er i det øjeblik. I Solsystemet er din kalender Jordens virkelige bane."
+      ],
+      [
+        "p",
+        "Respekt for de gamle kort",
+        "Stjernebilledernes figurer er tegnet på ny efter Hevelius’ atlas fra 1690 og andre gamle kort og derefter lagt på de virkelige stjerner."
+      ],
+      [
+        "p",
+        "Vi værner om mørket",
+        "Nattesyn farver hele appen rød, så dine øjne bliver ved med at være vænnet til mørket, mens du ser på stjernerne."
+      ]
+    ]
+  },
+  "astrologyBook": {
+    "id": "astrology",
+    "title": "Astrologi",
+    "summary": "Det målte er én ting, traditionen en anden.",
+    "blocks": [
+      [
+        "q",
+        "… smid ikke barnet ud med badevandet.",
+        "Kepler, Tertius Interveniens (1610), fra titelbladet",
+        "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+        "t",
+        "Kepler skrev dette til dem, der med rette afviste stjerneovertroen, men smed hele astrologien ud med det samme. I tusinder af år har mennesker søgt sig selv på himlen. Vi ser ikke ned på det, men vi forveksler det heller ikke med måling."
+      ],
+      [
+        "h",
+        "Hvad vi besluttede"
+      ],
+      [
+        "p",
+        "Slået fra, til du slår den til",
+        "En dør for den nysgerrige; den står ikke i vejen for andre."
+      ],
+      [
+        "p",
+        "To adskilte sprog",
+        "Hvor en planet står, er målt; hvad det siges at betyde, er tradition. Vi skriver altid de to hver for sig."
+      ]
+    ]
+  }
+}

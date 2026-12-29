@@ -22,21 +22,21 @@
     "title": "As a Developer",
     "subtitle": "Clean code, function first, beauty included.",
     "description1": "I architect and deliver enterprise-grade full-stack solutions using cutting-edge technologies like React, Next.js, TypeScript, Node.js, and Django REST Framework. My expertise spans the entire software development lifecycle, from designing intuitive user interfaces to building robust, scalable backend architectures that power high-performance applications.",
-    "description2": "With a proven track records I bring a unique blend of technical excellence and cross-cultural communication skills. My code is characterized by clean architecture, rigorous testing, and performance optimization—ensuring solutions that not only meet but exceed business objectives.",
+    "description2": "With a proven track record, I bring a unique blend of technical excellence and cross-cultural communication skills. My code is characterized by clean architecture, rigorous testing, and performance optimization—ensuring solutions that not only meet but exceed business objectives.",
     "description3": "My approach to development is holistic: I don't just write code—I engineer solutions. With expertise in both frontend and backend technologies, I bridge the gap between design and implementation, ensuring seamless integration, optimal performance, and scalable architecture that grows with your business needs.",
     "skills": "Skills",
     "certifications": {
       "title": "Certifications",
       "ironhack": {
         "name": "Ironhack",
-        "logo": "/logo/ironhack.png",
+        "logo": "/logo/ironhack.webp",
         "title": "Full Stack Web Development Bootcamp",
         "duration": "400 Hours",
         "year": "2023"
       },
       "digihome": {
         "name": "Digihome Schooling",
-        "logo": "/logo/digihome.png",
+        "logo": "/logo/digihome.webp",
         "title": "Full Stack Web Development Bootcamp",
         "duration": "400 Hours",
         "year": "2022"
@@ -150,6 +150,9 @@
     "code": "Code",
     "live": "Live",
     "privateRepo": "GitHub repository is private.",
+    "volute": {
+      "description": "An iPhone calendar that draws time as a spiral: your day, your year and your whole life, with the real sky above."
+    },
     "plantiq": {
       "description": "AI-powered plant identification and care platform. Uses image recognition and GPT integration for expert gardening advice."
     },
@@ -190,7 +193,8 @@
       "emailInvalid": "Please enter a valid email address.",
       "subjectRequired": "Subject is required.",
       "messageRequired": "Message is required.",
-      "serviceUnavailable": "Service temporarily unavailable. Please try again later."
+      "serviceUnavailable": "Service temporarily unavailable. Please try again later.",
+      "auth": "Authentication failed. Please contact the administrator."
     }
   },
   "footer": {

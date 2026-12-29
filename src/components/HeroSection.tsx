@@ -8,8 +8,8 @@ import toast from 'react-hot-toast'
 import axios from 'axios'
 import Draggable from 'react-draggable'
 import * as Tooltip from '@radix-ui/react-tooltip'
-import heroImage from '/images/hero.jpg'
-import heroHoverImage from '/images/hero-hover.png'
+import heroImage from '/images/hero.webp'
+import heroHoverImage from '/images/hero-hover.webp'
 
 interface HeroSectionProps {
   isDarkMode?: boolean

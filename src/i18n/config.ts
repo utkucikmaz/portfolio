@@ -60,6 +60,9 @@ i18n
   .init({
     resources,
     fallbackLng: 'en',
+    // "tr-TR" is "tr": the CV and the page description depend on it
+    supportedLngs: Object.keys(resources),
+    nonExplicitSupportedLngs: true,
     debug: false,
 
     interpolation: {
@@ -67,7 +70,9 @@ i18n
     },
 
     detection: {
-      order: ['localStorage', 'navigator', 'htmlTag'],
+      order: ['querystring', 'localStorage', 'navigator', 'htmlTag'],
+      // The addresses search engines are given: /?lang=de
+      lookupQuerystring: 'lang',
       caches: ['localStorage'],
     },
   })

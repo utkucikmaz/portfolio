@@ -29,14 +29,14 @@
       "title": "认证",
       "ironhack": {
         "name": "Ironhack",
-        "logo": "/logo/ironhack.png",
+        "logo": "/logo/ironhack.webp",
         "title": "全栈Web开发训练营",
         "duration": "400小时",
         "year": "2023"
       },
       "digihome": {
         "name": "Digihome Schooling",
-        "logo": "/logo/digihome.png",
+        "logo": "/logo/digihome.webp",
         "title": "全栈Web开发训练营",
         "duration": "400小时",
         "year": "2022"
@@ -150,6 +150,9 @@
     "code": "代码",
     "live": "在线演示",
     "privateRepo": "GitHub 仓库为私有。",
+    "volute": {
+      "description": "一款把时间画成螺旋的 iPhone 日历：你的一天、一年和一生，上方是真实的星空。"
+    },
     "plantiq": {
       "description": "AI驱动的植物识别和护理平台。使用图像识别和GPT集成提供专业的园艺建议。"
     },
@@ -198,7 +201,9 @@
     "privacyNotice": "本站使用隐私友好型分析。不会使用 cookies，也不收集个人数据。",
     "copyright": "版权所有。",
     "github": "GitHub",
-    "linkedin": "LinkedIn"
+    "linkedin": "LinkedIn",
+    "privacyLine1": "本站使用隐私友好型分析。",
+    "privacyLine2": "不会使用 cookies，也不收集个人数据。"
   },
   "theme": {
     "toggleLight": "切换到浅色模式",

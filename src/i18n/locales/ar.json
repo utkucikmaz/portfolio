@@ -29,14 +29,14 @@
       "title": "الشهادات",
       "ironhack": {
         "name": "Ironhack",
-        "logo": "/logo/ironhack.png",
+        "logo": "/logo/ironhack.webp",
         "title": "بوتكامب تطوير الويب المتكامل",
         "duration": "400 ساعة",
         "year": "2023"
       },
       "digihome": {
         "name": "Digihome Schooling",
-        "logo": "/logo/digihome.png",
+        "logo": "/logo/digihome.webp",
         "title": "بوتكامب تطوير الويب المتكامل",
         "duration": "400 ساعة",
         "year": "2022"
@@ -150,6 +150,9 @@
     "code": "الكود",
     "live": "مباشر",
     "privateRepo": "مستودع GitHub خاص.",
+    "volute": {
+      "description": "تقويم لآيفون يرسم الوقت على شكل لولب: يومك وعامك وحياتك كلها، وفوقها السماء الحقيقية."
+    },
     "plantiq": {
       "description": "منصة تحديد النباتات والعناية بها مدعومة بالذكاء الاصطناعي. تستخدم التعرف على الصور وتكامل GPT للحصول على نصائح البستنة الخبيرة."
     },

@@ -9,6 +9,15 @@ const ProjectsSection = ({
 
   const projectsData: ProjectData[] = [
     {
+      id: 1,
+      title: 'Volute',
+      description: t('projects.volute.description'),
+      gitUrl: '',
+      previewUrl: '/volute',
+      note: 'iPhone, iPad, Apple Watch',
+      image: '/volute/img/spiral.webp',
+    },
+    {
       id: 2,
       title: 'Plantim',
       description: t('projects.plantiq.description'),
@@ -43,6 +52,8 @@ const ProjectsSection = ({
             description={project.description}
             gitUrl={project.gitUrl}
             previewUrl={project.previewUrl}
+            note={project.note}
+            image={project.image}
             isDarkMode={isDarkMode}
           />
         ))}

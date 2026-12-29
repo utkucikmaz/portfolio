@@ -1,0 +1,218 @@
+{
+  "lead": "La tua giornata, il tuo anno e tutta la tua vita su un’unica spirale – al centro l’adesso, sopra il cielo vero.",
+  "intro": "Volute è un calendario completo che ti fa vedere il tempo, invece di riempirlo soltanto. Basta uno sguardo per capire quanto è pieno il mese, quanto manca davvero a quel viaggio e quale pianeta c’è in cielo stanotte. È tutto incluso: nessun abbonamento, niente pubblicità, nessun account.",
+  "see": [
+    [
+      "Una spirale, ogni scala",
+      "Pizzica per passare dal giorno alla settimana, al mese, all’anno e alla vita. I tuoi eventi sono tratti colorati sulla curva."
+    ],
+    [
+      "Tempo relativo",
+      "La prossima ora nei dettagli, gli anni a venire a grandi linee. Le settimane piene si alzano come colline, i giorni quieti riposano come valli."
+    ],
+    [
+      "La tua vita in 3D",
+      "Dal giorno della tua nascita verso il futuro, con le tue tappe che brillano come stelle."
+    ],
+    [
+      "Anche le viste classiche",
+      "Giorno, settimana, mese, anno ed elenco, per quando una casella è proprio quello che serve."
+    ]
+  ],
+  "plan": [
+    [
+      "Ti basta scrivere",
+      "“cena con Deniz venerdì 20:00” trova da sé il suo posto. Per cambiarlo basta “posticipa 1 giorno”."
+    ],
+    [
+      "Tutti i tuoi calendari",
+      "Sincronizzazione nei due sensi con Calendario Apple, inviti, promemoria, compleanni e festività. iCloud tiene insieme i tuoi dispositivi."
+    ],
+    [
+      "Promemoria che non ti sfuggono",
+      "Fai suonare i più importanti come una vera sveglia, anche in modalità silenziosa (da iOS 26), e scopri quando è ora di partire."
+    ],
+    [
+      "Tempo da condividere",
+      "Invia le tue ore libere in un solo messaggio."
+    ],
+    [
+      "Progetti",
+      "Dividi un grande obiettivo in rami; una piccola felce mostra quale è pronto ad aprirsi. Ogni passo trova la sua ora nel calendario."
+    ]
+  ],
+  "sky": [
+    [
+      "Piano di osservazione",
+      "Per ognuna delle prossime sette notti Volute valuta nuvole, buio, luce della Luna e il tuo calendario, e trova il momento migliore sotto le stelle. Un tocco e lo aggiungi."
+    ],
+    [
+      "Il cielo",
+      "Fasi lunari, eclissi, sciami di meteore, comete e quale pianeta si vede, e quando."
+    ],
+    [
+      "Trova stelle",
+      "Punta l’iPhone verso il cielo e scopri quale stella è quale. La visione notturna colora di rosso tutta l’app, così gli occhi restano abituati al buio."
+    ],
+    [
+      "Sistema solare",
+      "Il vero percorso della Terra diventa il tuo calendario, con pianeti, lune e sonde dove si trovano in questo momento."
+    ],
+    [
+      "Astrologia, se vuoi",
+      "Tema natale, transiti e ritorni, con ciò che si misura separato dalla tradizione. Disattivata finché non la attivi tu."
+    ]
+  ],
+  "day": [
+    [
+      "Nel presente",
+      "Un timer tranquillo per concentrazione, meditazione e preghiera. Il tempo che ti dedichi prende posto sulla spirale."
+    ],
+    [
+      "A colpo d’occhio",
+      "Widget per la tua giornata, la fase lunare e il cielo di stanotte, Attività in tempo reale, Siri, Comandi rapidi e Spotlight. Fatto per iPhone e iPad."
+    ],
+    [
+      "Su Apple Watch",
+      "La spirale della tua giornata, cosa viene dopo, il cielo di stanotte e Nel presente al polso, con complicazioni per il quadrante."
+    ],
+    [
+      "Il resto della giornata",
+      "Sonno e allenamenti da Apple Salute (sola lettura), meteo e ricordi fotografici, se li vuoi."
+    ]
+  ],
+  "why": [
+    "PERCHÉ UNA SPIRALE?",
+    "Una griglia rende tutti i giorni uguali: stessa casella, stessa misura, messi in fila e lasciati indietro. Ma tornano le mattine, tornano le stagioni, tornano i compleanni – mai nello stesso punto, sempre un giro più avanti. Un cerchio ripeterebbe soltanto. Una linea se ne andrebbe soltanto. La spirale fa entrambe le cose: ritorna e prosegue. E al centro, dove tutti i giri si incontrano, c’è adesso."
+  ],
+  "yours": "Nessun tracciamento e nessun nostro server che raccolga i tuoi dati. Il tuo calendario vive sui tuoi dispositivi e, se vuoi, nel tuo iCloud.",
+  "ask": "Ti sei mai chiesto dove sia finito l’anno? Non è andato da nessuna parte. È lì, avvolto intorno a te. Apri Volute e guarda.",
+  "heads": [
+    [
+      "Il tempo non è",
+      "una linea."
+    ],
+    [
+      "Il tuo calendario",
+      "in orbita."
+    ],
+    [
+      "Stanotte",
+      "guarda in su."
+    ],
+    [
+      "Tutta la vita.",
+      "Una spirale."
+    ],
+    [
+      "Il cielo della",
+      "tua nascita."
+    ],
+    [
+      "Scrivilo.",
+      "Va al suo posto."
+    ],
+    [
+      "Il tuo tempo",
+      "è tuo."
+    ],
+    [
+      "Un sogno cresce",
+      "passo dopo passo."
+    ]
+  ],
+  "subs": [
+    "Tutta la settimana su una spirale.",
+    "I tuoi piani, lungo il cammino della Terra.",
+    "88 costellazioni, disegnate sulle loro stelle.",
+    "Dal giorno della tua nascita in poi.",
+    "Il tuo tema natale e il cielo di oggi.",
+    "Basta una frase: giorno, ora, luogo.",
+    "Niente account, pubblicità o tracciamento.",
+    "Dividilo: ogni passo trova il suo giorno."
+  ],
+  "sentence": "caffè domani 20:00 @Altona",
+  "soon": "Presto sull’App Store",
+  "get": "Scaricala dall’App Store",
+  "label": {
+    "day": "Giorno",
+    "week": "Settimana",
+    "month": "Mese",
+    "year": "Anno",
+    "life": "Vita",
+    "now": "Ora",
+    "support": "Assistenza",
+    "privacy": "Informativa sulla privacy"
+  },
+  "skyBook": {
+    "id": "sky",
+    "title": "Cielo",
+    "summary": "Il primo calendario era sopra le nostre teste.",
+    "blocks": [
+      [
+        "q",
+        "Per questo si crede che il tempo sia il movimento della sfera: perché gli altri movimenti si misurano con esso.",
+        "Aristotele, Fisica, IV, 14",
+        "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+        "t",
+        "Un giorno è un giro della Terra su sé stessa. Un anno, un viaggio intorno al Sole. E il mese è nato dalla Luna. Il calendario è sceso da lassù e poi ha dimenticato da dove veniva. Noi l’abbiamo rimesso al suo posto."
+      ],
+      [
+        "t",
+        "Per questo sulla spirale le notti sono scure e i giorni chiari: secondo il Sole del luogo in cui ti trovi."
+      ],
+      [
+        "h",
+        "Che cosa abbiamo deciso"
+      ],
+      [
+        "p",
+        "Non un ornamento, un calcolo",
+        "Il Sole, la Luna e i pianeti sono disegnati dove si trovano in quel momento. Nel Sistema solare, il tuo calendario è il percorso reale della Terra."
+      ],
+      [
+        "p",
+        "Rispetto per le carte antiche",
+        "Le figure delle costellazioni sono state ridisegnate a partire dall’atlante di Hevelius del 1690 e da altre carte antiche, poi posate sulle stelle reali."
+      ],
+      [
+        "p",
+        "Proteggiamo il buio",
+        "La visione notturna tinge di rosso tutta l’app: così, mentre guardi le stelle, i tuoi occhi restano abituati al buio."
+      ]
+    ]
+  },
+  "astrologyBook": {
+    "id": "astrology",
+    "title": "Astrologia",
+    "summary": "La misura è una cosa, la tradizione un’altra.",
+    "blocks": [
+      [
+        "q",
+        "…non buttate via il bambino con l’acqua del bagno.",
+        "Keplero, Tertius Interveniens (1610), dal frontespizio",
+        "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+        "t",
+        "Keplero lo scrisse a chi, rifiutando a ragione la superstizione delle stelle, gettava via l’astrologia tutta intera. Da millenni gli esseri umani cercano sé stessi nel cielo. Non lo disprezziamo, ma non lo confondiamo nemmeno con la misura."
+      ],
+      [
+        "h",
+        "Che cosa abbiamo deciso"
+      ],
+      [
+        "p",
+        "Spenta finché non la accendi",
+        "Una porta per chi è curioso; agli altri non sbarra la strada."
+      ],
+      [
+        "p",
+        "Due lingue separate",
+        "La posizione di un pianeta è una misura, il significato che gli si dà è tradizione. Le scriviamo sempre separate."
+      ]
+    ]
+  }
+}

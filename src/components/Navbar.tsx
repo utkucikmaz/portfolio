@@ -168,7 +168,7 @@ const Navbar = ({ isDarkMode, setIsDarkMode }: NavbarProps): JSX.Element => {
           >
             <img
               className='w-10 h-10 transition-transform duration-100 group-hover:scale-105'
-              src='/images/logo.png'
+              src='/images/logo.webp'
               alt='Utku Cikmaz'
               width={40}
               height={40}

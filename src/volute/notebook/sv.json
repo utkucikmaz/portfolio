@@ -1,0 +1,638 @@
+{
+ "title": "Volutes anteckningsbok",
+ "motto": "Nu är tiden som viker sig in i sig själv.",
+ "how": "Varje ämne är tanken bakom ett beslut vi fattade i appen. Läs dem i ordning eller börja med det som gör dig nyfiken.",
+ "parts": [
+  {
+   "title": "Tidens form",
+   "topics": [
+    {
+     "id": "spiral",
+     "title": "Varför en spiral?",
+     "summary": "En linje som återkommer och går vidare.",
+     "blocks": [
+      [
+       "q",
+       "Förvandlad och ändå densamma uppstår jag åter.",
+       "Jakob Bernoulli, inskrift vid spiralen på hans gravsten",
+       "Eadem mutata resurgo."
+      ],
+      [
+       "t",
+       "Ett rutnät gör alla dagar lika: samma ruta, samma storlek, ställda sida vid sida och lämnade bakom. Ändå återkommer morgnarna, årstiderna återkommer, födelsedagarna återkommer; men aldrig till samma ställe, alltid ett varv längre bort."
+      ],
+      [
+       "t",
+       "En cirkel upprepar sig bara. En linje avlägsnar sig bara. En spiral gör båda på en gång. Därifrån kommer också vårt namn: en volut är snirkeln i ett snäckskal och på gamla kolonners kapitäl."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "En form, varje skala",
+       "Dag, vecka, månad, år och liv är samma spiral. När du zoomar in byter du inte skärm, du går djupare in i samma tid."
+      ],
+      [
+       "p",
+       "Rutnätet behöll vi",
+       "Den linjära kalendern står alldeles intill. Ibland är det just en ruta man behöver."
+      ]
+     ]
+    },
+    {
+     "id": "now",
+     "title": "Nu",
+     "summary": "Där alla varv möts.",
+     "blocks": [
+      [
+       "q",
+       "Vad är då tiden? Om ingen frågar mig vet jag det; vill jag förklara det för den som frågar vet jag det inte.",
+       "Augustinus, Bekännelser, XI",
+       "Quid est ergo tempus? Si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio."
+      ],
+      [
+       "t",
+       "Tiden går inte förbi som en linje; den rullar sig inåt. Varje varv lindar sig om det förra, och allra innerst, där alla varv samlas, visar sig en punkt: nu. Nu är inte bara ännu ett läge på en linje; det är platsen som vecket självt skapar."
+      ],
+      [
+       "t",
+       "I den punkten vilar varje fastlagt förflutet och varje möjlig, ännu inte vald framtid på samma gång. Den rymmer dem alla men kan inte reduceras till någon av dem, och därför är den för liten att mäta. Det förflutna har lindats inåt och satt sig; framtiden väntar i varven som fortfarande öppnar sig utåt."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "Det är alltid lätt att komma tillbaka till nu",
+       "Även hundra år bort räcker det att trycka två gånger på klockan i mitten. I en kalender får man gå vilse; man ska inte behöva förbli vilse."
+      ]
+     ]
+    },
+    {
+     "id": "relative",
+     "title": "Relativ tid",
+     "summary": "Det nära i timmar, det avlägsna i år.",
+     "blocks": [
+      [
+       "q",
+       "Varje referenskropp (koordinatsystem) har sin egen tid…",
+       "Einstein, Om den speciella och den allmänna relativitetsteorin, § 9",
+       "Jeder Bezugskörper (Koordinatensystem) hat seine besondere Zeit …"
+      ],
+      [
+       "t",
+       "Ju närmare något är nu, desto finare skala ligger det på: i dag läses i timmar, förra månaden i dagar, din barndom i år. Därför är spiralen inte en enda linjal – den visar det nära i fina steg och det avlägsna i breda."
+      ],
+      [
+       "t",
+       "Einsteins ord gäller fysiken, våra gäller blicken. Det gemensamma: tiden läses från den plats där man står."
+      ],
+      [
+       "t",
+       "Läs spiralen som en karta: fulla perioder reser sig som kullar, lugna dagar ligger som dalar. Natt och dag, årstiderna, månens faser och din sömn bildar marken; dina händelser färdas genom landskapet."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "Fullhet är en höjd, inte en siffra",
+       "En siffra kräver redovisning; ett landskap ser man bara på. Är du nyfiken på siffrorna finns de i Sammanfattning."
+      ]
+     ]
+    },
+    {
+     "id": "life",
+     "title": "Du och ditt liv",
+     "summary": "Vi räknar dagarna du har levt, inte dem som är kvar.",
+     "blocks": [
+      [
+       "q",
+       "Vet alltså att ditt verkliga liv är den dag du befinner dig i.",
+       "Bediüzzaman Said Nursi, Orden, 21:a Ordet",
+       "Öyle ise, hakîkî ömrünü bulunduğun gün bil."
+      ],
+      [
+       "t",
+       "Du är inte heller en punkt på en rak tidslinje. Du är ett centrum som formats av att ditt förflutna vikt sig inåt, öppet mot dina egna möjligheter. Spiralen ritar tiden och den som lever den i samma form."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "Ingen nedräkning",
+       "Vi skriver vilken dag i ditt liv det är, inte hur många som är kvar. Det vet ingen, och vi låtsas inte veta. Framtidshorisonten i 3D är ingen förutsägelse, bara hur långt du blickar; du ändrar den i Inställningar."
+      ],
+      [
+       "p",
+       "Varför vi frågar efter ditt födelsedatum",
+       "För att spiralen ska ha en början. Din ålder, ditt livs spiral och, om du vill, ditt födelsehoroskop räknas ut från det."
+      ]
+     ]
+    },
+    {
+     "id": "steps",
+     "title": "Varför en ormbunke?",
+     "summary": "Något stort börjar med ett litet steg.",
+     "blocks": [
+      [
+       "q",
+       "Ett träd man knappt kan famna växer ur ett skott så fint som ett hårstrå.",
+       "Laozi, Tao Te Ching, 64",
+       "合抱之木，生於毫末。"
+      ],
+      [
+       "t",
+       "Ett ormbunksblad föds ihoprullat: alla grenar finns där inne innan det öppnar sig. Ett projekt är likadant. Du kan inte se allt på en dag, men du kan se vilken gren som är redo att öppna sig."
+      ],
+      [
+       "t",
+       "En kalender skriver vad du ska göra bredvid timmarna, men inte vad som kommer först eller varför. Det är vad projekt är till för: ditt mål, grenarna dit och ett steg du kan ta den här veckan."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "En gren, inte en tavla",
+       "Du flyttar inga kort från kolumn till kolumn. När något är klart öppnar sig det som väntade på det av sig självt."
+      ],
+      [
+       "p",
+       "Du kan lämna det tomt",
+       "Ett namn och en del räcker. Vet du inte hur lång tid något tar fortsätter vi inte att fråga."
+      ],
+      [
+       "p",
+       "Vad skulle stoppa dig?",
+       "Det mesta stannar inte av lättja utan för att något saknas: en person, en plats, ett tillstånd. Skriv ner det, så blir ditt första steg tydligt."
+      ],
+      [
+       "p",
+       "Ingen räknare för förseningar",
+       "Om något du planerat inte blev av väljer du en ny tid. Du ser inga poäng, procent eller röda varningar."
+      ],
+      [
+       "p",
+       "En timme kommer någonstans ifrån",
+       "När du ger ett projekt en timme till frågar vi varifrån du tar den. Ett dygn har tjugofyra timmar; det döljer vi inte."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tidens mening",
+   "topics": [
+    {
+     "id": "sky",
+     "title": "Himlen",
+     "summary": "Den första kalendern fanns ovanför våra huvuden.",
+     "blocks": [
+      [
+       "q",
+       "Därför tror man att tiden är himmelssfärens rörelse: eftersom de andra rörelserna mäts med den.",
+       "Aristoteles, Fysiken, IV, 14",
+       "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+       "t",
+       "En dag är ett varv av jorden. Ett år är en resa runt solen. Månaden har till och med sitt namn från månen. Kalendern kom ner därifrån och glömde sedan var den kom ifrån. Vi satte den tillbaka på sin plats."
+      ],
+      [
+       "t",
+       "Därför är nätterna mörka och dagarna ljusa på spiralen: efter solen där du är."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "Inte utsmyckning, utan beräkning",
+       "Solen, månen och planeterna ritas där de befinner sig i den stunden. I Solsystemet är din kalender jordens verkliga bana."
+      ],
+      [
+       "p",
+       "Respekt för de gamla kartorna",
+       "Stjärnbildernas figurer ritades om efter Hevelius atlas från 1690 och andra gamla kartor och lades sedan på de verkliga stjärnorna."
+      ],
+      [
+       "p",
+       "Vi värnar mörkret",
+       "Mörkerseende färgar hela appen röd, så att dina ögon förblir vana vid mörkret medan du ser på stjärnorna."
+      ]
+     ]
+    },
+    {
+     "id": "astrology",
+     "title": "Astrologi",
+     "summary": "Det uppmätta är en sak, traditionen en annan.",
+     "blocks": [
+      [
+       "q",
+       "… kasta inte ut barnet med badvattnet.",
+       "Kepler, Tertius Interveniens (1610), från titelbladet",
+       "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+       "t",
+       "Kepler skrev detta till dem som med rätta avvisade stjärnvidskepelsen men då kastade ut astrologin helt och hållet. I tusentals år har människor sökt sig själva på himlen. Vi ser inte ner på det, men vi blandar inte heller ihop det med mätning."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "Av tills du slår på den",
+       "En dörr för den nyfikna; den står inte i vägen för någon annan."
+      ],
+      [
+       "p",
+       "Två skilda språk",
+       "Var en planet står är uppmätt; vad det sägs betyda är tradition. Vi skriver alltid de två var för sig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tidens mellanrum",
+   "topics": [
+    {
+     "id": "still",
+     "title": "Den stilla sidan",
+     "summary": "Den enda platsen som inte snurrar.",
+     "blocks": [
+      [
+       "t",
+       "Det här är en fristad för den som söker skydd från tidens svindlande fart. I Volute snurrar allt; och mitt i allt som snurrar finns en plats som inte gör det."
+      ],
+      [
+       "q",
+       "Trettio ekrar möts i ett nav; det är tomrummet där som gör vagnen användbar.",
+       "Laozi, Tao Te Ching, 11",
+       "三十輻共一轂，當其無，有車之用。"
+      ],
+      [
+       "t",
+       "Kalendrar tar en tom timme för något som ska fyllas. Men tom tid är inte olevd tid. Den här sidan finns för att lovprisa den."
+      ],
+      [
+       "h",
+       "Så används den"
+      ],
+      [
+       "p",
+       "Ingången",
+       "Tryck på orden i 2D-spiralen som säger vilken dag i ditt liv det är. Allt på spiralen lyfter från sin plats och drar sig undan mot kanterna."
+      ],
+      [
+       "p",
+       "Skuggorna vid kanten",
+       "Dina senaste sju dagar: inte ett fel, utan ett spår av det du har levt. Det du har planerat kastar ingen skugga, för det har inte hänt än."
+      ],
+      [
+       "p",
+       "Det som finns bakom",
+       "Luta enheten eller dra med fingret: veckor, årstider och år visar sig. Hur långt du än sträcker dig drar de sig sakta undan; det förflutna går att se på, men inte att hålla kvar."
+      ],
+      [
+       "p",
+       "Ljus",
+       "Himlens färg vid den här timmen, där du är."
+      ],
+      [
+       "p",
+       "Sedan ingenting",
+       "Om du väntar utan att röra går också skuggorna. För att gå ut trycker du på skärmen."
+      ],
+      [
+       "h",
+       "De som tänkte över tomheten"
+      ],
+      [
+       "t",
+       "De här tankarna säger inte alla samma sak, och de når djupare än det vi säger. Vi har bara tagit riktningen från dem."
+      ],
+      [
+       "q",
+       "Alla känner nyttan av det nyttiga; ingen känner nyttan av det onyttiga.",
+       "Zhuangzi, 4",
+       "人皆知有用之用，而莫知無用之用也。"
+      ],
+      [
+       "q",
+       "Jag tycker om en bred marginal till mitt liv.",
+       "Thoreau, Walden",
+       "I love a broad margin to my life."
+      ],
+      [
+       "q",
+       "Eftersom verkstaden för Guds konst är icke-varat…",
+       "Rumi, Masnavi, II",
+       "کارگاه صنع حق چون نیستیست"
+      ],
+      [
+       "p",
+       "Ma · 間",
+       "På japanska mellanrummet mellan två ting: tystnaden mellan ljud, avståndet mellan stenar. Inte utrymme som blir över, utan det utrymme som binder ihop de två."
+      ],
+      [
+       "q",
+       "En barzakh är det som skiljer två ting åt och aldrig lutar åt något av dem, som linjen mellan skugga och sol.",
+       "Ibn Arabi, De mekkanska uppenbarelserna, kapitel 63",
+       "البرزخ عبارة عن أمر فاصل بين أمرين لا يكون متطرفا أبدا كالخط الفاصل بين الظل والشمس"
+      ],
+      [
+       "p",
+       "Barzakh · برزخ",
+       "Mellanrummet som både skiljer två ting åt och förenar dem. Så är också övergången från kalendern till den här sidan."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "Där räknas ingenting",
+       "Vi mäter inte hur länge du stannade, vi sparar det inte, vi rekommenderar ingenting. För att inte också vilan ska bli en uppgift."
+      ]
+     ]
+    },
+    {
+     "id": "presence",
+     "title": "Här och nu",
+     "summary": "Inte se på tiden, utan kliva in i den.",
+     "blocks": [
+      [
+       "q",
+       "Tiden är Huret.",
+       "Heidegger, Begreppet tid (1924)",
+       "Die Zeit ist das Wie."
+      ],
+      [
+       "t",
+       "Ibland ska man inte se på tiden utan kliva in i den. Till det finns en lugn timer för fokus, meditation och bön."
+      ],
+      [
+       "q",
+       "Sufin är ögonblickets barn, o vän; att säga ”i morgon” hör inte till Vägens villkor.",
+       "Rumi, Masnavi, I",
+       "صوفی ابن‌الوقت باشد ای رفیق\nنیست فردا گفتن از شرط طریق"
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "Tiden du tillbringar hittar sin plats",
+       "När du sparar den lägger den sig på spiralen, så att kalendern inte bara visar dina planer utan också det du verkligen har levt."
+      ],
+      [
+       "p",
+       "Vi talar inte om för dig vad du tror på",
+       "Bönen är inte gjord efter en enda tradition. Du väljer vilken."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vårt ord",
+   "topics": [
+    {
+     "id": "line",
+     "title": "Linjen",
+     "summary": "Vad som ritas och vad som inte ritas.",
+     "blocks": [
+      [
+       "q",
+       "Konsten upprepar inte det synliga, den gör synligt.",
+       "Paul Klee, Skapande bekännelse (1920)",
+       "Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar."
+      ],
+      [
+       "t",
+       "Spiralens linje är till för att läsas. Händelser på himlen och särskilda dagar bryter den inte; de lägger sig mellan ringarna som små tecken."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "Gravyr, inte neon",
+       "Tunna linjer, guld, papperets och nattens färger. Det man ser på länge behöver inte skrika."
+      ],
+      [
+       "p",
+       "Så att alla kan läsa den",
+       "VoiceOver läser spiralen, texten växer med dig, och med Minska rörelse på flyger ingenting omkring."
+      ]
+     ]
+    },
+    {
+     "id": "quiet",
+     "title": "Tystnad",
+     "summary": "En kalender som inte ropar dig tillbaka.",
+     "blocks": [
+      [
+       "q",
+       "Människornas hela olycka kommer av en enda sak: att inte kunna stanna i ro i ett rum.",
+       "Pascal, Tankar, 139",
+       "… tout le malheur des hommes vient d’une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre."
+      ],
+      [
+       "t",
+       "En kalenders uppgift är inte att hålla dig kvar vid skärmen, utan att skicka dig tillbaka till livet."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "Vi säger inte att vi saknar dig",
+       "Notiser är till för påminnelserna du ställer in och några få aviseringar som du kan se och stänga av i Inställningar. Ingen av dem kommer för att ropa dig tillbaka till appen."
+      ],
+      [
+       "p",
+       "Vi för inga sviter",
+       "Det finns ingen räknare för hur många veckor du inte har missat. Att stanna upp en vecka hör också till livet."
+      ],
+      [
+       "p",
+       "Ingen reklam, ingen prenumeration",
+       "Alla funktioner är öppna. Vi säljer inte din uppmärksamhet, för den är inte vår."
+      ]
+     ]
+    },
+    {
+     "id": "honest",
+     "title": "Ärlighet",
+     "summary": "Vi skriver också det vi inte vet.",
+     "blocks": [
+      [
+       "q",
+       "Att säga ”jag vet” om det man vet och ”jag vet inte” om det man inte vet: det är att veta.",
+       "Konfucius, Samtal, 2.17",
+       "知之爲知之，不知爲不知，是知也。"
+      ],
+      [
+       "t",
+       "Ett vackert fel är farligare än en ful sanning. Volute försöker vara vacker, men först av allt riktig."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "När vi överdriver säger vi det",
+       "Om något är förstorat i en modell står det bredvid."
+      ],
+      [
+       "p",
+       "Ungefär heter ungefär",
+       "Vi klär inte ut en osäker siffra till en säker. På himlens sidor står det också var uppgifterna kommer ifrån."
+      ]
+     ]
+    },
+    {
+     "id": "yours",
+     "title": "Integritet",
+     "summary": "Din tid är din.",
+     "blocks": [
+      [
+       "q",
+       "Allt tillhör andra, Lucilius; bara tiden är vår.",
+       "Seneca, Brev till Lucilius, 1",
+       "Omnia, Lucili, aliena sunt, tempus tantum nostrum est."
+      ],
+      [
+       "t",
+       "En kalender är en av en människas mest privata anteckningsböcker: den vet vem du träffade, vad du väntar på, ibland när du sov."
+      ],
+      [
+       "h",
+       "Vad vi bestämde"
+      ],
+      [
+       "p",
+       "Inget konto, ingen server hos oss",
+       "Din kalender stannar på din enhet; den synkas med din egen iCloud om du slår på det, och med dina egna kalendrar om du ansluter dem. Vi kan inte se den."
+      ],
+      [
+       "p",
+       "Vi läser inte utan att fråga",
+       "Kalender, plats, hälsa: för var och en frågas det först om lov. Dina hälsodata läses bara."
+      ],
+      [
+       "p",
+       "Vad som lämnar enheten",
+       "För vädret skickas en plats till Apple; vad du ska göra vid den timmen skickas inte."
+      ]
+     ]
+    },
+    {
+     "id": "does",
+     "title": "Vad Volute gör",
+     "summary": "Allt, en rad var.",
+     "blocks": [
+      [
+       "q",
+       "Allt har sin stund, och varje sak under himlen har sin tid.",
+       "Predikaren 3:1",
+       "לַכֹּל זְמָן וְעֵת לְכָל־חֵפֶץ תַּחַת הַשָּׁמָיִם"
+      ],
+      [
+       "p",
+       "2D spiral",
+       "Skalorna Dag, Vecka, Månad, År och Livet; svep, zooma, lås ett fönster."
+      ],
+      [
+       "p",
+       "3D-livsspiral",
+       "En enda spiral från din födelse in i framtiden; ett varv kan vara några minuter eller tio år."
+      ],
+      [
+       "p",
+       "Solsystemet",
+       "Jordens verkliga bana blir din kalender; planeter, månar, rymdsonder och stjärnbilder står där de är just nu."
+      ],
+      [
+       "p",
+       "Linjär kalender",
+       "De välbekanta vyerna för dag, vecka, månad och år, med lista, sökning och analys."
+      ],
+      [
+       "p",
+       "Lägg till genom att skriva",
+       "Skriv ”fredag 20.00 middag med Deniz” så hittar den sin plats; för att ändra räcker ”skjut upp 1 dag”."
+      ],
+      [
+       "p",
+       "Projekt",
+       "Skriv ner ett mål och låt det förgrena sig som en ormbunke; varje nästa steg hittar sin tid på spiralen."
+      ],
+      [
+       "p",
+       "Relativ tid",
+       "Nu i mitten: en spiral som vidgas med avståndet, över en reliefkarta som visar hur full din tid är."
+      ],
+      [
+       "p",
+       "Himlen",
+       "Natt och dag, månfaser, förmörkelser, meteorregn; vilken planet du kan se i natt och när, och med kameran vilken stjärna som är vilken."
+      ],
+      [
+       "p",
+       "Astrologi",
+       "Om du vill: ditt födelsehoroskop, transiter och återkomster; det uppmätta står skilt från traditionen. Av tills du slår på det."
+      ],
+      [
+       "p",
+       "Här och nu",
+       "En timer för fokus, meditation och bön; tiden du lägger får sin plats på spiralen."
+      ],
+      [
+       "p",
+       "Tom sida",
+       "Din kalender drar sig undan en stund och himlens ljus blir kvar. Det finns inget att göra."
+      ],
+      [
+       "p",
+       "Apple Health",
+       "Om du vill visas din sömn och träning på spiralen (skrivskyddat)."
+      ],
+      [
+       "p",
+       "Dina kalendrar",
+       "Synkning åt båda hållen med Apple-kalendern, inbjudningar, påminnelser; iCloud mellan dina enheter."
+      ],
+      [
+       "p",
+       "Överallt",
+       "Apple Watch, widgetar, liveaktiviteter, Siri och Genvägar, Spotlight."
+      ],
+      [
+       "p",
+       "Integritet",
+       "Dina händelser stannar på din enhet; inget konto, ingen reklam och ingen server hos oss."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

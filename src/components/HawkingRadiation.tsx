@@ -676,6 +676,18 @@ export default function HawkingRadiation() {
   >([])
   const pairIdCounter = useRef(0)
   const canvasRef = useRef<HTMLDivElement>(null)
+  const [inView, setInView] = useState(false)
+
+  // Out of sight, out of work
+  useEffect(() => {
+    const element = canvasRef.current
+    if (!element) return
+    const observer = new IntersectionObserver((entries) => {
+      setInView(entries.some((entry) => entry.isIntersecting))
+    })
+    observer.observe(element)
+    return () => observer.disconnect()
+  }, [])
 
   const handleClick = (event: React.MouseEvent<HTMLDivElement>) => {
     if (!canvasRef.current) return
@@ -705,7 +717,11 @@ export default function HawkingRadiation() {
       className='w-full h-full cursor-pointer min-h-[400px] sm:min-h-[400px]'
       onClick={handleClick}
     >
-      <Canvas camera={{ position: [0, 0, 2], fov: 75 }} dpr={[1, 2]}>
+      <Canvas
+        camera={{ position: [0, 0, 2], fov: 75 }}
+        dpr={[1, 1.5]}
+        frameloop={inView ? 'always' : 'never'}
+      >
         <StarField isDarkMode={isDarkMode} count={250} />
 
         {/* Render automatic particle pair */}

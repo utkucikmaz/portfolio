@@ -16,9 +16,9 @@
   },
   "dependencies": {
     "@emailjs/browser": "^4.1.0",
+    "@fontsource-variable/brygada-1918": "^6.0.1",
     "@heroicons/react": "^2.0.18",
     "@radix-ui/react-tooltip": "^1.2.8",
-    "@react-three/drei": "^9.122.0",
     "@react-three/fiber": "^8.18.0",
     "axios": "^1.6.7",
     "framer-motion": "^10.16.1",

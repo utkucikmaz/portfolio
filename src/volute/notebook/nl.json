@@ -1,0 +1,638 @@
+{
+ "title": "Het Volute-schrift",
+ "motto": "Nu is de tijd die zich in zichzelf vouwt.",
+ "how": "Elk onderwerp is de gedachte achter een beslissing die we in de app namen. Lees ze op volgorde, of begin met wat je nieuwsgierig maakt.",
+ "parts": [
+  {
+   "title": "De vorm van de tijd",
+   "topics": [
+    {
+     "id": "spiral",
+     "title": "Waarom een spiraal?",
+     "summary": "Een lijn die terugkeert en verdergaat.",
+     "blocks": [
+      [
+       "q",
+       "Veranderd en toch dezelfde verrijs ik weer.",
+       "Jakob Bernoulli, opschrift bij de spiraal op zijn grafsteen",
+       "Eadem mutata resurgo."
+      ],
+      [
+       "t",
+       "Een raster maakt elke dag gelijk: hetzelfde vakje, dezelfde maat, naast elkaar gezet en achtergelaten. Toch keert de ochtend terug, keren de seizoenen terug, keren verjaardagen terug; maar nooit naar dezelfde plek, altijd één winding verder."
+      ],
+      [
+       "t",
+       "Een cirkel herhaalt alleen. Een lijn verwijdert zich alleen. Een spiraal doet beide tegelijk. Daar komt ook onze naam vandaan: een volute is de krul in een slakkenhuis en op de kapitelen van oude zuilen."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "Eén vorm, elke schaal",
+       "Dag, week, maand, jaar en leven zijn dezelfde spiraal. Als je inzoomt ga je niet naar een ander scherm; je gaat dieper dezelfde tijd in."
+      ],
+      [
+       "p",
+       "Het raster hielden we",
+       "De lineaire agenda staat er vlak naast. Soms heeft een mens precies een vakje nodig."
+      ]
+     ]
+    },
+    {
+     "id": "now",
+     "title": "Nu",
+     "summary": "Waar alle windingen samenkomen.",
+     "blocks": [
+      [
+       "q",
+       "Wat is dan de tijd? Als niemand het me vraagt, weet ik het; wil ik het uitleggen aan wie het vraagt, dan weet ik het niet.",
+       "Augustinus, Belijdenissen, XI",
+       "Quid est ergo tempus? Si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio."
+      ],
+      [
+       "t",
+       "De tijd loopt niet voorbij als een lijn; ze krult naar binnen. Elke draai slaat zich om de vorige heen, en precies in het midden, waar alle draaien samenkomen, verschijnt een punt: nu. Nu is niet zomaar een plek op een lijn; het is de plek die de vouw zelf maakt."
+      ],
+      [
+       "t",
+       "In dat punt rusten elk vastgelegd verleden en elke mogelijke, nog niet gekozen toekomst tegelijk. Het omvat ze allemaal en valt met geen ervan samen; daarom is het te klein om te meten. Het verleden heeft zich naar binnen gewikkeld en is tot rust gekomen; de toekomst wacht in de windingen die zich nog naar buiten openen."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "Terug naar nu is altijd makkelijk",
+       "Zelfs honderd jaar verderop is twee keer tikken op de klok in het midden genoeg. In een agenda mag je verdwalen; verdwaald blijven hoeft niet."
+      ]
+     ]
+    },
+    {
+     "id": "relative",
+     "title": "Relatieve tijd",
+     "summary": "Wat dichtbij is in uren, wat ver is in jaren.",
+     "blocks": [
+      [
+       "q",
+       "Elk referentielichaam (coördinatenstelsel) heeft zijn eigen tijd…",
+       "Einstein, Over de speciale en de algemene relativiteitstheorie, § 9",
+       "Jeder Bezugskörper (Koordinatensystem) hat seine besondere Zeit …"
+      ],
+      [
+       "t",
+       "Hoe dichter iets bij nu ligt, hoe fijner de schaal: vandaag lees je in uren, vorige maand in dagen, je jeugd in jaren. De spiraal is dus niet één liniaal: wat dichtbij is toont ze in kleine stappen, wat ver weg is in grote."
+      ],
+      [
+       "t",
+       "Einsteins zin gaat over natuurkunde, de onze over kijken. Wat ze delen: tijd lees je vanaf de plek waar je staat."
+      ],
+      [
+       "t",
+       "Lees de spiraal als een kaart: drukke stukken rijzen op als heuvels, rustige dagen liggen als dalen. Nacht en dag, de seizoenen, de maanfasen en je slaap vormen de bodem; je gebeurtenissen reizen door dit landschap."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "Volheid is een hoogte, geen getal",
+       "Aan een getal leg je verantwoording af; een landschap bekijk je alleen. Ben je benieuwd naar de getallen, dan staan ze in Samenvatting."
+      ]
+     ]
+    },
+    {
+     "id": "life",
+     "title": "Jij en je leven",
+     "summary": "We tellen de dagen die je geleefd hebt, niet de dagen die resten.",
+     "blocks": [
+      [
+       "q",
+       "Weet dan dat je ware leven de dag is waarin je je bevindt.",
+       "Bediüzzaman Said Nursi, De Woorden, 21e Woord",
+       "Öyle ise, hakîkî ömrünü bulunduğun gün bil."
+      ],
+      [
+       "t",
+       "Ook jij bent geen stip op een rechte tijdlijn. Je bent een centrum, gevormd door je eigen verleden dat naar binnen vouwt, open voor je eigen mogelijkheden. De spiraal tekent de tijd en wie die leeft in dezelfde vorm."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "Geen aftelling",
+       "We schrijven op de hoeveelste dag van je leven het is, niet hoeveel er nog resten. Dat weet niemand, en we doen niet alsof. De toekomsthorizon in 3D is geen voorspelling, alleen hoe ver je kijkt; je past hem aan in Instellingen."
+      ],
+      [
+       "p",
+       "Waarom we je geboortedatum vragen",
+       "Zodat de spiraal een begin heeft. Je leeftijd, de spiraal van je leven en, als je wilt, je geboortehoroscoop worden eruit berekend."
+      ]
+     ]
+    },
+    {
+     "id": "steps",
+     "title": "Waarom een varen?",
+     "summary": "Iets groots begint met een kleine stap.",
+     "blocks": [
+      [
+       "q",
+       "Een boom die je nauwelijks kunt omarmen, groeit uit een scheut zo fijn als een haar.",
+       "Laozi, Tao Te Ching, 64",
+       "合抱之木，生於毫末。"
+      ],
+      [
+       "t",
+       "Een varenblad wordt opgerold geboren: alle takken zitten er al in voordat het opengaat. Een project is ook zo. Je kunt niet alles op één dag zien, maar wel welke tak klaar is om open te gaan."
+      ],
+      [
+       "t",
+       "Een agenda schrijft bij de uren wat je gaat doen, maar niet wat eerst komt en waarom. Daar zijn projecten voor: je doel, de takken die erheen leiden en één stap die je deze week kunt zetten."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "Een tak, geen bord",
+       "Je schuift geen kaarten van kolom naar kolom. Is iets klaar, dan gaat vanzelf open wat erop wachtte."
+      ],
+      [
+       "p",
+       "Je mag het leeg laten",
+       "Een naam en één onderdeel zijn genoeg. Weet je niet hoelang iets duurt, dan blijven we niet vragen."
+      ],
+      [
+       "p",
+       "Wat zou je tegenhouden?",
+       "De meeste dingen stoppen niet door luiheid, maar omdat er iets ontbreekt: een persoon, een plek, een vergunning. Schrijf het op en je eerste stap wordt duidelijk."
+      ],
+      [
+       "p",
+       "Geen teller voor vertraging",
+       "Is iets wat je gepland had niet doorgegaan, dan kies je een nieuwe tijd. Je ziet geen punten, percentages of rode waarschuwing."
+      ],
+      [
+       "p",
+       "Een uur komt ergens vandaan",
+       "Geef je een project een uur extra, dan vragen we waar je dat vandaan haalt. Een dag heeft vierentwintig uur; dat verbergen we niet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "De betekenis van de tijd",
+   "topics": [
+    {
+     "id": "sky",
+     "title": "Hemel",
+     "summary": "De eerste kalender hing boven ons hoofd.",
+     "blocks": [
+      [
+       "q",
+       "Daarom houdt men de tijd voor de beweging van de hemelsfeer: omdat de andere bewegingen ermee gemeten worden.",
+       "Aristoteles, Fysica, IV, 14",
+       "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+       "t",
+       "Een dag is één draai van de aarde. Een jaar is één reis om de zon. De maand dankt zelfs haar naam aan de maan. De kalender kwam van daarboven en vergat toen waar hij vandaan kwam. Wij hebben hem teruggezet op zijn plek."
+      ],
+      [
+       "t",
+       "Daarom zijn de nachten op de spiraal donker en de dagen licht: naar de zon van de plek waar je bent."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "Geen versiering, maar berekening",
+       "De zon, de maan en de planeten worden getekend waar ze op dat moment staan. In het Zonnestelsel is je agenda de werkelijke baan van de aarde."
+      ],
+      [
+       "p",
+       "Respect voor de oude kaarten",
+       "De sterrenbeeldfiguren zijn opnieuw getekend naar de atlas van Hevelius uit 1690 en andere oude kaarten, en daarna op de echte sterren gelegd."
+      ],
+      [
+       "p",
+       "We beschermen het donker",
+       "Nachtzicht kleurt de hele app rood, zodat je ogen aan het donker gewend blijven terwijl je naar de sterren kijkt."
+      ]
+     ]
+    },
+    {
+     "id": "astrology",
+     "title": "Astrologie",
+     "summary": "Wat gemeten is, is één ding; traditie is een ander.",
+     "blocks": [
+      [
+       "q",
+       "…gooi het kind niet met het badwater weg.",
+       "Kepler, Tertius Interveniens (1610), van de titelpagina",
+       "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+       "t",
+       "Kepler schreef dit aan degenen die het bijgeloof over de sterren terecht verwierpen en daarmee de hele astrologie weggooiden. Al duizenden jaren zoeken mensen zichzelf in de hemel. Daar kijken we niet op neer, maar we verwarren het ook niet met meten."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "Uit totdat jij het aanzet",
+       "Een deur voor wie nieuwsgierig is; voor een ander staat hij niet in de weg."
+      ],
+      [
+       "p",
+       "Twee aparte talen",
+       "Waar een planeet staat is gemeten; welke betekenis eraan wordt gegeven, is traditie. We schrijven die twee altijd apart."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "De ruimte ertussen",
+   "topics": [
+    {
+     "id": "still",
+     "title": "De stille pagina",
+     "summary": "De enige plek die niet draait.",
+     "blocks": [
+      [
+       "t",
+       "Dit is een toevluchtsoord voor wie schuilt voor de duizelingwekkende snelheid van de tijd. In Volute draait alles; en midden in alles wat draait is een plek die niet draait."
+      ],
+      [
+       "q",
+       "Dertig spaken komen samen in één naaf; het is de leegte daarin die de kar bruikbaar maakt.",
+       "Laozi, Tao Te Ching, 11",
+       "三十輻共一轂，當其無，有車之用。"
+      ],
+      [
+       "t",
+       "Agenda’s zien een leeg uur als iets wat gevuld moet worden. Maar lege tijd is geen ongeleefde tijd. Deze pagina is er om die te prijzen."
+      ],
+      [
+       "h",
+       "Hoe je hem gebruikt"
+      ],
+      [
+       "p",
+       "De ingang",
+       "Tik in de 2D-spiraal op de woorden die zeggen de hoeveelste dag van je leven het is. Alles op de spiraal komt van zijn plek en trekt zich terug naar de randen."
+      ],
+      [
+       "p",
+       "De schaduwen aan de rand",
+       "Je laatste zeven dagen: geen smet, maar een spoor van wat je geleefd hebt. Wat je gepland hebt werpt geen schaduw, want het is nog niet gebeurd."
+      ],
+      [
+       "p",
+       "Wat erachter ligt",
+       "Kantel je apparaat of sleep met je vinger: weken, seizoenen en jaren verschijnen. Hoe ver je ook reikt, ze trekken zich langzaam terug; naar het verleden kun je kijken, vasthouden kun je het niet."
+      ],
+      [
+       "p",
+       "Licht",
+       "De kleur van de hemel op dit uur, waar jij bent."
+      ],
+      [
+       "p",
+       "Daarna niets",
+       "Als je wacht zonder aan te raken, gaan ook de schaduwen weg. Tik op het scherm om eruit te gaan."
+      ],
+      [
+       "h",
+       "Wie over de leegte nadachten"
+      ],
+      [
+       "t",
+       "Deze gedachten zeggen niet allemaal hetzelfde, en ze gaan dieper dan wat wij zeggen. We hebben er alleen onze richting aan ontleend."
+      ],
+      [
+       "q",
+       "Iedereen kent het nut van het nuttige; niemand kent het nut van het nutteloze.",
+       "Zhuangzi, 4",
+       "人皆知有用之用，而莫知無用之用也。"
+      ],
+      [
+       "q",
+       "Ik houd van een brede marge om mijn leven.",
+       "Thoreau, Walden",
+       "I love a broad margin to my life."
+      ],
+      [
+       "q",
+       "Aangezien de werkplaats van Gods kunst het niet-zijn is…",
+       "Rumi, Masnavi, II",
+       "کارگاه صنع حق چون نیستیست"
+      ],
+      [
+       "p",
+       "Ma · 間",
+       "In het Japans de tussenruimte tussen twee dingen: de stilte tussen klanken, de afstand tussen stenen. Geen ruimte die overblijft, maar de ruimte die de twee verbindt."
+      ],
+      [
+       "q",
+       "Een barzakh is wat twee dingen scheidt en nooit naar een van beide overhelt, zoals de lijn tussen schaduw en zon.",
+       "Ibn Arabi, De Mekkaanse openbaringen, hoofdstuk 63",
+       "البرزخ عبارة عن أمر فاصل بين أمرين لا يكون متطرفا أبدا كالخط الفاصل بين الظل والشمس"
+      ],
+      [
+       "p",
+       "Barzakh · برزخ",
+       "De tussenruimte die twee dingen tegelijk scheidt en verbindt. Zo is ook de overgang van de agenda naar deze pagina."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "Daar wordt niets geteld",
+       "We meten niet hoe lang je bleef, we bewaren het niet, we raden je niets aan. Zodat uitrusten niet ook een taak wordt."
+      ]
+     ]
+    },
+    {
+     "id": "presence",
+     "title": "In het moment",
+     "summary": "Niet naar de tijd kijken, maar erin stappen.",
+     "blocks": [
+      [
+       "q",
+       "De tijd is het Hoe.",
+       "Heidegger, Het begrip tijd (1924)",
+       "Die Zeit ist das Wie."
+      ],
+      [
+       "t",
+       "Soms moet je niet naar de tijd kijken maar erin stappen. Daarvoor is er een rustige timer voor focus, meditatie en gebed."
+      ],
+      [
+       "q",
+       "De soefi is een kind van het ogenblik, o vriend; ‘morgen’ zeggen hoort niet bij de voorwaarden van de Weg.",
+       "Rumi, Masnavi, I",
+       "صوفی ابن‌الوقت باشد ای رفیق\nنیست فردا گفتن از شرط طریق"
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "De tijd die je doorbrengt vindt zijn plek",
+       "Als je die bewaart, landt hij op de spiraal, zodat de agenda niet alleen je plannen toont, maar ook wat je echt geleefd hebt."
+      ],
+      [
+       "p",
+       "Wij zeggen niet wat je gelooft",
+       "Het gebed is niet voor één traditie gemaakt. Welke het is, kies jij."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ons woord",
+   "topics": [
+    {
+     "id": "line",
+     "title": "De lijn",
+     "summary": "Wat getekend wordt, en wat niet.",
+     "blocks": [
+      [
+       "q",
+       "Kunst herhaalt niet het zichtbare, maar maakt zichtbaar.",
+       "Paul Klee, Scheppende confessie (1920)",
+       "Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar."
+      ],
+      [
+       "t",
+       "De lijn van de spiraal is er om gelezen te worden. Gebeurtenissen aan de hemel en bijzondere dagen onderbreken die niet; ze nestelen zich als kleine tekens tussen de ringen."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "Gravure, geen neon",
+       "Fijne lijnen, goud, de kleuren van papier en nacht. Wat je lang bekijkt, hoeft niet te schreeuwen."
+      ],
+      [
+       "p",
+       "Zodat iedereen hem kan lezen",
+       "VoiceOver leest de spiraal voor, de tekst groeit met je mee en met ‘Verminder beweging’ aan vliegt er niets rond."
+      ]
+     ]
+    },
+    {
+     "id": "quiet",
+     "title": "Stilte",
+     "summary": "Een agenda die je niet terugroept.",
+     "blocks": [
+      [
+       "q",
+       "Al het ongeluk van de mensen komt voort uit één ding: dat ze niet rustig in een kamer kunnen blijven.",
+       "Pascal, Gedachten, 139",
+       "… tout le malheur des hommes vient d’une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre."
+      ],
+      [
+       "t",
+       "Het werk van een agenda is niet je bij het scherm te houden, maar je terug te sturen naar het leven."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "We zeggen niet dat we je missen",
+       "Meldingen zijn er voor de herinneringen die je instelt en een paar waarschuwingen die je in Instellingen kunt zien en uitzetten. Geen enkele komt om je terug te roepen naar de app."
+      ],
+      [
+       "p",
+       "We houden geen reeksen bij",
+       "Er is geen teller van hoeveel weken je niets hebt overgeslagen. Een week pauze hoort ook bij het leven."
+      ],
+      [
+       "p",
+       "Geen reclame, geen abonnement",
+       "Alle functies zijn open. We verkopen je aandacht niet, want die is niet van ons."
+      ]
+     ]
+    },
+    {
+     "id": "honest",
+     "title": "Eerlijkheid",
+     "summary": "Ook wat we niet weten, schrijven we op.",
+     "blocks": [
+      [
+       "q",
+       "Van wat je weet zeggen ‘ik weet het’ en van wat je niet weet ‘ik weet het niet’: dat is weten.",
+       "Confucius, Gesprekken, 2.17",
+       "知之爲知之，不知爲不知，是知也。"
+      ],
+      [
+       "t",
+       "Een mooie fout is gevaarlijker dan een lelijke waarheid. Volute probeert mooi te zijn, maar eerst juist."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "Als we overdrijven, zeggen we het",
+       "Is iets in een model vergroot, dan staat het ernaast."
+      ],
+      [
+       "p",
+       "Ongeveer heet ongeveer",
+       "We kleden een onzeker getal niet aan als een zeker getal. Op de hemelpagina’s staat ook waar de gegevens vandaan komen."
+      ]
+     ]
+    },
+    {
+     "id": "yours",
+     "title": "Privacy",
+     "summary": "Jouw tijd is van jou.",
+     "blocks": [
+      [
+       "q",
+       "Alles is van een ander, Lucilius; alleen de tijd is van ons.",
+       "Seneca, Brieven aan Lucilius, 1",
+       "Omnia, Lucili, aliena sunt, tempus tantum nostrum est."
+      ],
+      [
+       "t",
+       "Een agenda is een van iemands meest persoonlijke schriften: hij weet wie je ontmoette, waar je op wacht, soms wanneer je sliep."
+      ],
+      [
+       "h",
+       "Wat we besloten"
+      ],
+      [
+       "p",
+       "Geen account, geen server van ons",
+       "Je agenda blijft op je apparaat; hij synchroniseert met je eigen iCloud als je dat aanzet, en met je eigen agenda’s als je ze koppelt. Wij kunnen hem niet zien."
+      ],
+      [
+       "p",
+       "We lezen niet zonder te vragen",
+       "Agenda, locatie, gezondheid: voor elk wordt eerst toestemming gevraagd. Je gezondheidsgegevens worden alleen gelezen."
+      ],
+      [
+       "p",
+       "Wat het apparaat verlaat",
+       "Voor het weer gaat er een locatie naar Apple; wat je op dat uur gaat doen niet."
+      ]
+     ]
+    },
+    {
+     "id": "does",
+     "title": "Wat Volute doet",
+     "summary": "Alles, elk in één regel.",
+     "blocks": [
+      [
+       "q",
+       "Alles heeft zijn uur, en elke zaak onder de hemel heeft haar tijd.",
+       "Prediker 3:1",
+       "לַכֹּל זְמָן וְעֵת לְכָל־חֵפֶץ תַּחַת הַשָּׁמָיִם"
+      ],
+      [
+       "p",
+       "2D-spiraal",
+       "Schalen Dag, Week, Maand, Jaar en Leven; veeg, zoom en zet een venster vast."
+      ],
+      [
+       "p",
+       "3D-levensspiraal",
+       "Eén spiraal van je geboorte tot in de toekomst; een ronde kan een paar minuten duren of tien jaar."
+      ],
+      [
+       "p",
+       "Zonnestelsel",
+       "De echte baan van de aarde wordt je agenda; planeten, manen, ruimtesondes en sterrenbeelden staan waar ze nu zijn."
+      ],
+      [
+       "p",
+       "Lineaire agenda",
+       "De vertrouwde weergaven voor dag, week, maand en jaar, met lijst, zoeken en analyse."
+      ],
+      [
+       "p",
+       "Toevoegen door te typen",
+       "Typ “vrijdag 20:00 eten met Deniz” en het vindt zijn plek; om te wijzigen is “1 dag uitstellen” genoeg."
+      ],
+      [
+       "p",
+       "Projecten",
+       "Schrijf een doel op en laat het vertakken als een varen; elke volgende stap vindt zijn moment op de spiraal."
+      ],
+      [
+       "p",
+       "Relatieve tijd",
+       "Nu in het midden: een spiraal die naar buiten toe breder wordt, boven een reliëfkaart van hoe vol je tijd is."
+      ],
+      [
+       "p",
+       "Hemel",
+       "Nacht en dag, maanfasen, eclipsen, meteorenzwermen; welke planeet je vannacht wanneer ziet en met je camera welke ster welke is."
+      ],
+      [
+       "p",
+       "Astrologie",
+       "Als je wilt: je geboortehoroscoop, transits en terugkeren; wat gemeten is staat los van traditie. Uit tot je het aanzet."
+      ],
+      [
+       "p",
+       "In het moment",
+       "Een timer voor focus, meditatie en gebed; de tijd die je besteedt krijgt een plek op de spiraal."
+      ],
+      [
+       "p",
+       "Lege pagina",
+       "Je agenda trekt zich even terug en het licht van de hemel blijft. Er is niets te doen."
+      ],
+      [
+       "p",
+       "Apple Health",
+       "Als je wilt, verschijnen je slaap en trainingen op de spiraal (alleen lezen)."
+      ],
+      [
+       "p",
+       "Je agenda’s",
+       "Synchronisatie in twee richtingen met de Apple-agenda, uitnodigingen, herinneringen; iCloud tussen je apparaten."
+      ],
+      [
+       "p",
+       "Overal",
+       "Apple Watch, widgets, live-activiteiten, Siri en Opdrachten, Spotlight."
+      ],
+      [
+       "p",
+       "Privacy",
+       "Je gebeurtenissen blijven op je apparaat; geen account, geen advertenties en geen server van ons."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

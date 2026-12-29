@@ -1,0 +1,218 @@
+{
+  "lead": "Din dag, ditt år och hela ditt liv på en enda spiral – med nuet i mitten och den riktiga himlen ovanför.",
+  "intro": "Volute är en komplett kalender som låter dig se tiden i stället för att bara fylla den. En blick räcker för att veta hur full månaden är, hur långt bort resan egentligen är och vilken planet som syns i natt. Allt ingår: ingen prenumeration, ingen reklam, inget konto.",
+  "see": [
+    [
+      "En spiral, alla skalor",
+      "Nyp för att gå från dag till vecka, månad, år och liv. Dina händelser är färgade streck på varvet."
+    ],
+    [
+      "Relativ tid",
+      "Den närmaste timmen i detalj, åren framöver i stora drag. Fulla veckor reser sig som kullar, lugna dagar ligger som dalar."
+    ],
+    [
+      "Ditt liv i 3D",
+      "Från dagen du föddes in i framtiden, med dina milstolpar lysande som stjärnor."
+    ],
+    [
+      "Klassiska vyer också",
+      "Dag, vecka, månad, år och lista, för när en ruta är precis vad du behöver."
+    ]
+  ],
+  "plan": [
+    [
+      "Skriv bara",
+      "”fredag 20.00 middag med Deniz” hittar sin egen plats. För att ändra räcker ”skjut upp 1 dag”."
+    ],
+    [
+      "Alla dina kalendrar",
+      "Tvåvägssynk med Apple Kalender, inbjudningar, påminnelser, födelsedagar och helgdagar. iCloud håller ihop dina enheter."
+    ],
+    [
+      "Påminnelser du inte missar",
+      "Låt de viktiga ringa som ett riktigt alarm, även i ljudlöst läge (iOS 26 eller senare), och få veta när det är dags att åka."
+    ],
+    [
+      "Tid för varandra",
+      "Dela dina lediga timmar i ett enda meddelande."
+    ],
+    [
+      "Projekt",
+      "Dela upp ett stort mål i grenar; en liten ormbunke visar vilken som är redo att öppna sig. Varje steg hittar sin timme i din kalender."
+    ]
+  ],
+  "sky": [
+    [
+      "Observationsplan",
+      "För var och en av de kommande sju nätterna väger Volute moln, mörker, månljus och din egen kalender mot varandra och hittar din bästa stund under stjärnorna. Ett tryck och den ligger i kalendern."
+    ],
+    [
+      "Himlen",
+      "Månfaser, förmörkelser, meteorregn, kometer och vilken planet som syns när."
+    ],
+    [
+      "Hitta stjärnor",
+      "Håll upp din iPhone mot himlen och se vilken stjärna som är vilken. Mörkerseendet gör hela appen röd, så att ögonen förblir vana vid mörkret."
+    ],
+    [
+      "Solsystemet",
+      "Jordens verkliga bana blir din kalender, med planeter, månar och rymdsonder där de är just nu."
+    ],
+    [
+      "Astrologi, om du vill",
+      "Födelsehoroskop, transiter och återkomster, med det uppmätta skilt från traditionen. Av tills du slår på det."
+    ]
+  ],
+  "day": [
+    [
+      "Här och nu",
+      "En lugn timer för fokus, meditation och bön. Tiden du ger får sin plats på spiralen."
+    ],
+    [
+      "Med en blick",
+      "Widgetar för din dag, månfasen och nattens himmel, Liveaktiviteter, Siri, Genvägar och Spotlight. Gjord för iPhone och iPad."
+    ],
+    [
+      "På Apple Watch",
+      "Dagens spiral, det som kommer härnäst, nattens himmel och Här och nu på handleden, med komplikationer för urtavlan."
+    ],
+    [
+      "Resten av din dag",
+      "Sömn och träningspass från Apple Hälsa (endast läsning), väder och fotominnen, om du vill ha dem."
+    ]
+  ],
+  "why": [
+    "VARFÖR EN SPIRAL?",
+    "Ett rutnät gör alla dagar lika: samma ruta, samma storlek, uppradade och lämnade bakom. Men morgnarna kommer igen, årstiderna kommer igen, födelsedagarna kommer igen – aldrig till samma plats, alltid ett varv längre fram. En cirkel skulle bara upprepa. En linje skulle bara ge sig av. Spiralen gör båda delarna: den återvänder och den går vidare. Och i mitten, där alla varv möts, är nu."
+  ],
+  "yours": "Ingen spårning, och ingen server hos oss som samlar in dina uppgifter. Din kalender finns på dina enheter och, om du vill, i din egen iCloud.",
+  "ask": "Har du undrat vart året tog vägen? Det tog inte vägen någonstans. Det finns kvar, lindat runt dig. Öppna Volute och se själv.",
+  "heads": [
+    [
+      "Tiden är",
+      "ingen linje."
+    ],
+    [
+      "Din kalender",
+      "i omloppsbana."
+    ],
+    [
+      "Titta upp",
+      "i natt."
+    ],
+    [
+      "Hela ditt liv.",
+      "En spiral."
+    ],
+    [
+      "Himlen när",
+      "du föddes."
+    ],
+    [
+      "Skriv det.",
+      "Det hittar rätt."
+    ],
+    [
+      "Din tid",
+      "är din."
+    ],
+    [
+      "En dröm växer",
+      "steg för steg."
+    ]
+  ],
+  "subs": [
+    "Hela veckan på en spiral.",
+    "Dina planer, längs jordens egen bana.",
+    "88 stjärnbilder, över sina egna stjärnor.",
+    "Från dagen du föddes och framåt.",
+    "Ditt födelsehoroskop och himlen idag.",
+    "En mening räcker: dag, tid, plats.",
+    "Inget konto, ingen reklam, ingen spårning.",
+    "Dela upp den: varje steg hittar sin dag."
+  ],
+  "sentence": "kaffe imorgon 20:00 @Altona",
+  "soon": "Snart i App Store",
+  "get": "Hämta i App Store",
+  "label": {
+    "day": "Dag",
+    "week": "Vecka",
+    "month": "Månad",
+    "year": "År",
+    "life": "Livet",
+    "now": "Nu",
+    "support": "Support",
+    "privacy": "Integritetspolicy"
+  },
+  "skyBook": {
+    "id": "sky",
+    "title": "Himlen",
+    "summary": "Den första kalendern fanns ovanför våra huvuden.",
+    "blocks": [
+      [
+        "q",
+        "Därför tror man att tiden är himmelssfärens rörelse: eftersom de andra rörelserna mäts med den.",
+        "Aristoteles, Fysiken, IV, 14",
+        "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+        "t",
+        "En dag är ett varv av jorden. Ett år är en resa runt solen. Månaden har till och med sitt namn från månen. Kalendern kom ner därifrån och glömde sedan var den kom ifrån. Vi satte den tillbaka på sin plats."
+      ],
+      [
+        "t",
+        "Därför är nätterna mörka och dagarna ljusa på spiralen: efter solen där du är."
+      ],
+      [
+        "h",
+        "Vad vi bestämde"
+      ],
+      [
+        "p",
+        "Inte utsmyckning, utan beräkning",
+        "Solen, månen och planeterna ritas där de befinner sig i den stunden. I Solsystemet är din kalender jordens verkliga bana."
+      ],
+      [
+        "p",
+        "Respekt för de gamla kartorna",
+        "Stjärnbildernas figurer ritades om efter Hevelius atlas från 1690 och andra gamla kartor och lades sedan på de verkliga stjärnorna."
+      ],
+      [
+        "p",
+        "Vi värnar mörkret",
+        "Mörkerseende färgar hela appen röd, så att dina ögon förblir vana vid mörkret medan du ser på stjärnorna."
+      ]
+    ]
+  },
+  "astrologyBook": {
+    "id": "astrology",
+    "title": "Astrologi",
+    "summary": "Det uppmätta är en sak, traditionen en annan.",
+    "blocks": [
+      [
+        "q",
+        "… kasta inte ut barnet med badvattnet.",
+        "Kepler, Tertius Interveniens (1610), från titelbladet",
+        "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+        "t",
+        "Kepler skrev detta till dem som med rätta avvisade stjärnvidskepelsen men då kastade ut astrologin helt och hållet. I tusentals år har människor sökt sig själva på himlen. Vi ser inte ner på det, men vi blandar inte heller ihop det med mätning."
+      ],
+      [
+        "h",
+        "Vad vi bestämde"
+      ],
+      [
+        "p",
+        "Av tills du slår på den",
+        "En dörr för den nyfikna; den står inte i vägen för någon annan."
+      ],
+      [
+        "p",
+        "Två skilda språk",
+        "Var en planet står är uppmätt; vad det sägs betyda är tradition. Vi skriver alltid de två var för sig."
+      ]
+    ]
+  }
+}

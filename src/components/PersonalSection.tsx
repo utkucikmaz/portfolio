@@ -8,6 +8,28 @@ const HawkingRadiation = lazy(() => import('./HawkingRadiation'))
 
 const FADE_DURATION = 250
 
+/** The 3D library is large: it is fetched when the reader comes near, not before. */
+function useNearby(ref: React.RefObject<HTMLElement>): boolean {
+  const [nearby, setNearby] = useState(false)
+
+  useEffect(() => {
+    const element = ref.current
+    if (!element) return
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return
+        setNearby(true)
+        observer.disconnect()
+      },
+      { rootMargin: '1200px' }
+    )
+    observer.observe(element)
+    return () => observer.disconnect()
+  }, [ref])
+
+  return nearby
+}
+
 function calculateParagraphDuration(
   text: string,
   wordsPerMinute: number = 2500,
@@ -48,6 +70,8 @@ function calculateParagraphDuration(
 
 const PersonalSection = (): JSX.Element => {
   const { t, i18n } = useTranslation()
+  const sectionRef = useRef<HTMLElement>(null)
+  const nearby = useNearby(sectionRef)
   const [isUnformal, setIsUnformal] = useState(false)
   const [useScrambleAnimation, setUseScrambleAnimation] = useState(false)
   const hoverTimeoutRef = useRef<number | null>(null)
@@ -134,7 +158,7 @@ const PersonalSection = (): JSX.Element => {
   const extraMoreGapForLang = isUnformal && ['tr', 'fr'].includes(currentLang)
 
   return (
-    <section id='personal'>
+    <section id='personal' ref={sectionRef}>
       <div className='text-center lg:mb-12 mb-8'>
         <h2 className='text-4xl lg:text-5xl font-bold text-neutral-900 dark:text-neutral-50 mb-4'>
           {t('personal.title')}
@@ -162,7 +186,7 @@ const PersonalSection = (): JSX.Element => {
               <div className='w-full h-full bg-neutral-100 dark:bg-neutral-900 animate-pulse' />
             }
           >
-            <HawkingRadiation />
+            {nearby && <HawkingRadiation />}
           </Suspense>
         </motion.div>
 

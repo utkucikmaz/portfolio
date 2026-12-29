@@ -1,0 +1,218 @@
+{
+  "lead": "Je dag, je jaar en je hele leven op één spiraal – met nu in het hart en de echte hemel erboven.",
+  "intro": "Volute is een complete kalender die je de tijd laat zien, in plaats van hem alleen te vullen. In één blik weet je hoe vol de maand is, hoe ver die reis echt nog weg is en welke planeet er vannacht aan de hemel staat. Alles zit erbij: geen abonnement, geen reclame, geen account.",
+  "see": [
+    [
+      "Eén spiraal, elke schaal",
+      "Knijp om van dag naar week, maand, jaar en leven te gaan. Je afspraken zijn gekleurde strepen op de winding."
+    ],
+    [
+      "Relatieve tijd",
+      "Het komende uur tot in detail, de jaren daarna in grote lijnen. Drukke weken rijzen op als heuvels, rustige dagen liggen als dalen."
+    ],
+    [
+      "Je leven in 3D",
+      "Van je geboortedag naar de toekomst, met je mijlpalen als stralende sterren."
+    ],
+    [
+      "Ook gewoon klassiek",
+      "Dag, week, maand, jaar en lijst, voor als een vakje precies is wat je nodig hebt."
+    ]
+  ],
+  "plan": [
+    [
+      "Gewoon typen",
+      "“vrijdag 20:00 eten met Deniz” vindt zelf zijn plek. Om te wijzigen is “1 dag uitstellen” genoeg."
+    ],
+    [
+      "Al je agenda’s",
+      "Synchronisatie in twee richtingen met Apple Agenda, uitnodigingen, herinneringen, verjaardagen en feestdagen. iCloud houdt je apparaten bij elkaar."
+    ],
+    [
+      "Herinneringen die je niet mist",
+      "Laat de belangrijke afgaan als een echte wekker, zelfs in de stille modus (vanaf iOS 26), en hoor wanneer het tijd is om te vertrekken."
+    ],
+    [
+      "Tijd voor elkaar",
+      "Deel je vrije uren in één bericht."
+    ],
+    [
+      "Projecten",
+      "Verdeel een groot doel in takken; een kleine varen laat zien welke klaar is om open te gaan. Elke stap vindt zijn uur in je agenda."
+    ]
+  ],
+  "sky": [
+    [
+      "Waarneemplan",
+      "Voor elk van de komende zeven nachten weegt Volute wolken, duisternis, maanlicht en je eigen agenda af, en vindt jouw beste moment onder de sterren. Eén tik en het staat in je agenda."
+    ],
+    [
+      "De hemel",
+      "Maanfasen, eclipsen, meteorenzwermen, kometen, en welke planeet je wanneer ziet."
+    ],
+    [
+      "Sterren zoeken",
+      "Houd je iPhone omhoog en zie welke ster welke is. Nachtzicht kleurt de hele app rood, zodat je ogen aan het donker gewend blijven."
+    ],
+    [
+      "Zonnestelsel",
+      "De echte baan van de aarde wordt je kalender, met planeten, manen en ruimtesondes waar ze nu zijn."
+    ],
+    [
+      "Astrologie, als je wilt",
+      "Je geboortehoroscoop, transits en terugkeren, met wat gemeten is los van de traditie. Uit tot jij het aanzet."
+    ]
+  ],
+  "day": [
+    [
+      "In het moment",
+      "Een rustige timer voor focus, meditatie en gebed. De tijd die je neemt krijgt een plek op je spiraal."
+    ],
+    [
+      "In één oogopslag",
+      "Widgets voor je dag, de maanfase en de hemel van vannacht, live-activiteiten, Siri, Opdrachten en Spotlight. Gemaakt voor iPhone en iPad."
+    ],
+    [
+      "Op Apple Watch",
+      "De spiraal van je dag, wat er hierna komt, de hemel van vannacht en In het moment om je pols, met complicaties voor je wijzerplaat."
+    ],
+    [
+      "De rest van je dag",
+      "Slaap en trainingen uit Apple Gezondheid (alleen lezen), het weer en fotoherinneringen, als je dat wilt."
+    ]
+  ],
+  "why": [
+    "WAAROM EEN SPIRAAL?",
+    "Een raster maakt alle dagen gelijk: hetzelfde vakje, hetzelfde formaat, op een rij gezet en achtergelaten. Maar ochtenden keren terug, seizoenen keren terug, verjaardagen keren terug – nooit op dezelfde plek, altijd een winding verder. Een cirkel zou alleen herhalen. Een lijn zou alleen weggaan. Een spiraal doet allebei: ze komt terug én gaat verder. En in het midden, waar alle windingen samenkomen, is nu."
+  ],
+  "yours": "Geen tracking, en geen server van ons die je gegevens verzamelt. Je kalender staat op je apparaten en, als je wilt, in je eigen iCloud.",
+  "ask": "Ooit afgevraagd waar het jaar gebleven is? Het is nergens heen gegaan. Het is er nog, om je heen gewikkeld. Open Volute en kijk zelf.",
+  "heads": [
+    [
+      "Tijd is",
+      "geen lijn."
+    ],
+    [
+      "Je agenda",
+      "in een baan."
+    ],
+    [
+      "Kijk vannacht",
+      "omhoog."
+    ],
+    [
+      "Je hele leven.",
+      "Eén spiraal."
+    ],
+    [
+      "De hemel van",
+      "je geboorte."
+    ],
+    [
+      "Typ het.",
+      "Het valt op z’n plek."
+    ],
+    [
+      "Jouw tijd",
+      "is van jou."
+    ],
+    [
+      "Een droom groeit",
+      "stap voor stap."
+    ]
+  ],
+  "subs": [
+    "Je hele week op één spiraal.",
+    "Je plannen, langs de baan van de aarde.",
+    "88 sterrenbeelden, over hun eigen sterren.",
+    "Vanaf de dag dat je geboren werd.",
+    "Je geboortehoroscoop en de hemel van nu.",
+    "Eén zin is genoeg: dag, tijd, plaats.",
+    "Geen account, geen reclame, geen tracking.",
+    "Deel hem op: elke stap vindt zijn dag."
+  ],
+  "sentence": "koffie morgen 20:00 @Altona",
+  "soon": "Binnenkort in de App Store",
+  "get": "Download in de App Store",
+  "label": {
+    "day": "Dag",
+    "week": "Week",
+    "month": "Maand",
+    "year": "Jaar",
+    "life": "Leven",
+    "now": "Nu",
+    "support": "Ondersteuning",
+    "privacy": "Privacybeleid"
+  },
+  "skyBook": {
+    "id": "sky",
+    "title": "Hemel",
+    "summary": "De eerste kalender hing boven ons hoofd.",
+    "blocks": [
+      [
+        "q",
+        "Daarom houdt men de tijd voor de beweging van de hemelsfeer: omdat de andere bewegingen ermee gemeten worden.",
+        "Aristoteles, Fysica, IV, 14",
+        "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+        "t",
+        "Een dag is één draai van de aarde. Een jaar is één reis om de zon. De maand dankt zelfs haar naam aan de maan. De kalender kwam van daarboven en vergat toen waar hij vandaan kwam. Wij hebben hem teruggezet op zijn plek."
+      ],
+      [
+        "t",
+        "Daarom zijn de nachten op de spiraal donker en de dagen licht: naar de zon van de plek waar je bent."
+      ],
+      [
+        "h",
+        "Wat we besloten"
+      ],
+      [
+        "p",
+        "Geen versiering, maar berekening",
+        "De zon, de maan en de planeten worden getekend waar ze op dat moment staan. In het Zonnestelsel is je agenda de werkelijke baan van de aarde."
+      ],
+      [
+        "p",
+        "Respect voor de oude kaarten",
+        "De sterrenbeeldfiguren zijn opnieuw getekend naar de atlas van Hevelius uit 1690 en andere oude kaarten, en daarna op de echte sterren gelegd."
+      ],
+      [
+        "p",
+        "We beschermen het donker",
+        "Nachtzicht kleurt de hele app rood, zodat je ogen aan het donker gewend blijven terwijl je naar de sterren kijkt."
+      ]
+    ]
+  },
+  "astrologyBook": {
+    "id": "astrology",
+    "title": "Astrologie",
+    "summary": "Wat gemeten is, is één ding; traditie is een ander.",
+    "blocks": [
+      [
+        "q",
+        "…gooi het kind niet met het badwater weg.",
+        "Kepler, Tertius Interveniens (1610), van de titelpagina",
+        "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+        "t",
+        "Kepler schreef dit aan degenen die het bijgeloof over de sterren terecht verwierpen en daarmee de hele astrologie weggooiden. Al duizenden jaren zoeken mensen zichzelf in de hemel. Daar kijken we niet op neer, maar we verwarren het ook niet met meten."
+      ],
+      [
+        "h",
+        "Wat we besloten"
+      ],
+      [
+        "p",
+        "Uit totdat jij het aanzet",
+        "Een deur voor wie nieuwsgierig is; voor een ander staat hij niet in de weg."
+      ],
+      [
+        "p",
+        "Twee aparte talen",
+        "Waar een planeet staat is gemeten; welke betekenis eraan wordt gegeven, is traditie. We schrijven die twee altijd apart."
+      ]
+    ]
+  }
+}

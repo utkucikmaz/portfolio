@@ -1,0 +1,638 @@
+{
+ "title": "Buku Catatan Volute",
+ "motto": "Sekarang adalah waktu yang menggulung ke dalam dirinya sendiri.",
+ "how": "Setiap topik adalah pemikiran di balik sebuah keputusan yang kami ambil di app. Bacalah berurutan, atau mulai dari yang membuat Anda penasaran.",
+ "parts": [
+  {
+   "title": "Bentuk waktu",
+   "topics": [
+    {
+     "id": "spiral",
+     "title": "Mengapa spiral?",
+     "summary": "Garis yang kembali sekaligus melangkah maju.",
+     "blocks": [
+      [
+       "q",
+       "Berubah namun tetap sama, aku bangkit kembali.",
+       "Jakob Bernoulli, tulisan pada spiral di batu nisannya",
+       "Eadem mutata resurgo."
+      ],
+      [
+       "t",
+       "Kisi membuat semua hari tampak serupa: kotak yang sama, ukuran yang sama, dijajarkan lalu ditinggalkan. Padahal pagi kembali, musim kembali, ulang tahun kembali; tetapi tak satu pun ke tempat yang sama, selalu satu putaran lebih jauh."
+      ],
+      [
+       "t",
+       "Lingkaran hanya mengulang. Garis hanya menjauh. Spiral melakukan keduanya sekaligus. Nama kami pun berasal dari sana: volute adalah ulir pada cangkang siput dan kepala tiang-tiang kuno."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Satu bentuk, semua skala",
+       "Hari, minggu, bulan, tahun, dan hidup adalah spiral yang sama. Saat memperbesar, Anda tidak pindah ke layar lain; Anda masuk lebih dalam ke waktu yang sama."
+      ],
+      [
+       "p",
+       "Kisi tidak kami buang",
+       "Kalender linier ada tepat di sampingnya. Kadang yang dibutuhkan memang sebuah kotak."
+      ]
+     ]
+    },
+    {
+     "id": "now",
+     "title": "Sekarang",
+     "summary": "Tempat semua putaran bertemu.",
+     "blocks": [
+      [
+       "q",
+       "Jadi, apakah waktu itu? Bila tak ada yang bertanya, saya tahu; bila ingin menjelaskannya kepada yang bertanya, saya tidak tahu.",
+       "Agustinus, Pengakuan, XI",
+       "Quid est ergo tempus? Si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio."
+      ],
+      [
+       "t",
+       "Waktu tidak berlalu seperti garis; ia menggulung ke dalam. Setiap putaran membungkus putaran sebelumnya, dan tepat di tengah, tempat semua putaran berkumpul, muncul satu titik: sekarang. Sekarang bukan sekadar posisi lain pada garis; ia adalah tempat yang diciptakan oleh lipatan itu sendiri."
+      ],
+      [
+       "t",
+       "Pada titik itu bersemayam sekaligus setiap masa lalu yang sudah tetap dan setiap masa depan yang mungkin, yang belum dipilih. Ia memuat semuanya tanpa menyusut menjadi salah satunya, sehingga terlalu kecil untuk diukur. Masa lalu telah tergulung ke dalam dan mengendap; masa depan menunggu di lingkaran yang masih terbuka ke luar."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Kembali ke sekarang selalu mudah",
+       "Meski seratus tahun jauhnya, cukup ketuk dua kali jam di tengah. Anda boleh tersesat di kalender; Anda tidak seharusnya tetap tersesat."
+      ]
+     ]
+    },
+    {
+     "id": "relative",
+     "title": "Waktu relatif",
+     "summary": "Yang dekat dalam jam, yang jauh dalam tahun.",
+     "blocks": [
+      [
+       "q",
+       "Setiap benda acuan (sistem koordinat) memiliki waktunya sendiri…",
+       "Einstein, Tentang Teori Relativitas Khusus dan Umum, § 9",
+       "Jeder Bezugskörper (Koordinatensystem) hat seine besondere Zeit …"
+      ],
+      [
+       "t",
+       "Makin dekat sesuatu dengan sekarang, makin halus skalanya: hari ini dibaca dalam jam, bulan lalu dalam hari, masa kecil Anda dalam tahun. Jadi spiral bukan satu penggaris – yang dekat ditampilkan dengan langkah halus, yang jauh dengan langkah lebar."
+      ],
+      [
+       "t",
+       "Kalimat Einstein tentang fisika, kalimat kami tentang memandang. Kesamaannya: waktu dibaca dari tempat Anda berdiri."
+      ],
+      [
+       "t",
+       "Baca spiral seperti peta: wilayah sibuk menjulang seperti bukit, hari tenang terbentang seperti lembah. Siang dan malam, musim, fase bulan, dan tidur Anda membentuk bumi; acara Anda melintasi lanskap ini."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Kepadatan adalah ketinggian, bukan angka",
+       "Angka meminta pertanggungjawaban; pemandangan hanya untuk dipandang. Jika Anda ingin tahu angkanya, ada di Ringkasan."
+      ]
+     ]
+    },
+    {
+     "id": "life",
+     "title": "Anda dan hidup Anda",
+     "summary": "Kami menghitung hari yang telah Anda jalani, bukan yang tersisa.",
+     "blocks": [
+      [
+       "q",
+       "Maka ketahuilah, hidupmu yang sejati adalah hari tempat engkau berada.",
+       "Bediüzzaman Said Nursi, Al-Kalimat, Kalimat ke-21",
+       "Öyle ise, hakîkî ömrünü bulunduğun gün bil."
+      ],
+      [
+       "t",
+       "Anda pun bukan titik di garis waktu yang lurus. Anda adalah pusat yang terbentuk dari masa lalu Anda yang melipat ke dalam, terbuka bagi kemungkinan Anda sendiri. Spiral menggambar waktu dan orang yang menjalaninya dalam bentuk yang sama."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Tidak ada hitung mundur",
+       "Kami menulis hari ke berapa dalam hidup Anda ini, bukan berapa hari yang tersisa. Tak seorang pun tahu, dan kami tidak berpura-pura tahu. Cakrawala masa depan di 3D bukan ramalan, hanya seberapa jauh Anda memandang; ubahlah di Pengaturan."
+      ],
+      [
+       "p",
+       "Mengapa kami menanyakan tanggal lahir Anda",
+       "Agar spiral memiliki awal. Usia Anda, spiral hidup Anda, dan bila Anda mau, bagan kelahiran Anda dihitung dari situ."
+      ]
+     ]
+    },
+    {
+     "id": "steps",
+     "title": "Mengapa pakis?",
+     "summary": "Hal besar dimulai dengan langkah kecil.",
+     "blocks": [
+      [
+       "q",
+       "Pohon yang nyaris tak terpeluk tumbuh dari tunas sehalus rambut.",
+       "Laozi, Tao Te Ching, 64",
+       "合抱之木，生於毫末。"
+      ],
+      [
+       "t",
+       "Daun pakis lahir tergulung: semua cabangnya sudah ada di dalam sebelum ia terbuka. Proyek juga begitu. Kamu tidak bisa melihat semuanya dalam sehari, tetapi bisa melihat cabang mana yang siap terbuka."
+      ],
+      [
+       "t",
+       "Kalender menulis apa yang akan kamu lakukan di samping jam, tetapi tidak mengatakan mana yang lebih dulu dan mengapa. Untuk itulah proyek ada: tujuanmu, cabang yang menuju ke sana, dan satu langkah yang bisa kamu ambil minggu ini."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Cabang, bukan papan",
+       "Kamu tidak memindahkan kartu dari kolom ke kolom. Saat satu hal selesai, yang menunggunya terbuka sendiri."
+      ],
+      [
+       "p",
+       "Boleh dikosongkan",
+       "Satu nama dan satu bagian sudah cukup. Kalau kamu tidak tahu berapa lama, kami tidak terus bertanya."
+      ],
+      [
+       "p",
+       "Apa yang akan menghentikanmu?",
+       "Kebanyakan hal berhenti bukan karena malas, tetapi karena ada yang kurang: seseorang, tempat, izin. Tuliskan, dan langkah pertamamu menjadi jelas."
+      ],
+      [
+       "p",
+       "Tidak ada penghitung keterlambatan",
+       "Kalau rencanamu tidak terjadi, kamu memilih waktu baru. Tidak ada poin, persentase, atau peringatan merah."
+      ],
+      [
+       "p",
+       "Satu jam datang dari suatu tempat",
+       "Saat kamu memberi satu jam lagi untuk sebuah proyek, kami bertanya diambil dari mana. Sehari ada dua puluh empat jam; kami tidak menyembunyikannya."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Makna waktu",
+   "topics": [
+    {
+     "id": "sky",
+     "title": "Langit",
+     "summary": "Kalender pertama ada di atas kepala kita.",
+     "blocks": [
+      [
+       "q",
+       "Karena itulah waktu dikira gerak bola langit: sebab gerak-gerak lain diukur dengannya.",
+       "Aristoteles, Fisika, IV, 14",
+       "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+       "t",
+       "Sehari adalah satu putaran Bumi. Setahun adalah satu perjalanan mengelilingi Matahari. Bulan bahkan senama dengan Bulan di langit. Kalender turun dari sana, lalu lupa dari mana asalnya. Kami mengembalikannya ke tempatnya."
+      ],
+      [
+       "t",
+       "Karena itu, di spiral malam tampak gelap dan siang tampak terang: menurut Matahari di tempat Anda berada."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Bukan hiasan, melainkan perhitungan",
+       "Matahari, Bulan, dan planet digambar di tempatnya pada saat itu. Di Tata Surya, kalender Anda adalah lintasan Bumi yang sebenarnya."
+      ],
+      [
+       "p",
+       "Hormat pada peta-peta lama",
+       "Gambar rasi bintang digambar ulang dengan mengacu pada atlas Hevelius tahun 1690 dan peta lama lainnya, lalu diletakkan di atas bintang yang sebenarnya."
+      ],
+      [
+       "p",
+       "Kami menjaga kegelapan",
+       "Penglihatan malam mengubah seluruh app menjadi merah, agar mata Anda tetap terbiasa dengan gelap saat memandang bintang."
+      ]
+     ]
+    },
+    {
+     "id": "astrology",
+     "title": "Astrologi",
+     "summary": "Yang diukur itu satu hal, tradisi hal lain.",
+     "blocks": [
+      [
+       "q",
+       "…jangan membuang bayi bersama air mandinya.",
+       "Kepler, Tertius Interveniens (1610), dari halaman judul",
+       "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+       "t",
+       "Kepler menulis ini kepada mereka yang, sambil dengan tepat menolak takhayul bintang, membuang astrologi seluruhnya. Selama ribuan tahun manusia mencari dirinya di langit. Kami tidak meremehkannya, tetapi juga tidak mencampurkannya dengan pengukuran."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Nonaktif sampai Anda mengaktifkannya",
+       "Sebuah pintu bagi yang ingin tahu; tidak menghalangi jalan yang lain."
+      ],
+      [
+       "p",
+       "Dua bahasa yang terpisah",
+       "Letak sebuah planet adalah pengukuran, makna yang diberikan padanya adalah tradisi. Kami selalu menuliskannya terpisah."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sela waktu",
+   "topics": [
+    {
+     "id": "still",
+     "title": "Halaman yang diam",
+     "summary": "Satu-satunya tempat yang tidak berputar.",
+     "blocks": [
+      [
+       "t",
+       "Inilah tempat suaka bagi siapa pun yang berlindung dari laju waktu yang memusingkan. Di Volute semuanya berputar; dan di tengah segala yang berputar ada satu tempat yang tidak berputar."
+      ],
+      [
+       "q",
+       "Tiga puluh jari-jari bertemu pada satu poros; kekosongan di sanalah yang membuat kereta berguna.",
+       "Laozi, Tao Te Ching, 11",
+       "三十輻共一轂，當其無，有車之用。"
+      ],
+      [
+       "t",
+       "Kalender mengira jam kosong adalah tempat yang harus diisi. Padahal waktu yang kosong bukanlah waktu yang tidak dijalani. Halaman ini ada untuk memujinya."
+      ],
+      [
+       "h",
+       "Cara menggunakannya"
+      ],
+      [
+       "p",
+       "Pintu masuk",
+       "Di spiral 2D, ketuk tulisan yang menyebutkan hari ke berapa dalam hidup Anda ini. Segala yang ada di spiral beranjak dari tempatnya dan menyingkir ke tepi."
+      ],
+      [
+       "p",
+       "Bayangan di tepi",
+       "Tujuh hari terakhir Anda: bukan cela, melainkan jejak dari yang telah Anda jalani. Yang Anda rencanakan tidak meninggalkan bayangan, karena belum terjadi."
+      ],
+      [
+       "p",
+       "Yang ada di baliknya",
+       "Miringkan perangkat Anda atau geser jari: minggu, musim, dan tahun akan tampak. Sejauh apa pun Anda menjangkau, semuanya perlahan menyingkir; masa lalu bisa dipandang, tetapi tidak bisa digenggam."
+      ],
+      [
+       "p",
+       "Cahaya",
+       "Warna langit pada jam ini, di tempat Anda berada."
+      ],
+      [
+       "p",
+       "Lalu tidak ada apa-apa",
+       "Jika Anda menunggu tanpa menyentuh, bayangan pun pergi. Untuk keluar, ketuk layar."
+      ],
+      [
+       "h",
+       "Mereka yang merenungkan kekosongan"
+      ],
+      [
+       "t",
+       "Pemikiran ini tidak semuanya mengatakan hal yang sama, dan lebih dalam daripada yang kami katakan. Kami hanya mengambil arah darinya."
+      ],
+      [
+       "q",
+       "Semua orang tahu gunanya yang berguna; tak seorang pun tahu gunanya yang tak berguna.",
+       "Zhuangzi, 4",
+       "人皆知有用之用，而莫知無用之用也。"
+      ],
+      [
+       "q",
+       "Saya suka hidup saya memiliki tepi kosong yang lebar.",
+       "Thoreau, Walden",
+       "I love a broad margin to my life."
+      ],
+      [
+       "q",
+       "Karena bengkel seni Tuhan adalah ketiadaan…",
+       "Rumi, Masnawi, II",
+       "کارگاه صنع حق چون نیستیست"
+      ],
+      [
+       "p",
+       "Ma · 間",
+       "Dalam bahasa Jepang, jarak antara dua hal: hening di antara bunyi, jarak di antara batu. Bukan ruang yang tersisa, melainkan ruang yang mengikat keduanya."
+      ],
+      [
+       "q",
+       "Barzakh ialah yang memisahkan dua hal dan tak pernah condong ke salah satunya, seperti garis antara bayangan dan sinar matahari.",
+       "Ibnu Arabi, Futuhat al-Makkiyah, bab 63",
+       "البرزخ عبارة عن أمر فاصل بين أمرين لا يكون متطرفا أبدا كالخط الفاصل بين الظل والشمس"
+      ],
+      [
+       "p",
+       "Barzakh · برزخ",
+       "Antara yang sekaligus memisahkan dan menyatukan dua hal. Begitu pula peralihan dari kalender ke halaman ini."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Di sana tidak ada yang dihitung",
+       "Kami tidak mengukur berapa lama Anda tinggal, tidak menyimpannya, tidak menyarankan apa pun. Agar istirahat pun tidak berubah menjadi tugas."
+      ]
+     ]
+    },
+    {
+     "id": "presence",
+     "title": "Hadir Sepenuhnya",
+     "summary": "Bukan memandang waktu, melainkan memasukinya.",
+     "blocks": [
+      [
+       "q",
+       "Waktu adalah sang Bagaimana.",
+       "Heidegger, Konsep Waktu (1924)",
+       "Die Zeit ist das Wie."
+      ],
+      [
+       "t",
+       "Kadang waktu bukan untuk dipandang, melainkan dimasuki. Untuk itulah ada pengatur waktu yang tenang untuk fokus, meditasi, dan ibadah."
+      ],
+      [
+       "q",
+       "Sufi adalah anak sang saat, wahai kawan; mengatakan “besok” bukanlah syarat jalan ini.",
+       "Rumi, Masnawi, I",
+       "صوفی ابن‌الوقت باشد ای رفیق\nنیست فردا گفتن از شرط طریق"
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Waktu yang Anda lewatkan menemukan tempatnya",
+       "Saat Anda menyimpannya, ia menempati spiral, agar kalender tidak hanya menampilkan rencana, tetapi juga yang sungguh Anda jalani."
+      ],
+      [
+       "p",
+       "Kami tidak menentukan keyakinan Anda",
+       "Ibadah tidak dibuat menurut satu tradisi saja. Andalah yang memilih."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Janji kami",
+   "topics": [
+    {
+     "id": "line",
+     "title": "Garis",
+     "summary": "Apa yang digambar, dan apa yang tidak.",
+     "blocks": [
+      [
+       "q",
+       "Seni tidak mengulang yang terlihat, melainkan membuat terlihat.",
+       "Paul Klee, Pengakuan Kreatif (1920)",
+       "Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar."
+      ],
+      [
+       "t",
+       "Garis spiral ada untuk dibaca. Peristiwa langit dan hari istimewa tidak memotongnya; semuanya menempati sela di antara lingkaran sebagai tanda-tanda kecil."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Gravir, bukan neon",
+       "Garis halus, emas, warna kertas dan malam. Sesuatu yang dipandang lama tidak perlu berteriak."
+      ],
+      [
+       "p",
+       "Agar semua orang bisa membacanya",
+       "VoiceOver membacakan spiral, tulisan membesar mengikuti Anda, dan bila “Kurangi Gerakan” aktif, tidak ada yang beterbangan."
+      ]
+     ]
+    },
+    {
+     "id": "quiet",
+     "title": "Keheningan",
+     "summary": "Kalender yang tidak memanggil Anda kembali.",
+     "blocks": [
+      [
+       "q",
+       "Seluruh kemalangan manusia berasal dari satu hal saja: tidak tahu cara berdiam tenang di sebuah kamar.",
+       "Pascal, Pensées, 139",
+       "… tout le malheur des hommes vient d’une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre."
+      ],
+      [
+       "t",
+       "Tugas sebuah kalender bukanlah menahan Anda di layar, melainkan mengembalikan Anda ke kehidupan."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Kami tidak bilang rindu Anda",
+       "Pemberitahuan hanya untuk pengingat yang Anda atur dan beberapa peringatan yang bisa Anda lihat dan matikan di Pengaturan. Tidak satu pun datang untuk memanggil Anda kembali ke app."
+      ],
+      [
+       "p",
+       "Kami tidak mencatat rekor beruntun",
+       "Tidak ada penghitung berapa minggu Anda tidak pernah absen. Berhenti seminggu pun bagian dari hidup."
+      ],
+      [
+       "p",
+       "Tanpa iklan, tanpa langganan",
+       "Semua fitur terbuka. Kami tidak menjual perhatian Anda, karena itu bukan milik kami."
+      ]
+     ]
+    },
+    {
+     "id": "honest",
+     "title": "Kejujuran",
+     "summary": "Yang tidak kami ketahui pun kami tuliskan.",
+     "blocks": [
+      [
+       "q",
+       "Mengatakan “saya tahu” atas yang diketahui dan “saya tidak tahu” atas yang tidak diketahui: itulah mengetahui.",
+       "Konfusius, Analek, 2.17",
+       "知之爲知之，不知爲不知，是知也。"
+      ],
+      [
+       "t",
+       "Kesalahan yang indah lebih berbahaya daripada kebenaran yang buruk rupa. Volute berusaha indah, tetapi lebih dulu berusaha benar."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Bila melebih-lebihkan, kami mengatakannya",
+       "Jika ada yang diperbesar dalam sebuah model, tertulis di sampingnya."
+      ],
+      [
+       "p",
+       "Kira-kira disebut kira-kira",
+       "Kami tidak mendandani angka yang tidak pasti agar tampak pasti. Halaman-halaman langit juga menyebutkan dari mana datanya berasal."
+      ]
+     ]
+    },
+    {
+     "id": "yours",
+     "title": "Privasi",
+     "summary": "Waktu Anda milik Anda.",
+     "blocks": [
+      [
+       "q",
+       "Semuanya milik orang lain, Lucilius; hanya waktu yang milik kita.",
+       "Seneca, Surat-Surat Moral, 1",
+       "Omnia, Lucili, aliena sunt, tempus tantum nostrum est."
+      ],
+      [
+       "t",
+       "Kalender adalah salah satu buku catatan paling pribadi seseorang: ia tahu siapa yang Anda temui, apa yang Anda nantikan, kadang kapan Anda tidur."
+      ],
+      [
+       "h",
+       "Yang kami putuskan"
+      ],
+      [
+       "p",
+       "Tanpa akun, tanpa server kami",
+       "Kalender Anda tetap di perangkat Anda; disinkronkan dengan iCloud Anda sendiri bila Anda mengaktifkannya, dan dengan kalender Anda sendiri bila Anda menghubungkannya. Kami tidak bisa melihatnya."
+      ],
+      [
+       "p",
+       "Kami tidak membaca tanpa bertanya",
+       "Kalender, lokasi, kesehatan: untuk masing-masing izin diminta lebih dulu. Data kesehatan Anda hanya dibaca."
+      ],
+      [
+       "p",
+       "Apa yang keluar dari perangkat",
+       "Untuk cuaca, sebuah lokasi dikirim ke Apple; apa yang akan Anda lakukan pada jam itu tidak."
+      ]
+     ]
+    },
+    {
+     "id": "does",
+     "title": "Apa yang dilakukan Volute",
+     "summary": "Semuanya, masing-masing satu baris.",
+     "blocks": [
+      [
+       "q",
+       "Segala sesuatu ada musimnya, dan setiap urusan di bawah langit ada waktunya.",
+       "Pengkhotbah 3:1",
+       "לַכֹּל זְמָן וְעֵת לְכָל־חֵפֶץ תַּחַת הַשָּׁמָיִם"
+      ],
+      [
+       "p",
+       "2D spiral",
+       "Skala Hari, Minggu, Bulan, Tahun dan Kehidupan; geser, perbesar, kunci jendela."
+      ],
+      [
+       "p",
+       "Spiral kehidupan 3D",
+       "Satu spiral dari kelahiran Anda ke masa depan; satu putaran bisa beberapa menit atau sepuluh tahun."
+      ],
+      [
+       "p",
+       "Tata Surya",
+       "Jalur Bumi yang sebenarnya menjadi kalender Anda; planet, bulan, wahana, dan rasi berada di tempatnya saat ini."
+      ],
+      [
+       "p",
+       "Kalender linier",
+       "Tampilan hari, minggu, bulan, dan tahun yang Anda kenal, dengan daftar, pencarian, dan analisis."
+      ],
+      [
+       "p",
+       "Tambah dengan mengetik",
+       "Ketik “makan malam dengan Deniz Jumat 20.00” dan acara menemukan tempatnya; untuk mengubah, cukup “tunda 1 hari”."
+      ],
+      [
+       "p",
+       "Proyek",
+       "Tulis sebuah tujuan dan biarkan bercabang seperti pakis; setiap langkah berikutnya menemukan waktunya di spiral."
+      ],
+      [
+       "p",
+       "Waktu relatif",
+       "Sekarang di tengah: spiral yang melebar seiring jarak, di atas peta relief yang menunjukkan seberapa penuh waktu Anda."
+      ],
+      [
+       "p",
+       "Langit",
+       "Malam dan siang, fase bulan, gerhana, hujan meteor; planet apa yang terlihat malam ini dan kapan, dan dengan kamera, bintang mana yang mana."
+      ],
+      [
+       "p",
+       "Astrologi",
+       "Jika mau: peta kelahiran, transit, dan kembalinya planet; yang terukur dipisahkan dari tradisi. Nonaktif sampai Anda menyalakannya."
+      ],
+      [
+       "p",
+       "Hadir Sepenuhnya",
+       "Pengatur waktu untuk fokus, meditasi, dan doa; waktu yang Anda habiskan mendapat tempat di spiral."
+      ],
+      [
+       "p",
+       "Halaman kosong",
+       "Kalender Anda menepi sejenak dan yang tersisa adalah cahaya langit. Tak ada yang perlu dilakukan."
+      ],
+      [
+       "p",
+       "Kesehatan Apple",
+       "Jika Anda mau, tidur dan olahraga Anda tampil di spiral (hanya baca)."
+      ],
+      [
+       "p",
+       "Kalender Anda",
+       "Sinkronisasi dua arah dengan Kalender Apple, undangan, pengingat; iCloud di antara perangkat Anda."
+      ],
+      [
+       "p",
+       "Di mana saja",
+       "Apple Watch, widget, Aktivitas Langsung, Siri dan Pintasan, Spotlight."
+      ],
+      [
+       "p",
+       "Privasi",
+       "Acara Anda tetap di perangkat Anda; tanpa akun, tanpa iklan, dan tanpa server kami."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

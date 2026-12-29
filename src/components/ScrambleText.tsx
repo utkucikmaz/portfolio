@@ -63,12 +63,7 @@ export default function ScrambleText({
   delayMs = 0,
   wordDurationMs,
   animationKey,
-  wordDelayMs: _wordDelayMs, // backward compatibility - ignored
   durationMs, // backward compatibility
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  scrambleChars, // backward compatibility - ignored
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  scrambleRefreshChance, // backward compatibility - ignored
 }: ScrambleTextProps): JSX.Element {
   // Use durationMs if provided for backward compatibility, otherwise use default
   const fadeDuration = wordDurationMs ?? durationMs ?? DEFAULT_FADE_DURATION
@@ -126,4 +121,3 @@ export default function ScrambleText({
     </span>
   )
 }
-

@@ -1,0 +1,218 @@
+{
+  "lead": "Seu dia, seu ano e sua vida inteira em uma só espiral – no centro, o agora; acima, o céu de verdade.",
+  "intro": "O Volute é um calendário completo que deixa você ver o tempo, em vez de só preenchê-lo. Basta um olhar para saber quão cheio está o mês, quanto falta mesmo para aquela viagem e qual planeta está no céu esta noite. Está tudo incluído: sem assinatura, sem anúncios, sem conta.",
+  "see": [
+    [
+      "Uma espiral, todas as escalas",
+      "Faça o gesto de pinça para ir do dia à semana, ao mês, ao ano e à vida. Seus eventos são traços coloridos na curva."
+    ],
+    [
+      "Tempo relativo",
+      "A próxima hora em detalhe, os anos à frente em traços largos. Semanas cheias se erguem como colinas, dias calmos repousam como vales."
+    ],
+    [
+      "Sua vida em 3D",
+      "Do dia em que você nasceu rumo ao futuro, com seus marcos brilhando como estrelas."
+    ],
+    [
+      "As visões clássicas também",
+      "Dia, semana, mês, ano e lista, para quando uma caixinha é exatamente o que você precisa."
+    ]
+  ],
+  "plan": [
+    [
+      "É só escrever",
+      "“jantar com Deniz sexta 20h” encontra o próprio lugar. Para mudar, basta “adia 1 dia”."
+    ],
+    [
+      "Todos os seus calendários",
+      "Sincronização nos dois sentidos com o Calendário da Apple, convites, lembretes, aniversários e feriados. O iCloud mantém seus aparelhos juntos."
+    ],
+    [
+      "Lembretes que não passam batido",
+      "Deixe os importantes tocarem como um alarme de verdade, até no modo silencioso (iOS 26 ou posterior), e saiba quando é hora de sair."
+    ],
+    [
+      "Tempo para vocês",
+      "Compartilhe suas horas livres em uma única mensagem."
+    ],
+    [
+      "Projetos",
+      "Divida uma grande meta em ramos; uma pequena samambaia mostra qual está pronto para se abrir. Cada passo encontra sua hora no calendário."
+    ]
+  ],
+  "sky": [
+    [
+      "Plano de observação",
+      "Para cada uma das próximas sete noites, o Volute pesa nuvens, escuridão, luz da Lua e o seu próprio calendário, e encontra o seu melhor momento sob as estrelas. Um toque e ele entra no calendário."
+    ],
+    [
+      "O céu",
+      "Fases da Lua, eclipses, chuvas de meteoros, cometas e qual planeta aparece a que horas."
+    ],
+    [
+      "Encontrar estrelas",
+      "Levante o iPhone para o céu e veja qual estrela é qual. A visão noturna deixa o app inteiro vermelho, para seus olhos continuarem acostumados ao escuro."
+    ],
+    [
+      "Sistema Solar",
+      "O caminho real da Terra vira o seu calendário, com planetas, luas e sondas onde estão neste momento."
+    ],
+    [
+      "Astrologia, se quiser",
+      "Mapa astral, trânsitos e retornos, com o que é medido separado da tradição. Desativada até você ativar."
+    ]
+  ],
+  "day": [
+    [
+      "Momento presente",
+      "Um timer tranquilo para foco, meditação e oração. O tempo que você dedica ganha lugar na espiral."
+    ],
+    [
+      "Num relance",
+      "Widgets para o seu dia, a fase da Lua e o céu desta noite, Atividades ao Vivo, Siri, Atalhos e Spotlight. Feito para iPhone e iPad."
+    ],
+    [
+      "No Apple Watch",
+      "A espiral do seu dia, o que vem a seguir, o céu desta noite e Momento presente no pulso, com complicações para o mostrador."
+    ],
+    [
+      "O resto do seu dia",
+      "Sono e treinos do app Saúde (somente leitura), clima e memórias em fotos, se você quiser."
+    ]
+  ],
+  "why": [
+    "POR QUE UMA ESPIRAL?",
+    "Uma grade deixa todos os dias iguais: a mesma caixa, o mesmo tamanho, enfileirados e deixados para trás. Mas as manhãs voltam, as estações voltam, os aniversários voltam – nunca ao mesmo lugar, sempre uma volta adiante. Um círculo apenas repetiria. Uma linha apenas iria embora. A espiral faz as duas coisas: retorna e segue em frente. E no centro, onde todas as voltas se encontram, está o agora."
+  ],
+  "yours": "Sem rastreamento e sem nenhum servidor nosso que colete seus dados. Seu calendário fica nos seus aparelhos e, se quiser, no seu próprio iCloud.",
+  "ask": "Já se perguntou para onde foi o ano? Ele não foi a lugar nenhum. Está ali, enrolado à sua volta. Abra o Volute e veja.",
+  "heads": [
+    [
+      "O tempo não é",
+      "uma linha."
+    ],
+    [
+      "Seu calendário",
+      "em órbita."
+    ],
+    [
+      "Hoje à noite,",
+      "olhe para cima."
+    ],
+    [
+      "Sua vida inteira.",
+      "Uma espiral."
+    ],
+    [
+      "O céu em que",
+      "você nasceu."
+    ],
+    [
+      "É só escrever.",
+      "Tudo no lugar."
+    ],
+    [
+      "Seu tempo",
+      "é seu."
+    ],
+    [
+      "Um sonho cresce",
+      "passo a passo."
+    ]
+  ],
+  "subs": [
+    "Sua semana inteira em uma espiral.",
+    "Seus planos, no caminho da Terra.",
+    "88 constelações, sobre suas próprias estrelas.",
+    "Do dia em que você nasceu em diante.",
+    "Seu mapa astral e o céu de hoje.",
+    "Basta uma frase: dia, hora, lugar.",
+    "Sem conta, sem anúncios, sem rastreamento.",
+    "Divida: cada passo encontra o seu dia."
+  ],
+  "sentence": "café amanhã 20:00 @Altona",
+  "soon": "Em breve na App Store",
+  "get": "Baixar na App Store",
+  "label": {
+    "day": "Dia",
+    "week": "Semana",
+    "month": "Mês",
+    "year": "Ano",
+    "life": "Vida",
+    "now": "Agora",
+    "support": "Suporte",
+    "privacy": "Política de privacidade"
+  },
+  "skyBook": {
+    "id": "sky",
+    "title": "Céu",
+    "summary": "O primeiro calendário ficava acima da nossa cabeça.",
+    "blocks": [
+      [
+        "q",
+        "Por isso se pensa que o tempo é o movimento da esfera: porque os outros movimentos são medidos por ele.",
+        "Aristóteles, Física, IV, 14",
+        "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+        "t",
+        "Um dia é uma volta da Terra. Um ano, uma viagem em torno do Sol. E o mês nasceu da Lua. O calendário desceu de lá e depois esqueceu de onde veio. Nós o colocamos de volta no lugar."
+      ],
+      [
+        "t",
+        "Por isso, na espiral, as noites são escuras e os dias, claros: conforme o Sol do lugar onde você está."
+      ],
+      [
+        "h",
+        "O que decidimos"
+      ],
+      [
+        "p",
+        "Não é enfeite, é cálculo",
+        "O Sol, a Lua e os planetas são desenhados onde estão naquele momento. No Sistema Solar, o seu calendário é o caminho real da Terra."
+      ],
+      [
+        "p",
+        "Respeito pelos mapas antigos",
+        "As figuras das constelações foram redesenhadas a partir do atlas de Hevelius, de 1690, e de outros mapas antigos, e depois colocadas sobre as estrelas reais."
+      ],
+      [
+        "p",
+        "Protegemos a escuridão",
+        "A visão noturna deixa todo o app vermelho, para que os seus olhos continuem acostumados ao escuro enquanto você olha as estrelas."
+      ]
+    ]
+  },
+  "astrologyBook": {
+    "id": "astrology",
+    "title": "Astrologia",
+    "summary": "O medido é uma coisa; a tradição, outra.",
+    "blocks": [
+      [
+        "q",
+        "…não joguem fora a criança com a água do banho.",
+        "Kepler, Tertius Interveniens (1610), da folha de rosto",
+        "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+        "t",
+        "Kepler escreveu isso a quem, rejeitando com razão a superstição das estrelas, jogava fora a astrologia inteira. Há milhares de anos as pessoas se procuram no céu. Não desprezamos isso, mas também não o confundimos com medição."
+      ],
+      [
+        "h",
+        "O que decidimos"
+      ],
+      [
+        "p",
+        "Desligada até você ligar",
+        "Uma porta para quem tem curiosidade; não atrapalha o caminho dos outros."
+      ],
+      [
+        "p",
+        "Duas linguagens separadas",
+        "A posição de um planeta é medição; o significado que se dá a ela é tradição. Sempre escrevemos as duas separadas."
+      ]
+    ]
+  }
+}

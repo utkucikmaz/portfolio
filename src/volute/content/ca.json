@@ -1,0 +1,218 @@
+{
+  "lead": "El teu dia, el teu any i tota la teva vida en una sola espiral: al centre, l’ara; al damunt, el cel de debò.",
+  "intro": "Volute és un calendari complet que et deixa veure el temps, no només omplir-lo. D’un cop d’ull saps com de ple està el mes, quant falta de debò per a aquell viatge i quin planeta hi ha aquesta nit al cel. Tot hi és inclòs: sense subscripció, sense anuncis, sense compte.",
+  "see": [
+    [
+      "Una espiral, totes les escales",
+      "Pessiga la pantalla per passar del dia a la setmana, al mes, a l’any i a la vida. Els teus esdeveniments són traços de color sobre l’espiral."
+    ],
+    [
+      "Temps relatiu",
+      "La pròxima hora amb tot detall, els anys que vindran a grans trets. Les setmanes plenes s’eleven com turons i els dies tranquils reposen com valls."
+    ],
+    [
+      "La teva vida en 3D",
+      "Des del dia que vas néixer cap al futur, amb les fites que brillen com estrelles."
+    ],
+    [
+      "També les vistes clàssiques",
+      "Dia, setmana, mes, any i llista, per quan una casella és just el que necessites."
+    ]
+  ],
+  "plan": [
+    [
+      "Només cal escriure",
+      "«divendres 20:00 sopar amb la Deniz» troba el seu lloc. Per canviar-ho n’hi ha prou amb «ajorna 1 dia»."
+    ],
+    [
+      "Tots els teus calendaris",
+      "Sincronització bidireccional amb el Calendari d’Apple, invitacions, recordatoris, aniversaris i festius. iCloud manté units els teus dispositius."
+    ],
+    [
+      "Recordatoris que no se t’escapen",
+      "Fes que els importants sonin com una alarma de debò, fins i tot en mode silenci (iOS 26 o posterior), i sàpigues quan és hora de sortir."
+    ],
+    [
+      "Temps per compartir",
+      "Envia les teves hores lliures en un sol missatge."
+    ],
+    [
+      "Projectes",
+      "Divideix una gran fita en branques; una petita falguera mostra quina està a punt d’obrir-se. Cada pas troba la seva hora al teu calendari."
+    ]
+  ],
+  "sky": [
+    [
+      "Pla d’observació",
+      "Per a cadascuna de les set nits vinents, Volute valora els núvols, la foscor, la llum de la Lluna i el teu calendari, i troba el teu millor moment sota les estrelles. Un toc i ja és al calendari."
+    ],
+    [
+      "El cel",
+      "Fases de la Lluna, eclipsis, pluges de meteors, cometes i quin planeta es veu a quina hora."
+    ],
+    [
+      "Cerca estrelles",
+      "Aixeca l’iPhone cap al cel i descobreix quina estrella és quina. La visió nocturna tenyeix de vermell tota l’app perquè els ulls segueixin avesats a la foscor."
+    ],
+    [
+      "Sistema solar",
+      "El camí real de la Terra es converteix en el teu calendari, amb planetes, llunes i sondes allà on són ara mateix."
+    ],
+    [
+      "Astrologia, si vols",
+      "Carta natal, trànsits i retorns, amb el que es mesura separat de la tradició. Desactivada fins que tu l’activis."
+    ]
+  ],
+  "day": [
+    [
+      "Moment present",
+      "Un temporitzador serè per a la concentració, la meditació i la pregària. El temps que hi dediques ocupa el seu lloc a l’espiral."
+    ],
+    [
+      "D’un cop d’ull",
+      "Ginys per al teu dia, la fase de la Lluna i el cel d’aquesta nit, activitats en directe, Siri, Dreceres i Spotlight. Fet per a iPhone i iPad."
+    ],
+    [
+      "A l’Apple Watch",
+      "L’espiral del teu dia, què ve després, el cel d’aquesta nit i Moment present al canell, amb complicacions per a l’esfera."
+    ],
+    [
+      "La resta del teu dia",
+      "Son i entrenaments d’Apple Salut (només lectura), el temps i records en fotos, si els vols."
+    ]
+  ],
+  "why": [
+    "PER QUÈ UNA ESPIRAL?",
+    "Una graella fa que tots els dies semblin iguals: la mateixa casella, la mateixa mida, alineats i deixats enrere. Però tornen els matins, tornen les estacions, tornen els aniversaris; mai al mateix lloc, sempre una volta més enllà. Un cercle només es repetiria. Una línia només se n’aniria. L’espiral fa totes dues coses: torna i continua. I al centre, on es troben totes les voltes, hi ha l’ara."
+  ],
+  "yours": "Sense seguiment i sense cap servidor nostre que reculli les teves dades. El teu calendari viu als teus dispositius i, si vols, al teu propi iCloud.",
+  "ask": "T’has preguntat mai on ha anat a parar l’any? No ha anat enlloc. És aquí mateix, enrotllat al teu voltant. Obre Volute i mira-ho.",
+  "heads": [
+    [
+      "El temps no és",
+      "una línia."
+    ],
+    [
+      "El teu calendari",
+      "en òrbita."
+    ],
+    [
+      "Aquesta nit,",
+      "mira amunt."
+    ],
+    [
+      "Tota la vida.",
+      "Una espiral."
+    ],
+    [
+      "El cel del dia",
+      "que vas néixer."
+    ],
+    [
+      "Escriu-ho.",
+      "Troba el seu lloc."
+    ],
+    [
+      "El teu temps",
+      "és teu."
+    ],
+    [
+      "Un somni creix",
+      "pas a pas."
+    ]
+  ],
+  "subs": [
+    "Tota la setmana en una espiral.",
+    "Els teus plans, pel camí de la Terra.",
+    "88 constel·lacions, sobre les seves estrelles.",
+    "Des del dia que vas néixer.",
+    "La teva carta natal i el cel d’avui.",
+    "N’hi ha prou amb una frase: dia, hora, lloc.",
+    "Sense compte, anuncis ni seguiment.",
+    "Divideix-lo: cada pas troba el seu dia."
+  ],
+  "sentence": "cafè demà 20:00 @Altona",
+  "soon": "Ben aviat a l’App Store",
+  "get": "Baixa-la a l’App Store",
+  "label": {
+    "day": "Dia",
+    "week": "Setmana",
+    "month": "Mes",
+    "year": "Any",
+    "life": "La vida",
+    "now": "Ara",
+    "support": "Assistència",
+    "privacy": "Política de privacitat"
+  },
+  "skyBook": {
+    "id": "sky",
+    "title": "Cel",
+    "summary": "El primer calendari era damunt dels nostres caps.",
+    "blocks": [
+      [
+        "q",
+        "Per això es creu que el temps és el moviment de l’esfera: perquè els altres moviments es mesuren amb ell.",
+        "Aristòtil, Física, IV, 14",
+        "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+        "t",
+        "Un dia és una volta de la Terra. Un any, un viatge al voltant del Sol. I el mes va néixer de la Lluna. El calendari va baixar d’allà i després va oblidar d’on venia. Nosaltres l’hem tornat al seu lloc."
+      ],
+      [
+        "t",
+        "Per això a l’espiral les nits són fosques i els dies, clars: segons el Sol del lloc on ets."
+      ],
+      [
+        "h",
+        "Què vam decidir"
+      ],
+      [
+        "p",
+        "No és ornament, és càlcul",
+        "El Sol, la Lluna i els planetes es dibuixen allà on són en aquell moment. Al Sistema solar, el teu calendari és el camí real de la Terra."
+      ],
+      [
+        "p",
+        "Respecte pels mapes antics",
+        "Les figures de les constel·lacions es van tornar a dibuixar a partir de l’atles d’Hevelius de 1690 i d’altres mapes antics, i després es van posar sobre les estrelles reals."
+      ],
+      [
+        "p",
+        "Protegim la foscor",
+        "La visió nocturna tenyeix de vermell tota l’app, perquè els teus ulls continuïn avesats a la foscor mentre mires les estrelles."
+      ]
+    ]
+  },
+  "astrologyBook": {
+    "id": "astrology",
+    "title": "Astrologia",
+    "summary": "El que es mesura és una cosa; la tradició, una altra.",
+    "blocks": [
+      [
+        "q",
+        "…no llenceu la criatura amb l’aigua del bany.",
+        "Kepler, Tertius Interveniens (1610), de la portada",
+        "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+        "t",
+        "Kepler ho va escriure a qui, rebutjant amb raó la superstició de les estrelles, llençava l’astrologia sencera. Fa milers d’anys que les persones es busquen a si mateixes al cel. No ho menyspreem, però tampoc no ho confonem amb la mesura."
+      ],
+      [
+        "h",
+        "Què vam decidir"
+      ],
+      [
+        "p",
+        "Apagada fins que l’encenguis",
+        "Una porta per a qui tingui curiositat; als altres no els fa nosa."
+      ],
+      [
+        "p",
+        "Dos llenguatges separats",
+        "La posició d’un planeta és mesura; el significat que se li dona, tradició. Sempre escrivim totes dues coses per separat."
+      ]
+    ]
+  }
+}

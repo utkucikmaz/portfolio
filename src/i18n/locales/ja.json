@@ -29,14 +29,14 @@
       "title": "認定資格",
       "ironhack": {
         "name": "Ironhack",
-        "logo": "/logo/ironhack.png",
+        "logo": "/logo/ironhack.webp",
         "title": "フルスタックWeb開発ブートキャンプ",
         "duration": "400時間",
         "year": "2023"
       },
       "digihome": {
         "name": "Digihome Schooling",
-        "logo": "/logo/digihome.png",
+        "logo": "/logo/digihome.webp",
         "title": "フルスタックWeb開発ブートキャンプ",
         "duration": "400時間",
         "year": "2022"
@@ -150,6 +150,9 @@
     "code": "コード",
     "live": "ライブ",
     "privateRepo": "GitHub リポジトリは非公開です。",
+    "volute": {
+      "description": "時間をらせんで描くiPhoneのカレンダー。一日も、一年も、一生も。その上には本物の空があります。"
+    },
     "plantiq": {
       "description": "AIを活用した植物識別・ケアプラットフォーム。画像認識とGPT統合を使用して、専門的なガーデニングアドバイスを提供します。"
     },

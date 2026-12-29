@@ -20,22 +20,15 @@ import type { NavbarProps } from './types'
 import './App.css'
 import './index.css'
 
-const BackgroundThree = lazy(() => import('./components/BackgroundThree'))
+const BackgroundTrees = lazy(() => import('./components/BackgroundTrees'))
 
 function App(): JSX.Element {
   const { t } = useTranslation()
-  const [isDarkMode, setIsDarkMode] = useState<boolean>(true)
+  const [isDarkMode, setIsDarkMode] = useState<boolean>(
+    () => localStorage.getItem('theme') !== 'light'
+  )
   const [showSplash, setShowSplash] = useState<boolean>(true)
   const [isLargeScreen, setIsLargeScreen] = useState<boolean>(false)
-
-  useEffect(() => {
-    const savedTheme = localStorage.getItem('theme')
-    if (savedTheme) {
-      setIsDarkMode(savedTheme === 'dark')
-    } else {
-      setIsDarkMode(true)
-    }
-  }, [])
 
   useEffect(() => {
     const cleanup = initScrollTracking()
@@ -44,7 +37,10 @@ function App(): JSX.Element {
 
   useEffect(() => {
     const startTime = Date.now()
-    const minDisplayTime = 2000
+    const minDisplayTime = window.matchMedia('(prefers-reduced-motion: reduce)')
+      .matches
+      ? 0
+      : 1300
 
     const checkI18nReady = (): Promise<void> => {
       return new Promise((resolve) => {
@@ -119,7 +115,7 @@ function App(): JSX.Element {
       </AnimatePresence>
       {isLargeScreen && (
         <Suspense fallback={null}>
-          <BackgroundThree isDarkMode={isDarkMode} />
+          <BackgroundTrees isDarkMode={isDarkMode} />
         </Suspense>
       )}
       <ThemeCelestial isDarkMode={isDarkMode} />

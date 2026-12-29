@@ -80,3 +80,8 @@ a {
 .hero-image {
   border-radius: 60% 40% 30% 70%/60% 30% 70% 40%;
 }
+
+/* Arabic sentences end on the left, in a layout that stays as it is */
+html:lang(ar) :is(h1, h2, h3, h4, p, li, label, span) {
+  unicode-bidi: plaintext;
+}

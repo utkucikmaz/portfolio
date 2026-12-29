@@ -29,14 +29,14 @@
       "title": "Сертификаты",
       "ironhack": {
         "name": "Ironhack",
-        "logo": "/logo/ironhack.png",
+        "logo": "/logo/ironhack.webp",
         "title": "Буткемп Full Stack Web Разработки",
         "duration": "400 часов",
         "year": "2023"
       },
       "digihome": {
         "name": "Digihome Schooling",
-        "logo": "/logo/digihome.png",
+        "logo": "/logo/digihome.webp",
         "title": "Буткемп Full Stack Web Разработки",
         "duration": "400 часов",
         "year": "2022"
@@ -150,6 +150,9 @@
     "code": "Код",
     "live": "Демо",
     "privateRepo": "Репозиторий GitHub является приватным.",
+    "volute": {
+      "description": "Календарь для iPhone, который рисует время спиралью: ваш день, ваш год и вся жизнь, а над ними настоящее небо."
+    },
     "plantiq": {
       "description": "Платформа идентификации и ухода за растениями на базе ИИ. Использует распознавание изображений и интеграцию GPT для экспертных советов по садоводству."
     },

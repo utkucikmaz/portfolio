@@ -9,6 +9,8 @@ const ProjectCard = ({
   description,
   gitUrl,
   previewUrl,
+  note,
+  image,
   isDarkMode = true,
 }: ProjectCardProps & { isDarkMode?: boolean }): JSX.Element => {
   const { t } = useTranslation()
@@ -18,8 +20,22 @@ const ProjectCard = ({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5 }}
-      className='group relative gap-4 p-4 rounded-lg bg-neutral-200 dark:bg-neutral-800 hover:bg-neutral-300 dark:hover:bg-neutral-700 transition-colors'
+      className={`group relative gap-4 p-4 rounded-lg bg-neutral-200 dark:bg-neutral-800 hover:bg-neutral-300 dark:hover:bg-neutral-700 transition-colors ${
+        image
+          ? 'md:col-span-2 overflow-hidden min-h-[200px] max-md:pb-56 md:pe-[46%]'
+          : ''
+      }`}
     >
+      {image && (
+        <img
+          src={image}
+          alt=''
+          width={840}
+          height={840}
+          loading='lazy'
+          className='pointer-events-none absolute max-w-none h-auto w-[340px] max-md:-bottom-36 max-md:left-1/2 max-md:-translate-x-1/2 md:top-1/2 md:-translate-y-[42%] md:w-[400px] md:end-4 transition-transform duration-700 ease-out group-hover:rotate-3 motion-reduce:transform-none'
+        />
+      )}
       <a
         href={previewUrl}
         target='_blank'
@@ -62,8 +78,10 @@ const ProjectCard = ({
         </a>
       )}
       {!gitUrl && (
-        <p className='absolute bottom-4 left-4 text-xs font-medium text-neutral-500 dark:text-neutral-400'>
-          {t('projects.privateRepo')}
+        <p
+          className={`${image ? 'max-md:static max-md:-mt-9' : ''} absolute bottom-4 left-4 text-xs font-medium text-neutral-500 dark:text-neutral-400`}
+        >
+          {note ?? t('projects.privateRepo')}
         </p>
       )}
     </motion.div>

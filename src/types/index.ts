@@ -20,6 +20,8 @@ export interface ProjectCardProps {
   description: string
   gitUrl: string
   previewUrl: string
+  note?: string | undefined
+  image?: string | undefined
 }
 
 export interface ProjectData {
@@ -28,6 +30,10 @@ export interface ProjectData {
   description: string
   gitUrl: string
   previewUrl: string
+  /** Shown in place of the repository */
+  note?: string
+  /** A project with a picture takes the whole row */
+  image?: string
 }
 
 export interface TabButtonProps {

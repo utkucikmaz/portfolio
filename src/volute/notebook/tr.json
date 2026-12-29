@@ -1,0 +1,638 @@
+{
+ "title": "Volute Defteri",
+ "motto": "Şimdi, kendi içine kıvrılan zamandır.",
+ "how": "Her başlık, uygulamada verdiğimiz bir kararın arkasındaki düşünce. Sırayla oku ya da merak ettiğinden başla.",
+ "parts": [
+  {
+   "title": "Zamanın biçimi",
+   "topics": [
+    {
+     "id": "spiral",
+     "title": "Neden spiral?",
+     "summary": "Hem geri gelen, hem ilerleyen çizgi.",
+     "blocks": [
+      [
+       "q",
+       "Değişerek, ama aynı kalarak yeniden doğarım.",
+       "Jakob Bernoulli, mezar taşındaki spiralin yazısı",
+       "Eadem mutata resurgo."
+      ],
+      [
+       "t",
+       "Izgara her günü birbirine benzetir: aynı kutu, aynı boy; yan yana dizilir, geride bırakılır. Oysa sabahlar döner, mevsimler döner, doğum günleri döner; ama hiçbiri aynı yere değil, hep bir tur öteye."
+      ],
+      [
+       "t",
+       "Daire yalnızca tekrar eder. Çizgi yalnızca uzaklaşır. Spiral ikisini birden yapar. Adımız da buradan gelir: volüt, salyangoz kabuğundaki ve eski sütun başlıklarındaki kıvrımdır."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Tek biçim, her ölçek",
+       "Gün, hafta, ay, yıl ve ömür aynı spiraldir. Yakınlaşınca başka bir ekrana geçmez, aynı zamanın içine girersin."
+      ],
+      [
+       "p",
+       "Izgarayı atmadık",
+       "Lineer takvim yanında duruyor. Bazen insana tam da bir kutu lazımdır."
+      ]
+     ]
+    },
+    {
+     "id": "now",
+     "title": "Şimdi",
+     "summary": "Bütün turların buluştuğu yer.",
+     "blocks": [
+      [
+       "q",
+       "Öyleyse zaman nedir? Kimse sormazsa bilirim; soran birine açıklamak istersem bilmem.",
+       "Augustinus, İtiraflar, XI",
+       "Quid est ergo tempus? Si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio."
+      ],
+      [
+       "t",
+       "Zaman bir çizgi gibi akıp gitmez; kendi içine doğru kıvrılır. Her tur bir öncekini sarar ve en içte, bütün turların toplandığı yerde bir nokta belirir: şimdi. Şimdi, bir çizginin üzerindeki sıradan bir konum değil; kıvrımın kendisinin oluşturduğu yerdir."
+      ],
+      [
+       "t",
+       "O noktada sabitlenmiş bütün geçmişler ve henüz seçilmemiş bütün olası gelecekler aynı anda durur. Hepsini barındırır ama hiçbirine indirgenmez; bu yüzden ölçülemeyecek kadar küçüktür. Geçmiş içe doğru sarılıp yerine oturmuştur, gelecek dışa doğru açılan turlarda bekler."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Şimdiye dönmek hep kolay",
+       "Yüz yıl öteye gitsen de ortadaki saate iki kez dokunman yeter. Bir takvimde kaybolabilirsin; kaybolmuş kalmamalısın."
+      ]
+     ]
+    },
+    {
+     "id": "relative",
+     "title": "Göreceli zaman",
+     "summary": "Yakın olan saatlerle, uzak olan yıllarla.",
+     "blocks": [
+      [
+       "q",
+       "Her referans cisminin (koordinat sisteminin) kendine özgü bir zamanı vardır…",
+       "Einstein, Özel ve Genel Görelilik Kuramı Üzerine, § 9",
+       "Jeder Bezugskörper (Koordinatensystem) hat seine besondere Zeit …"
+      ],
+      [
+       "t",
+       "Bir olay şimdiye ne kadar yakınsa o kadar küçük bir ölçekte durur: bugün saatlerle, geçen ay günlerle, çocukluğun yıllarla okunur. Spiral bu yüzden tek bir cetvel değil; yakın olanı ince, uzak olanı geniş adımlarla gösterir."
+      ],
+      [
+       "t",
+       "Einstein’ın sözü fizik içindir, bizimki bakış için. Ortak yanları şu: zaman, nerede durduğuna göre okunur."
+      ],
+      [
+       "t",
+       "Spirali bir harita gibi oku: yoğun dönemler tepe, sakin günler vadi gibi görünür. Gece ve gündüz, mevsimler, ay evreleri ve uykun zemini oluşturur; etkinliklerin bu arazinin üzerinde yol alır."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Doluluk bir sayı değil, bir yükseklik",
+       "Sayıya hesap verilir, manzaraya yalnızca bakılır. Sayıları merak edersen onlar da Özet’te durur."
+      ]
+     ]
+    },
+    {
+     "id": "life",
+     "title": "Sen ve ömrün",
+     "summary": "Yaşadığın günleri sayarız, kalanları değil.",
+     "blocks": [
+      [
+       "q",
+       "Öyle ise, hakîkî ömrünü bulunduğun gün bil.",
+       "Bediüzzaman Said Nursi, Sözler, 21. Söz",
+       "Öyle ise, hakîkî ömrünü bulunduğun gün bil."
+      ],
+      [
+       "t",
+       "Sen de düz bir zaman çizelgesindeki bir nokta değilsin. Kendi geçmişinin içe kıvrılarak oluşturduğu ve kendi olasılıklarına açılan bir merkezsin. Spiral, zamanı ve onu yaşayanı aynı şekille anlatır."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Geri sayım yok",
+       "Hayatının kaçıncı gününde olduğunu yazarız, kaç gün kaldığını değil. Onu kimse bilmez; biliyormuş gibi yapmayız. 3D’deki gelecek ufku bir tahmin değil, ne kadar uzağa baktığındır; Ayarlar’dan değiştirirsin."
+      ],
+      [
+       "p",
+       "Doğum tarihini neden sorarız",
+       "Spiralin bir başlangıcı olsun diye. Yaşın, ömür spiralin ve istersen doğum haritan ondan hesaplanır."
+      ]
+     ]
+    },
+    {
+     "id": "steps",
+     "title": "Neden eğrelti?",
+     "summary": "Büyük bir iş, küçük bir adımla başlar.",
+     "blocks": [
+      [
+       "q",
+       "Kucağa sığmayan ağaç, kıl ucu kadar bir filizden doğar.",
+       "Laozi, Tao Te Ching, 64",
+       "合抱之木，生於毫末。"
+      ],
+      [
+       "t",
+       "Eğrelti yaprağı kıvrık doğar: bütün dalları daha açılmadan içindedir. Bir proje de böyledir. Hepsini bir günde göremezsin, ama hangi dalın açılmaya hazır olduğunu görebilirsin."
+      ],
+      [
+       "t",
+       "Bir takvim yapacaklarını saatlere yazar, ama hangisinin neden önce geldiğini söylemez. Projeler bunun için var: hedefin, ona giden dallar ve bu hafta atabileceğin bir adım."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Tahta değil, dal",
+       "Kartları sütundan sütuna taşımazsın. Biri bitince, onu bekleyenler kendiliğinden açılır."
+      ],
+      [
+       "p",
+       "Boş bırakabilirsin",
+       "Bir ad ve bir parça yeter. Ne kadar süreceğini bilmiyorsan sorup durmayız."
+      ],
+      [
+       "p",
+       "Seni ne durdurur?",
+       "Çoğu iş tembellikten değil, eksik bir şeyden durur: bir kişi, bir yer, bir izin. Onu yazarsan ilk adımın belli olur."
+      ],
+      [
+       "p",
+       "Gecikme sayacı yok",
+       "Planladığın olmadıysa yeni bir saat seçersin. Puan, yüzde ya da kırmızı bir uyarı görmezsin."
+      ],
+      [
+       "p",
+       "Bir saat bir yerden gelir",
+       "Bir projeye saat eklersen neyden aldığını sorarız. Gün yirmi dört saat; bunu gizlemeyiz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zamanın anlamı",
+   "topics": [
+    {
+     "id": "sky",
+     "title": "Gökyüzü",
+     "summary": "İlk takvim başımızın üstündeydi.",
+     "blocks": [
+      [
+       "q",
+       "Bu yüzden zaman, gökkürenin hareketi sanılır; çünkü öteki hareketler onunla ölçülür.",
+       "Aristoteles, Fizik, IV, 14",
+       "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+       "t",
+       "Gün, Dünya’nın bir dönüşü. Yıl, Güneş’in çevresinde bir tur. Ay ise adını bile gökyüzünden alır. Takvim oradan indi, sonra nereden geldiğini unuttu. Biz onu yerine geri koyduk."
+      ],
+      [
+       "t",
+       "Bu yüzden spiralde geceler karanlık, gündüzler aydınlıktır: bulunduğun yerin Güneş’ine göre."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Süs değil, hesap",
+       "Güneş, Ay ve gezegenler o an neredeyse orada çizilir. Güneş Sistemi’nde takvimin, Dünya’nın gerçek yoludur."
+      ],
+      [
+       "p",
+       "Eski haritalara saygı",
+       "Takımyıldız figürleri, Hevelius’un 1690 tarihli atlası ve başka eski haritalar örnek alınarak yeniden çizildi, sonra gerçek yıldızların üzerine oturtuldu."
+      ],
+      [
+       "p",
+       "Karanlığı koruruz",
+       "Gece görüşü bütün uygulamayı kırmızıya çevirir; yıldızlara bakarken gözlerin karanlığa alışık kalır."
+      ]
+     ]
+    },
+    {
+     "id": "astrology",
+     "title": "Astroloji",
+     "summary": "Ölçülen başka, gelenek başka.",
+     "blocks": [
+      [
+       "q",
+       "…çocuğu banyo suyuyla birlikte dökmeyin.",
+       "Kepler, Tertius Interveniens (1610), kapağından",
+       "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+       "t",
+       "Kepler bu sözü, yıldız hurafesini haklı olarak reddederken astrolojiyi toptan atanlara yazmıştı. İnsanlar binlerce yıldır gökyüzünde kendilerini aradı. Bunu küçümsemiyoruz, ama ölçümle de karıştırmıyoruz."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Sen açana kadar kapalı",
+       "Merak edene bir kapı; etmeyenin yoluna çıkmaz."
+      ],
+      [
+       "p",
+       "İki ayrı dil",
+       "Bir gezegenin yeri ölçümdür, ona verilen anlam gelenektir. İkisini hep ayrı yazarız."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zamanın arası",
+   "topics": [
+    {
+     "id": "still",
+     "title": "Duran sayfa",
+     "summary": "Dönmeyen tek yer.",
+     "blocks": [
+      [
+       "t",
+       "Burası, zamanın baş döndürücü hızından sakınanlar için bir mabet. Volute’de her şey döner; dönen her şeyin ortasında da dönmeyen bir yer vardır."
+      ],
+      [
+       "q",
+       "Otuz çubuk bir göbekte birleşir; arabayı işe yarar kılan, oradaki boşluktur.",
+       "Laozi, Tao Te Ching, 11",
+       "三十輻共一轂，當其無，有車之用。"
+      ],
+      [
+       "t",
+       "Takvimler boş saati doldurulacak bir yer sanır. Oysa boş geçen zaman, yaşanmamış zaman değildir. Bu sayfa onu övmek için var."
+      ],
+      [
+       "h",
+       "Nasıl kullanılır"
+      ],
+      [
+       "p",
+       "Kapısı",
+       "2D spiralde, hayatının kaçıncı gününde olduğunu söyleyen yazıya dokun. Spiraldeki her şey yerinden kalkar ve kenarlara çekilir."
+      ],
+      [
+       "p",
+       "Kenardaki gölgeler",
+       "Son yedi günün: kusur değil, yaşadığının izi. Planladıkların gölge bırakmaz, çünkü henüz olmadılar."
+      ],
+      [
+       "p",
+       "Arkadakiler",
+       "Cihazını eğ ya da parmağını sürükle: haftalar, mevsimler, yıllar görünür. Ne kadar uzansan da yavaşça çekilirler; geçmişe bakılır, ama geçmiş tutulmaz."
+      ],
+      [
+       "p",
+       "Işık",
+       "Gökyüzünün, bulunduğun yerdeki bu saatin rengi."
+      ],
+      [
+       "p",
+       "Sonra hiçbir şey",
+       "Dokunmadan beklersen gölgeler de gider. Çıkmak için ekrana dokun."
+      ],
+      [
+       "h",
+       "Boşluğu düşünenler"
+      ],
+      [
+       "t",
+       "Bu düşünceler aynı şeyi söylemez, bizim söylediğimizden de derindirler. Biz onlardan yalnızca yön aldık."
+      ],
+      [
+       "q",
+       "Herkes faydalının faydasını bilir; faydasızın faydasını kimse bilmez.",
+       "Zhuangzi, 4",
+       "人皆知有用之用，而莫知無用之用也。"
+      ],
+      [
+       "q",
+       "Hayatımın geniş bir kenar boşluğu olsun isterim.",
+       "Thoreau, Walden",
+       "I love a broad margin to my life."
+      ],
+      [
+       "q",
+       "Mademki Hakk’ın sanat atölyesi yokluktur…",
+       "Mevlânâ, Mesnevî, II",
+       "کارگاه صنع حق چون نیستیست"
+      ],
+      [
+       "p",
+       "Ma · 間",
+       "Japoncada iki şeyin arasındaki aralık: seslerin arasındaki sessizlik, taşların arasındaki mesafe. Artan yer değil, ikisini birbirine bağlayan yer."
+      ],
+      [
+       "q",
+       "Berzah, iki şeyi ayıran ve hiçbir zaman birinden yana kaymayan aradır; gölge ile güneşi ayıran çizgi gibi.",
+       "İbn Arabî, Fütûhât-ı Mekkiyye, 63. bölüm",
+       "البرزخ عبارة عن أمر فاصل بين أمرين لا يكون متطرفا أبدا كالخط الفاصل بين الظل والشمس"
+      ],
+      [
+       "p",
+       "Berzah · برزخ",
+       "İki şeyi hem ayıran hem birleştiren ara. Takvimden bu sayfaya geçiş de böyledir."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Orada hiçbir şey sayılmaz",
+       "Ne kadar kaldığını ölçmeyiz, saklamayız, sana bir şey önermeyiz. Dinlenmek de bir göreve dönüşmesin diye."
+      ]
+     ]
+    },
+    {
+     "id": "presence",
+     "title": "Anda kal",
+     "summary": "Zamana bakmak değil, içine girmek.",
+     "blocks": [
+      [
+       "q",
+       "Zaman, ‘nasıl’dır.",
+       "Heidegger, Zaman Kavramı (1924)",
+       "Die Zeit ist das Wie."
+      ],
+      [
+       "t",
+       "Bazen zamana bakmak değil, içine girmek gerekir. Odak, meditasyon ve ibadet için sakin bir sayaç bunun için var."
+      ],
+      [
+       "q",
+       "Sûfî, vaktin çocuğudur ey yoldaş; ‘yarın’ demek yolun şartından değildir.",
+       "Mevlânâ, Mesnevî, I",
+       "صوفی ابن‌الوقت باشد ای رفیق\nنیست فردا گفتن از شرط طریق"
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Geçirdiğin zaman yerini bulur",
+       "Kaydettiğinde spirale yerleşir; takvimde yalnızca planların değil, gerçekten yaşadığın da görünsün diye."
+      ],
+      [
+       "p",
+       "İnancını biz söylemeyiz",
+       "İbadet tek bir geleneğe göre yapılmadı. Hangisi olduğunu sen seçersin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sözümüz",
+   "topics": [
+    {
+     "id": "line",
+     "title": "Çizgi",
+     "summary": "Ne çizilir, ne çizilmez.",
+     "blocks": [
+      [
+       "q",
+       "Sanat görüneni yinelemez, görünür kılar.",
+       "Paul Klee, Yaratıcı İtiraf (1920)",
+       "Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar."
+      ],
+      [
+       "t",
+       "Spiralin çizgisi okunmak içindir. Gökyüzünün olayları ve özel günler onu bölmez; halkaların arasına küçük işaretler olarak yerleşir."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Gravür, neon değil",
+       "İnce çizgiler, altın, kâğıt ve gece renkleri. Uzun bakılacak bir şeyin bağırması gerekmez."
+      ],
+      [
+       "p",
+       "Herkes okuyabilsin",
+       "VoiceOver spirali okur, yazılar seninle büyür, Hareketi Azalt açıksa hiçbir şey uçuşmaz."
+      ]
+     ]
+    },
+    {
+     "id": "quiet",
+     "title": "Sessizlik",
+     "summary": "Seni geri çağırmayan bir takvim.",
+     "blocks": [
+      [
+       "q",
+       "İnsanların bütün mutsuzluğu tek bir şeyden gelir: bir odada dinginlik içinde kalmayı bilmemekten.",
+       "Pascal, Düşünceler, 139",
+       "… tout le malheur des hommes vient d’une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre."
+      ],
+      [
+       "t",
+       "Bir takvimin işi seni ekranda tutmak değil, hayata geri göndermektir."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Seni özledik demeyiz",
+       "Bildirimler kurduğun hatırlatıcılar ve Ayarlar’da görüp kapatabileceğin birkaç uyarı içindir. Hiçbiri seni uygulamaya çağırmak için gelmez."
+      ],
+      [
+       "p",
+       "Zincir tutmayız",
+       "Kaç haftadır aksatmadığını yazan bir sayaç yok. Bir hafta durmak da hayattandır."
+      ],
+      [
+       "p",
+       "Reklam yok, abonelik yok",
+       "Bütün özellikler açık. Dikkatini satmayız, çünkü bizim değil."
+      ]
+     ]
+    },
+    {
+     "id": "honest",
+     "title": "Dürüstlük",
+     "summary": "Bilmediğimizi de yazarız.",
+     "blocks": [
+      [
+       "q",
+       "Bildiğine ‘biliyorum’, bilmediğine ‘bilmiyorum’ demek: bilmek işte budur.",
+       "Konfüçyüs, Konuşmalar, 2.17",
+       "知之爲知之，不知爲不知，是知也。"
+      ],
+      [
+       "t",
+       "Güzel görünen bir yanlış, çirkin bir doğrudan daha tehlikelidir. Volute güzel olmaya çalışır, ama önce doğru olmaya."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Abartınca söyleriz",
+       "Bir modelde ölçü büyütüldüyse yanında yazar."
+      ],
+      [
+       "p",
+       "Yaklaşıksa yaklaşık",
+       "Kesin olmayan sayıya kesinmiş süsü vermeyiz. Gökyüzü sayfalarında verinin nereden geldiği de yazar."
+      ]
+     ]
+    },
+    {
+     "id": "yours",
+     "title": "Mahremiyet",
+     "summary": "Zamanın sana ait.",
+     "blocks": [
+      [
+       "q",
+       "Her şey başkasının, Lucilius; yalnız zaman bizim.",
+       "Seneca, Ahlak Mektupları, 1",
+       "Omnia, Lucili, aliena sunt, tempus tantum nostrum est."
+      ],
+      [
+       "t",
+       "Bir takvim, insanın en mahrem defterlerinden biridir: kiminle buluştuğunu, neyi beklediğini, bazen ne zaman uyuduğunu bilir."
+      ],
+      [
+       "h",
+       "Neye karar verdik"
+      ],
+      [
+       "p",
+       "Hesap yok, sunucumuz yok",
+       "Takvimin cihazında durur; açarsan kendi iCloud’unla, bağlarsan kendi takvimlerinle eşitlenir. Biz göremeyiz."
+      ],
+      [
+       "p",
+       "Sormadan okumayız",
+       "Takvim, konum, sağlık: her biri için önce izin istenir. Sağlık verin yalnızca okunur."
+      ],
+      [
+       "p",
+       "Dışarı ne gider",
+       "Hava durumu için Apple’a bir konum gider; o saatte ne yapacağın gitmez."
+      ]
+     ]
+    },
+    {
+     "id": "does",
+     "title": "Volute neler yapar",
+     "summary": "Hepsi, birer satırla.",
+     "blocks": [
+      [
+       "q",
+       "Her şeyin bir vakti var; göğün altında her işin bir zamanı.",
+       "Vaiz, 3:1",
+       "לַכֹּל זְמָן וְעֵת לְכָל־חֵפֶץ תַּחַת הַשָּׁמָיִם"
+      ],
+      [
+       "p",
+       "2D spiral",
+       "Gün, Hafta, Ay, Yıl ve Ömür ölçekleri; kaydır, yakınlaş, bir aralığı kilitle."
+      ],
+      [
+       "p",
+       "3D ömür spirali",
+       "Doğumundan geleceğe tek bir spiral; bir tur birkaç dakika da olabilir, on yıl da."
+      ],
+      [
+       "p",
+       "Güneş Sistemi",
+       "Dünya’nın gerçek yolu takvimin olur; gezegenler, uydular, uzay araçları ve takımyıldızları o anki yerlerinde."
+      ],
+      [
+       "p",
+       "Lineer takvim",
+       "Alıştığın gün, hafta, ay ve yıl görünümleri; liste, arama ve analiz yanında."
+      ],
+      [
+       "p",
+       "Yazarak ekle",
+       "“Cuma 20.00 Deniz ile yemek” yaz, yerini bulsun; değiştirirken de “1 gün ertele” demen yeter."
+      ],
+      [
+       "p",
+       "Projeler",
+       "Bir hedef yaz, eğrelti gibi dallansın; her sıradaki adım spiralde kendi zamanını bulur."
+      ],
+      [
+       "p",
+       "Göreceli zaman",
+       "Şimdi merkezde; uzaklaştıkça genişleyen bir spiral ve zamanının ne kadar dolu olduğunu gösteren bir yükselti haritası."
+      ],
+      [
+       "p",
+       "Gökyüzü",
+       "Gece ve gündüz, ay evreleri, tutulmalar, meteor yağmurları; bu gece hangi gezegen ne zaman görünür, kameranla hangi yıldız hangisi."
+      ],
+      [
+       "p",
+       "Astroloji",
+       "İstersen doğum haritan, transitler ve dönüşler; ölçülen ile gelenek ayrı yazılır. Sen açana kadar kapalıdır."
+      ],
+      [
+       "p",
+       "Anda kal",
+       "Odak, meditasyon ve ibadet için bir sayaç; geçirdiğin zaman spiralde yerini alır."
+      ],
+      [
+       "p",
+       "Boş sayfa",
+       "Takvimin bir süreliğine kenara çekilir, geriye göğün ışığı kalır. Yapılacak hiçbir şey yok."
+      ],
+      [
+       "p",
+       "Apple Sağlık",
+       "İstersen uykun ve antrenmanların spiralde görünür (yalnızca okunur)."
+      ],
+      [
+       "p",
+       "Takvimlerin",
+       "Apple Takvim ile iki yönlü eşitleme, davetler, anımsatıcılar; cihazların arasında iCloud."
+      ],
+      [
+       "p",
+       "Her yerde",
+       "Apple Watch, widget'lar, Canlı Etkinlikler, Siri ve Kestirmeler, Spotlight."
+      ],
+      [
+       "p",
+       "Gizlilik",
+       "Etkinliklerin cihazında durur; hesap, reklam ve bize ait bir sunucu yok."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

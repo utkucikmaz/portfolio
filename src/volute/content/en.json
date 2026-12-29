@@ -1,0 +1,218 @@
+{
+  "lead": "Your day, your year and your whole life on one spiral – with now at its heart and the real sky above it.",
+  "intro": "Volute is a complete calendar that lets you see time instead of just filling it. One look tells you how full this month is, how far away that trip really is, and which planet is up tonight. Everything is included: no subscription, no ads, no account.",
+  "see": [
+    [
+      "One spiral, every scale",
+      "Pinch from day to week, month, year and life. Your events are colored strokes on the coil."
+    ],
+    [
+      "Relative time",
+      "The next hour in fine detail, the years ahead in wide strokes. Busy weeks rise like hills, quiet days lie like valleys."
+    ],
+    [
+      "Your life in 3D",
+      "From the day you were born into the future, with your milestones shining as stars."
+    ],
+    [
+      "Classic views too",
+      "Day, week, month, year and list, for when a box is exactly what you need."
+    ]
+  ],
+  "plan": [
+    [
+      "Just type",
+      "“dinner with Deniz Friday 8pm” finds its own place. To change it, “postpone 1 day” is enough."
+    ],
+    [
+      "All your calendars",
+      "Two-way sync with Apple Calendar, invitations, reminders, birthdays and holidays. iCloud keeps your devices together."
+    ],
+    [
+      "Reminders you won’t miss",
+      "Let the important ones ring as a real alarm, even in silent mode (iOS 26 or later), and know when it is time to leave."
+    ],
+    [
+      "Time for each other",
+      "Share your free hours in one message."
+    ],
+    [
+      "Projects",
+      "Break a big goal into branches; a small fern shows which one is ready to open. Every step finds its hour in your calendar."
+    ]
+  ],
+  "sky": [
+    [
+      "Observing plan",
+      "For each of the next seven nights, Volute weighs clouds, darkness, moonlight and your own calendar, and finds your best time under the stars. One tap puts it in your calendar."
+    ],
+    [
+      "The sky",
+      "Moon phases, eclipses, meteor showers, comets, and which planet you can see when."
+    ],
+    [
+      "Find stars",
+      "Hold your iPhone up to the sky and see which star is which. Night vision turns the whole app red, so your eyes stay used to the dark."
+    ],
+    [
+      "Solar System",
+      "The Earth’s real path becomes your calendar, with planets, moons and spacecraft where they are right now."
+    ],
+    [
+      "Astrology, if you like",
+      "Your birth chart, transits and returns, with what is measured kept apart from tradition. Off until you turn it on."
+    ]
+  ],
+  "day": [
+    [
+      "Be Present",
+      "A calm timer for focus, meditation and prayer. The time you spend takes its place on your spiral."
+    ],
+    [
+      "At a glance",
+      "Widgets for your day, the moon phase and tonight’s sky, Live Activities, Siri, Shortcuts and Spotlight. Made for iPhone and iPad."
+    ],
+    [
+      "On Apple Watch",
+      "Your day’s spiral, what comes next, tonight’s sky and Be Present on your wrist, with complications for your watch face."
+    ],
+    [
+      "The rest of your day",
+      "Sleep and workouts from Apple Health (read only), weather and photo memories, if you want them."
+    ]
+  ],
+  "why": [
+    "WHY A SPIRAL?",
+    "A grid makes every day look alike: same box, same size, lined up and left behind. But mornings return, seasons return, birthdays return – never to the same place, always one turn further on. A circle would only repeat. A line would only leave. A spiral does both: it comes back, and it goes on. And at the center, where all the turns meet, is now."
+  ],
+  "yours": "No tracking, and no server of ours that collects your data. Your calendar lives on your devices and, if you like, in your own iCloud.",
+  "ask": "Ever wondered where the year went? It didn’t go anywhere. It is right there, wound around you. Open Volute and see for yourself.",
+  "heads": [
+    [
+      "Time isn’t",
+      "a line."
+    ],
+    [
+      "Your calendar,",
+      "in orbit."
+    ],
+    [
+      "Tonight,",
+      "look up."
+    ],
+    [
+      "Your whole life.",
+      "One spiral."
+    ],
+    [
+      "The sky you",
+      "were born under."
+    ],
+    [
+      "Just type it.",
+      "It finds its place."
+    ],
+    [
+      "Your time",
+      "is yours."
+    ],
+    [
+      "A dream grows",
+      "step by step."
+    ]
+  ],
+  "subs": [
+    "Your whole week on one spiral.",
+    "Your plans, along Earth’s own path.",
+    "88 constellations, drawn over their own stars.",
+    "From the day you were born, onward.",
+    "Your birth chart, and today’s sky.",
+    "One sentence: day, time, place.",
+    "No account, no ads, no tracking.",
+    "Break it down; every step finds its day."
+  ],
+  "sentence": "coffee tomorrow 8pm @Altona",
+  "soon": "Coming soon to the App Store",
+  "get": "Get it on the App Store",
+  "label": {
+    "day": "Day",
+    "week": "Week",
+    "month": "Month",
+    "year": "Year",
+    "life": "Life",
+    "now": "Now",
+    "support": "Support",
+    "privacy": "Privacy policy"
+  },
+  "skyBook": {
+    "id": "sky",
+    "title": "Sky",
+    "summary": "The first calendar was above our heads.",
+    "blocks": [
+      [
+        "q",
+        "That is why time is thought to be the movement of the sphere: because the other movements are measured by it.",
+        "Aristotle, Physics, IV, 14",
+        "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+        "t",
+        "A day is one turn of the Earth. A year is one journey around the Sun. The month even takes its name from the Moon. The calendar came down from there, then forgot where it came from. We put it back in its place."
+      ],
+      [
+        "t",
+        "That is why nights are dark and days are light on the spiral: by the Sun of the place where you are."
+      ],
+      [
+        "h",
+        "What we decided"
+      ],
+      [
+        "p",
+        "Not decoration, but calculation",
+        "The Sun, the Moon and the planets are drawn where they are at that moment. In the Solar System, your calendar is the Earth’s real path."
+      ],
+      [
+        "p",
+        "Respect for the old charts",
+        "The constellation figures were redrawn after Hevelius’s atlas of 1690 and other old charts, then set upon the real stars."
+      ],
+      [
+        "p",
+        "We protect the dark",
+        "Night vision turns the whole app red, so your eyes stay used to the dark while you look at the stars."
+      ]
+    ]
+  },
+  "astrologyBook": {
+    "id": "astrology",
+    "title": "Astrology",
+    "summary": "What is measured is one thing, tradition another.",
+    "blocks": [
+      [
+        "q",
+        "…do not throw the child out with the bathwater.",
+        "Kepler, Tertius Interveniens (1610), from the title page",
+        "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+        "t",
+        "Kepler wrote this to those who, rightly rejecting the superstition of the stars, threw out astrology altogether. For thousands of years people have looked for themselves in the sky. We don’t look down on that, but we don’t confuse it with measurement either."
+      ],
+      [
+        "h",
+        "What we decided"
+      ],
+      [
+        "p",
+        "Off until you switch it on",
+        "A door for the curious; it stands in no one else’s way."
+      ],
+      [
+        "p",
+        "Two separate languages",
+        "Where a planet stands is measured; what it is said to mean is tradition. We always write the two apart."
+      ]
+    ]
+  }
+}

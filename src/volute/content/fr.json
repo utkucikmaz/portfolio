@@ -1,0 +1,218 @@
+{
+  "lead": "Votre journée, votre année et votre vie entière sur une seule spirale – maintenant en son cœur, le vrai ciel au-dessus.",
+  "intro": "Volute est un calendrier complet, fait pour voir le temps plutôt que pour le remplir. Un regard suffit : ce mois est-il chargé, ce voyage est-il vraiment si loin, quelle planète brille ce soir ? Tout est inclus : pas d’abonnement, pas de publicité, pas de compte.",
+  "see": [
+    [
+      "Une spirale, toutes les échelles",
+      "Pincez pour passer du jour à la semaine, au mois, à l’année et à la vie. Vos événements sont des traits de couleur sur la courbe."
+    ],
+    [
+      "Temps relatif",
+      "L’heure qui vient dans le détail, les années à venir à grands traits. Les semaines chargées s’élèvent en collines, les jours calmes s’étendent en vallées."
+    ],
+    [
+      "Votre vie en 3D",
+      "De votre naissance vers l’avenir, vos grandes étapes brillant comme des étoiles."
+    ],
+    [
+      "Les vues classiques aussi",
+      "Jour, semaine, mois, année et liste, quand une case est exactement ce qu’il faut."
+    ]
+  ],
+  "plan": [
+    [
+      "Écrivez, c’est tout",
+      "« dîner avec Deniz vendredi 20 h » trouve sa place. Pour changer, « reporter de 1 jour » suffit."
+    ],
+    [
+      "Tous vos calendriers",
+      "Synchronisation dans les deux sens avec Calendrier Apple, invitations, rappels, anniversaires et jours fériés. iCloud relie vos appareils."
+    ],
+    [
+      "Des rappels qu’on ne rate pas",
+      "Les plus importants sonnent comme une vraie alarme, même en mode silencieux (iOS 26 ou ultérieur). Et vous savez quand il est l’heure de partir."
+    ],
+    [
+      "Du temps ensemble",
+      "Partagez vos heures libres en un message."
+    ],
+    [
+      "Projets",
+      "Divisez un grand objectif en branches ; une petite fougère montre laquelle peut s’ouvrir. Chaque étape trouve son heure dans votre calendrier."
+    ]
+  ],
+  "sky": [
+    [
+      "Plan d’observation",
+      "Pour chacune des sept prochaines nuits, Volute pèse nuages, obscurité, clair de lune et votre propre agenda, et trouve votre meilleur moment sous les étoiles. Un geste l’ajoute au calendrier."
+    ],
+    [
+      "Le ciel",
+      "Phases de la Lune, éclipses, étoiles filantes, comètes, et quelle planète voir à quelle heure."
+    ],
+    [
+      "Trouver des étoiles",
+      "Levez votre iPhone vers le ciel et voyez quelle étoile est laquelle. La vision nocturne passe toute l’app en rouge pour garder vos yeux habitués au noir."
+    ],
+    [
+      "Système solaire",
+      "La vraie trajectoire de la Terre devient votre calendrier, avec planètes, lunes et sondes là où elles sont en ce moment."
+    ],
+    [
+      "Astrologie, si vous le souhaitez",
+      "Thème natal, transits et retours ; ce qui se mesure reste distinct de la tradition. Désactivée tant que vous ne l’activez pas."
+    ]
+  ],
+  "day": [
+    [
+      "Moment présent",
+      "Un minuteur paisible pour la concentration, la méditation et la prière. Ce temps prend sa place sur votre spirale."
+    ],
+    [
+      "D’un coup d’œil",
+      "Widgets pour votre journée, la phase de la Lune et le ciel de la nuit, Activités en direct, Siri, Raccourcis et Spotlight, sur iPhone et iPad."
+    ],
+    [
+      "Sur Apple Watch",
+      "La spirale de votre journée, la suite, le ciel de la nuit et Moment présent au poignet, avec des complications pour votre cadran."
+    ],
+    [
+      "Le reste de vos jours",
+      "Sommeil et entraînements d’Apple Santé (lecture seule), météo et souvenirs en photos, si vous voulez."
+    ]
+  ],
+  "why": [
+    "POURQUOI UNE SPIRALE ?",
+    "Une grille rend tous les jours semblables : même case, même taille, alignés puis abandonnés. Mais les matins reviennent, les saisons, les anniversaires – jamais au même endroit, toujours un tour plus loin. Un cercle ne ferait que répéter. Une ligne ne ferait que partir. La spirale fait les deux : elle revient, et elle avance. Et au centre, là où tous les tours se rejoignent, il y a maintenant."
+  ],
+  "yours": "Aucun suivi, et aucun serveur à nous qui collecte vos données. Votre calendrier vit sur vos appareils et, si vous voulez, dans votre propre iCloud.",
+  "ask": "Où est passée l’année ? Nulle part. Elle est là, enroulée autour de vous. Ouvrez Volute et voyez.",
+  "heads": [
+    [
+      "Le temps n’est",
+      "pas une ligne."
+    ],
+    [
+      "Ton agenda",
+      "en orbite."
+    ],
+    [
+      "Ce soir,",
+      "lève les yeux."
+    ],
+    [
+      "Toute ta vie.",
+      "Une spirale."
+    ],
+    [
+      "Le ciel de",
+      "ta naissance."
+    ],
+    [
+      "Écris-le.",
+      "Il se place."
+    ],
+    [
+      "Ton temps",
+      "t’appartient."
+    ],
+    [
+      "Un rêve grandit",
+      "pas à pas."
+    ]
+  ],
+  "subs": [
+    "Toute ta semaine sur une spirale.",
+    "Tes projets, le long du chemin de la Terre.",
+    "88 constellations, dessinées sur leurs étoiles.",
+    "Du jour de ta naissance à demain.",
+    "Ton thème natal et le ciel du jour.",
+    "Une phrase suffit : jour, heure, lieu.",
+    "Ni compte, ni pub, ni pistage.",
+    "Découpe-le : chaque étape trouve son jour."
+  ],
+  "sentence": "café demain 20:00 @Altona",
+  "soon": "Bientôt sur l’App Store",
+  "get": "Télécharger dans l’App Store",
+  "label": {
+    "day": "Jour",
+    "week": "Semaine",
+    "month": "Mois",
+    "year": "Année",
+    "life": "Vie",
+    "now": "Maintenant",
+    "support": "Assistance",
+    "privacy": "Politique de confidentialité"
+  },
+  "skyBook": {
+    "id": "sky",
+    "title": "Ciel",
+    "summary": "Le premier calendrier était au-dessus de nos têtes.",
+    "blocks": [
+      [
+        "q",
+        "C’est pourquoi l’on croit que le temps est le mouvement de la sphère : parce que les autres mouvements sont mesurés par lui.",
+        "Aristote, Physique, IV, 14",
+        "διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις, ὅτι ταύτῃ μετροῦνται αἱ ἄλλαι κινήσεις."
+      ],
+      [
+        "t",
+        "Un jour est un tour de la Terre sur elle-même. Une année, un voyage autour du Soleil. Le mois, lui, est né de la Lune. Le calendrier est descendu de là-haut, puis il a oublié d’où il venait. Nous l’avons remis à sa place."
+      ],
+      [
+        "t",
+        "C’est pourquoi, sur la spirale, les nuits sont sombres et les jours clairs : selon le Soleil du lieu où vous êtes."
+      ],
+      [
+        "h",
+        "Ce que nous avons décidé"
+      ],
+      [
+        "p",
+        "Pas un ornement, un calcul",
+        "Le Soleil, la Lune et les planètes sont dessinés là où ils se trouvent à cet instant. Dans le Système solaire, votre calendrier est la trajectoire réelle de la Terre."
+      ],
+      [
+        "p",
+        "Le respect des cartes anciennes",
+        "Les figures des constellations ont été redessinées d’après l’atlas d’Hevelius de 1690 et d’autres cartes anciennes, puis posées sur les étoiles réelles."
+      ],
+      [
+        "p",
+        "Nous protégeons l’obscurité",
+        "La vision nocturne teinte toute l’app en rouge : vos yeux restent habitués à l’obscurité quand vous regardez les étoiles."
+      ]
+    ]
+  },
+  "astrologyBook": {
+    "id": "astrology",
+    "title": "Astrologie",
+    "summary": "La mesure est une chose, la tradition en est une autre.",
+    "blocks": [
+      [
+        "q",
+        "… ne jetez pas l’enfant avec l’eau du bain.",
+        "Kepler, Tertius Interveniens (1610), page de titre",
+        "… nicht das Kindt mit dem Badt außschütten."
+      ],
+      [
+        "t",
+        "Kepler écrivait cela à ceux qui, rejetant à juste titre la superstition des étoiles, jetaient toute l’astrologie avec. Depuis des millénaires, les humains se cherchent dans le ciel. Nous ne le méprisons pas, mais nous ne le confondons pas non plus avec la mesure."
+      ],
+      [
+        "h",
+        "Ce que nous avons décidé"
+      ],
+      [
+        "p",
+        "Désactivée tant que vous ne l’activez pas",
+        "Une porte pour les curieux ; elle ne gêne pas le passage des autres."
+      ],
+      [
+        "p",
+        "Deux langues distinctes",
+        "La position d’une planète est une mesure, le sens qu’on lui donne est une tradition. Nous écrivons toujours les deux séparément."
+      ]
+    ]
+  }
+}

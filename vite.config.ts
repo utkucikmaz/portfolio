@@ -12,9 +12,11 @@ export default defineConfig({
   ],
   build: {
     rollupOptions: {
+      // Volute has a page of its own: /volute
+      input: { main: 'index.html', volute: 'volute/index.html' },
       output: {
         manualChunks: {
-          'three-vendor': ['three', '@react-three/fiber', '@react-three/drei'],
+          'three-vendor': ['three', '@react-three/fiber'],
           'react-vendor': ['react', 'react-dom', 'react-router-dom'],
           'i18n-vendor': [
             'i18next',
