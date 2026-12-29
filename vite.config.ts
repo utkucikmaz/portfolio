@@ -16,8 +16,14 @@ export default defineConfig({
       input: { main: 'index.html', volute: 'volute/index.html' },
       output: {
         manualChunks: {
-          'three-vendor': ['three', '@react-three/fiber'],
-          'react-vendor': ['react', 'react-dom', 'react-router-dom'],
+          // three.js is left out on purpose: named here, it would also take in
+          // what React shares with it, and every page would load it.
+          'react-vendor': [
+            'react',
+            'react/jsx-runtime',
+            'react-dom',
+            'scheduler',
+          ],
           'i18n-vendor': [
             'i18next',
             'react-i18next',
